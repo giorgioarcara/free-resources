@@ -4,37 +4,50 @@ body {
   font-size: 1rem;
 }
 
-/* Listing entries: compact, tidy rows */
-.quarto-listing-default .quarto-post {
-  display: block;          /* no empty metadata column */
-  padding-bottom: 1rem;
-  margin-bottom: 1rem;
-  border-bottom: 1px solid #eee;
-}
-.quarto-listing-default .quarto-post .listing-title {
-  font-size: 1.15rem;
-  margin-bottom: 0.25rem;
-}
-.quarto-listing-default .quarto-post .listing-description {
-  margin-bottom: 0.35rem;
-}
-.quarto-post .listing-categories .listing-category,
-.quarto-listing-category .category {
-  font-size: 0.75rem;
-}
-
 /* Home intro */
 .intro-lead {
   font-size: 1.1rem;
   color: #495057;
 }
 
-/* Author line under the title */
-.quarto-listing-default .quarto-post .listing-subtitle {
-  color: #6c757d;
-  font-size: 0.9rem;
-  margin-bottom: 0.3rem;
+/* ---- Resource cards (grid listing) ---- */
+.quarto-grid-item.card {
+  border: 1px solid #dee2e6;
+  border-top: 3px solid #2780e3;
+  border-radius: 6px;
 }
-.quarto-listing-default .quarto-post .listing-description {
-  min-height: 0;
+.quarto-grid-item.card:hover {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+.quarto-grid-item .card-title {
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+.quarto-grid-item .card-subtitle {
+  color: #6c757d;
+  font-size: 0.85rem;
+}
+.quarto-grid-item .card-text {
+  font-size: 0.92rem;
+}
+.quarto-grid-item .listing-categories {
+  margin: 0.3rem 0 0.4rem;
+}
+
+/* ---- Tags: the type is a filled badge, other tags are quiet outlines ---- */
+.quarto-grid-item .listing-categories .listing-category {
+  text-transform: none;
+  font-size: 0.75rem;
+  border: 1px solid #dee2e6;
+  border-radius: 999px;
+  color: #495057;
+  background: #fff;
+  padding: 0 0.5rem;
+}
+/* the first tag of every resource is its type (see scripts/build_pages.py) */
+.quarto-grid-item .listing-categories .listing-category:first-child {
+  background: #2780e3;
+  border-color: #2780e3;
+  color: #fff;
+  font-weight: 600;
 }

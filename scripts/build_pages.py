@@ -284,8 +284,9 @@ subtitle: {yaml_str(subtitle)}
 listing:
   id: resources
   contents: ../../_generated/{listing_file}
-  type: default
-  fields: [title, subtitle, description, categories]
+  type: grid
+  grid-columns: 2
+  fields: [title, subtitle, categories, description]
   sort: "title"
   sort-ui: false
   filter-ui: true

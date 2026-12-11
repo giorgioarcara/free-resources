@@ -4,8 +4,9 @@ subtitle: "Tag"
 listing:
   id: resources
   contents: ../../_generated/tag-propensity-scores.yml
-  type: default
-  fields: [title, subtitle, description, categories]
+  type: grid
+  grid-columns: 2
+  fields: [title, subtitle, categories, description]
   sort: "title"
   sort-ui: false
   filter-ui: true

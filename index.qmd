@@ -4,8 +4,9 @@ subtitle: "Free courses, books, tutorials and tools I have found useful over the
 listing:
   id: all-resources
   contents: ./_generated/all.yml
-  type: default
-  fields: [title, subtitle, description, categories]
+  type: grid
+  grid-columns: 2
+  fields: [title, subtitle, categories, description]
   sort: "title"
   sort-ui: false
   filter-ui: true

@@ -4,8 +4,9 @@ subtitle: "Topic"
 listing:
   id: resources
   contents: ../../_generated/topic-statistics.yml
-  type: default
-  fields: [title, subtitle, description, categories]
+  type: grid
+  grid-columns: 2
+  fields: [title, subtitle, categories, description]
   sort: "title"
   sort-ui: false
   filter-ui: true
