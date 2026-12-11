@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.31">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Free Resources</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -35,14 +41,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-960cc9eac5395d1658253b679c30d018.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-497586e0d2c03a13d3eeeb5726b27947.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -92,17 +99,11 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -115,7 +116,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN") {
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -134,19 +135,18 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar docked nav-fixed quarto-light">
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Free Resources</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -178,15 +178,16 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">All resources (90)</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">All resources (90)</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -197,7 +198,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
         <div class="mt-2 flex-shrink-0 align-items-center">
         <div class="sidebar-search">
         <div id="quarto-search" class="" title="Search"></div>
@@ -219,13 +220,10 @@ window.Quarto = {
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
- <span class="menu-text">By type</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">By type</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./browse/type/online-course.html" class="sidebar-item-text sidebar-link">
@@ -284,13 +282,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
- <span class="menu-text">By topic</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">By topic</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./browse/topic/statistics.html" class="sidebar-item-text sidebar-link">
@@ -385,13 +380,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false">
- <span class="menu-text">By language</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">By language</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./browse/language/english.html" class="sidebar-item-text sidebar-link">
@@ -408,13 +400,10 @@ window.Quarto = {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false">
- <span class="menu-text">By tag</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">By tag</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./browse/tag/advanced.html" class="sidebar-item-text sidebar-link">
@@ -707,7 +696,7 @@ window.Quarto = {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
     <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(90)</span></div><div class="category" data-category="QWR2YW5jZWQ=">Advanced <span class="quarto-category-count">(6)</span></div><div class="category" data-category="QXJ0aWNsZQ==">Article <span class="quarto-category-count">(4)</span></div><div class="category" data-category="QmF5ZXNpYW4=">Bayesian <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QmVnaW5uZXI=">Beginner <span class="quarto-category-count">(22)</span></div><div class="category" data-category="Qmlvc3RhdGlzdGljcw==">Biostatistics <span class="quarto-category-count">(5)</span></div><div class="category" data-category="Qm9vaw==">Book <span class="quarto-category-count">(38)</span></div><div class="category" data-category="Q2FsY3VsdXM=">Calculus <span class="quarto-category-count">(6)</span></div><div class="category" data-category="Q2F1c2FsJTIwaW5mZXJlbmNl">Causal inference <span class="quarto-category-count">(5)</span></div><div class="category" data-category="Q2hlYXQlMjBzaGVldA==">Cheat sheet <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q29nbml0aXZlJTIwc2NpZW5jZQ==">Cognitive science <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Q29tcHV0YXRpb25hbCUyMG5ldXJvc2NpZW5jZQ==">Computational neuroscience <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q291cnNlJTIwbWF0ZXJpYWxz">Course materials <span class="quarto-category-count">(6)</span></div><div class="category" data-category="Q1NT">CSS <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Q1RU">CTT <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGF0YSUyMG1hbmFnZW1lbnQ=">Data management <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RGF0YSUyMHNjaWVuY2U=">Data science <span class="quarto-category-count">(11)</span></div><div class="category" data-category="RGVlcCUyMGxlYXJuaW5n">Deep learning <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGlmZmVyZW50aWFsJTIwZXF1YXRpb25z">Differential equations <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGlzY3JldGUlMjBtYXRoZW1hdGljcw==">Discrete mathematics <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RW5nbGlzaA==">English <span class="quarto-category-count">(87)</span></div><div class="category" data-category="RXBpZGVtaW9sb2d5">Epidemiology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RXhlcmNpc2Vz">Exercises <span class="quarto-category-count">(4)</span></div><div class="category" data-category="RXhwZXJpbWVudGFsJTIwZGVzaWdu">Experimental design <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RmFjdG9yJTIwYW5hbHlzaXM=">Factor analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="R2VuZXJhbA==">General <span class="quarto-category-count">(6)</span></div><div class="category" data-category="R2l0">Git <span class="quarto-category-count">(2)</span></div><div class="category" data-category="R3JhcGglMjB0aGVvcnk=">Graph theory <span class="quarto-category-count">(2)</span></div><div class="category" data-category="SGVhbHRoY2FyZQ==">Healthcare <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SFRNTA==">HTML <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SW1hZ2Vz">Images <span class="quarto-category-count">(2)</span></div><div class="category" data-category="SW50ZXJhY3RpdmU=">Interactive <span class="quarto-category-count">(6)</span></div><div class="category" data-category="SVJU">IRT <span class="quarto-category-count">(2)</span></div><div class="category" data-category="SXRhbGlhbg==">Italian <span class="quarto-category-count">(3)</span></div><div class="category" data-category="SmF2YVNjcmlwdA==">JavaScript <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TGluZWFyJTIwYWxnZWJyYQ==">Linear algebra <span class="quarto-category-count">(9)</span></div><div class="category" data-category="TWFjaGluZSUyMGxlYXJuaW5n">Machine learning <span class="quarto-category-count">(11)</span></div><div class="category" data-category="TWF0aGVtYXRpY3M=">Mathematics <span class="quarto-category-count">(22)</span></div><div class="category" data-category="TUFUTEFC">MATLAB <span class="quarto-category-count">(4)</span></div><div class="category" data-category="TUVH">MEG <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TWl4ZWQlMjBtb2RlbHM=">Mixed models <span class="quarto-category-count">(3)</span></div><div class="category" data-category="TmV0d29yayUyMHNjaWVuY2U=">Network science <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TmV1cm9pbWFnaW5n">Neuroimaging <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TmV1cm9zY2llbmNlJTIwJTI2JTIwRUVH">Neuroscience &amp; EEG <span class="quarto-category-count">(10)</span></div><div class="category" data-category="T25saW5lJTIwY291cnNl">Online course <span class="quarto-category-count">(13)</span></div><div class="category" data-category="T3BlbiUyMHNjaWVuY2UlMjAlMjYlMjByZXByb2R1Y2liaWxpdHk=">Open science &amp; reproducibility <span class="quarto-category-count">(7)</span></div><div class="category" data-category="UGFuZGFz">Pandas <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UGFydGx5JTIwcGFpZA==">Partly paid <span class="quarto-category-count">(5)</span></div><div class="category" data-category="UGxhdGZvcm0=">Platform <span class="quarto-category-count">(5)</span></div><div class="category" data-category="UHJlc2VudGF0aW9u">Presentation <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHJvYmFiaWxpdHk=">Probability <span class="quarto-category-count">(4)</span></div><div class="category" data-category="UHJvZ3JhbW1pbmc=">Programming <span class="quarto-category-count">(14)</span></div><div class="category" data-category="UHJvb2Zz">Proofs <span class="quarto-category-count">(2)</span></div><div class="category" data-category="UHJvcGVuc2l0eSUyMHNjb3Jlcw==">Propensity scores <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHN5Y2hvbWV0cmljcw==">Psychometrics <span class="quarto-category-count">(7)</span></div><div class="category" data-category="UHl0aG9u">Python <span class="quarto-category-count">(8)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(23)</span></div><div class="category" data-category="UmVncmVzc2lvbg==">Regression <span class="quarto-category-count">(4)</span></div><div class="category" data-category="UmVzb3VyY2UlMjBsaXN0">Resource list <span class="quarto-category-count">(3)</span></div><div class="category" data-category="U2NpZW50aWZpYyUyMHdyaXRpbmc=">Scientific writing <span class="quarto-category-count">(5)</span></div><div class="category" data-category="U0VN">SEM <span class="quarto-category-count">(3)</span></div><div class="category" data-category="U2lnbmFsJTIwcHJvY2Vzc2luZw==">Signal processing <span class="quarto-category-count">(4)</span></div><div class="category" data-category="U2ltdWxhdGlvbg==">Simulation <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U2xpZGVz">Slides <span class="quarto-category-count">(2)</span></div><div class="category" data-category="U291cmNlJTIwZXN0aW1hdGlvbg==">Source estimation <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U1BN">SPM <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U1FM">SQL <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U3RhdGlzdGljcw==">Statistics <span class="quarto-category-count">(26)</span></div><div class="category" data-category="VGlkeXZlcnNl">Tidyverse <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VHV0b3JpYWw=">Tutorial <span class="quarto-category-count">(11)</span></div><div class="category" data-category="VmlkZW8lMjBsZWN0dXJlcw==">Video lectures <span class="quarto-category-count">(8)</span></div><div class="category" data-category="VmlkZW8lMjBzZXJpZXM=">Video series <span class="quarto-category-count">(7)</span></div><div class="category" data-category="VmlzdWFsJTIwZXhwbGFuYXRpb25z">Visual explanations <span class="quarto-category-count">(3)</span></div><div class="category" data-category="V2Vic2l0ZSUyMCUyRiUyMHRvb2w=">Website / tool <span class="quarto-category-count">(7)</span></div></div></div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -745,10 +734,10 @@ window.Quarto = {
 <div class="quarto-post image-right" data-index="0" data-categories="VmlkZW8lMjBzZXJpZXMlMkNNYXRoZW1hdGljcyUyQ0VuZ2xpc2glMkNWaXN1YWwlMjBleHBsYW5hdGlvbnMlMkNMaW5lYXIlMjBhbGdlYnJhJTJDQ2FsY3VsdXM=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw" class="no-external">3Blue1Brown</a>
+<a href="https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw" class="no-external-icon">3Blue1Brown</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw" class="no-external">by Grant Sanderson</a>
+<a href="https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw" class="no-external-icon">by Grant Sanderson</a>
 </div>
 <div class="listing-categories">
 
@@ -765,22 +754,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('Q2FsY3VsdXM='); return false;">Calculus</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw" class="no-external">
+<div class="listing-description">
+<a href="https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw" class="no-external-icon">
 <p>A YouTube channel with visual explanations of mathematical concepts.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="1" data-categories="Qm9vayUyQ0Jpb3N0YXRpc3RpY3MlMkNSJTJDRW5nbGlzaCUyQ0JlZ2lubmVy">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/" class="no-external">A Little Book of R for Biomedical Statistics</a>
+<a href="https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/" class="no-external-icon">A Little Book of R for Biomedical Statistics</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/" class="no-external">by Avril Coghlan</a>
+<a href="https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/" class="no-external-icon">by Avril Coghlan</a>
 </div>
 <div class="listing-categories">
 
@@ -795,23 +785,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QmVnaW5uZXI='); return false;">Beginner</div>
 
 </div>
-<div class="delink listing-description"><a href="https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/" class="no-external">
+<div class="listing-description">
+<a href="https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/" class="no-external-icon">
 <p>A concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="2" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDRW5nbGlzaCUyQ1Byb29mcw==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf" class="no-external">A guide to abstract mathematics (CMU course book)</a>
+<a href="https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf" class="no-external-icon">A guide to abstract mathematics (CMU course book)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Qm9vaw=='); return false;">Book</div>
@@ -823,23 +811,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvb2Zz'); return false;">Proofs</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf" class="no-external">
+<div class="listing-description">
+<a href="https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf" class="no-external-icon">
 <p>A book introducing abstract mathematics and proofs.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="3" data-categories="VmlkZW8lMjBzZXJpZXMlMkNNYWNoaW5lJTIwbGVhcm5pbmclMkNCaW9zdGF0aXN0aWNzJTJDRW5nbGlzaCUyQ1ZpZGVvJTIwbGVjdHVyZXMlMkNIZWFsdGhjYXJl">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf" class="no-external">AI in Healthcare (Stanford)</a>
+<a href="https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf" class="no-external-icon">AI in Healthcare (Stanford)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VmlkZW8lMjBzZXJpZXM='); return false;">Video series</div>
@@ -855,22 +841,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('SGVhbHRoY2FyZQ=='); return false;">Healthcare</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf" class="no-external">
+<div class="listing-description">
+<a href="https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf" class="no-external-icon">
 <p>Lecture series on artificial intelligence in healthcare.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="4" data-categories="Qm9vayUyQ1Byb2dyYW1taW5nJTJDUiUyQ0VuZ2xpc2glMkNBZHZhbmNlZA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://adv-r.hadley.nz/" class="no-external">Advanced R</a>
+<a href="https://adv-r.hadley.nz/" class="no-external-icon">Advanced R</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://adv-r.hadley.nz/" class="no-external">by Hadley Wickham</a>
+<a href="https://adv-r.hadley.nz/" class="no-external-icon">by Hadley Wickham</a>
 </div>
 <div class="listing-categories">
 
@@ -885,23 +872,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QWR2YW5jZWQ='); return false;">Advanced</div>
 
 </div>
-<div class="delink listing-description"><a href="https://adv-r.hadley.nz/" class="no-external">
+<div class="listing-description">
+<a href="https://adv-r.hadley.nz/" class="no-external-icon">
 <p>A free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://adv-r.hadley.nz/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="5" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDRW5nbGlzaCUyQ0dyYXBoJTIwdGhlb3J5">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://arxiv.org/abs/2308.04512" class="no-external">An Introduction to Graph Theory</a>
+<a href="https://arxiv.org/abs/2308.04512" class="no-external-icon">An Introduction to Graph Theory</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://arxiv.org/abs/2308.04512" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Qm9vaw=='); return false;">Book</div>
@@ -913,22 +898,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('R3JhcGglMjB0aGVvcnk='); return false;">Graph theory</div>
 
 </div>
-<div class="delink listing-description"><a href="https://arxiv.org/abs/2308.04512" class="no-external">
+<div class="listing-description">
+<a href="https://arxiv.org/abs/2308.04512" class="no-external-icon">
 <p>A free book on graph theory.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://arxiv.org/abs/2308.04512" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="6" data-categories="Qm9vayUyQ01hY2hpbmUlMjBsZWFybmluZyUyQ1N0YXRpc3RpY3MlMkNSJTJDUHl0aG9uJTJDRW5nbGlzaA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.statlearning.com/" class="no-external">An Introduction to Statistical Learning</a>
+<a href="https://www.statlearning.com/" class="no-external-icon">An Introduction to Statistical Learning</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.statlearning.com/" class="no-external">by Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani</a>
+<a href="https://www.statlearning.com/" class="no-external-icon">by Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani</a>
 </div>
 <div class="listing-categories">
 
@@ -945,22 +931,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.statlearning.com/" class="no-external">
+<div class="listing-description">
+<a href="https://www.statlearning.com/" class="no-external-icon">
 <p>An introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.statlearning.com/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="7" data-categories="Q291cnNlJTIwbWF0ZXJpYWxzJTJDUHN5Y2hvbWV0cmljcyUyQ1IlMkNFbmdsaXNoJTJDSVJU">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://ottaviae.github.io/IRTintro/" class="no-external">An introduction to Item Response Theory models with R</a>
+<a href="https://ottaviae.github.io/IRTintro/" class="no-external-icon">An introduction to Item Response Theory models with R</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://ottaviae.github.io/IRTintro/" class="no-external">by Ottavia M. Epifania</a>
+<a href="https://ottaviae.github.io/IRTintro/" class="no-external-icon">by Ottavia M. Epifania</a>
 </div>
 <div class="listing-categories">
 
@@ -975,22 +962,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('SVJU'); return false;">IRT</div>
 
 </div>
-<div class="delink listing-description"><a href="https://ottaviae.github.io/IRTintro/" class="no-external">
+<div class="listing-description">
+<a href="https://ottaviae.github.io/IRTintro/" class="no-external-icon">
 <p>A course on Item Response Theory.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://ottaviae.github.io/IRTintro/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="8" data-categories="Qm9vayUyQ1BzeWNob21ldHJpY3MlMkNSJTJDRW5nbGlzaA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://personality-project.org/r/book/" class="no-external">An introduction to psychometric theory with applications in R</a>
+<a href="https://personality-project.org/r/book/" class="no-external-icon">An introduction to psychometric theory with applications in R</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://personality-project.org/r/book/" class="no-external">by William Revelle</a>
+<a href="https://personality-project.org/r/book/" class="no-external-icon">by William Revelle</a>
 </div>
 <div class="listing-categories">
 
@@ -1003,22 +991,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://personality-project.org/r/book/" class="no-external">
+<div class="listing-description">
+<a href="https://personality-project.org/r/book/" class="no-external-icon">
 <p>A free book on psychometrics.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://personality-project.org/r/book/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="9" data-categories="Qm9vayUyQ1BzeWNob21ldHJpY3MlMkNTdGF0aXN0aWNzJTJDUiUyQ0l0YWxpYW4lMkNGYWN0b3IlMjBhbmFseXNpcyUyQ1NFTQ==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://ccaudek.github.io/cfa_book/" class="no-external">Analisi fattoriale per psicologi (Factor analysis for psychologists)</a>
+<a href="https://ccaudek.github.io/cfa_book/" class="no-external-icon">Analisi fattoriale per psicologi (Factor analysis for psychologists)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://ccaudek.github.io/cfa_book/" class="no-external">by Corrado Caudek</a>
+<a href="https://ccaudek.github.io/cfa_book/" class="no-external-icon">by Corrado Caudek</a>
 </div>
 <div class="listing-categories">
 
@@ -1037,22 +1026,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('U0VN'); return false;">SEM</div>
 
 </div>
-<div class="delink listing-description"><a href="https://ccaudek.github.io/cfa_book/" class="no-external">
+<div class="listing-description">
+<a href="https://ccaudek.github.io/cfa_book/" class="no-external-icon">
 <p>A book on factor analysis for psychologists (and others).</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://ccaudek.github.io/cfa_book/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="10" data-categories="Q291cnNlJTIwbWF0ZXJpYWxzJTJDTmV1cm9zY2llbmNlJTIwJTI2JTIwRUVHJTJDUHJvZ3JhbW1pbmclMkNFbmdsaXNoJTJDQmVnaW5uZXIlMkNNQVRMQUIlMkNTaWduYWwlMjBwcm9jZXNzaW5n">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://github.com/giorgioarcara/EEG_signal_Processing" class="no-external">Analyzing EEG data course (code)</a>
+<a href="https://github.com/giorgioarcara/EEG_signal_Processing" class="no-external-icon">Analyzing EEG data course (code)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://github.com/giorgioarcara/EEG_signal_Processing" class="no-external">by Giorgio Arcara</a>
+<a href="https://github.com/giorgioarcara/EEG_signal_Processing" class="no-external-icon">by Giorgio Arcara</a>
 </div>
 <div class="listing-categories">
 
@@ -1071,22 +1061,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('U2lnbmFsJTIwcHJvY2Vzc2luZw=='); return false;">Signal processing</div>
 
 </div>
-<div class="delink listing-description"><a href="https://github.com/giorgioarcara/EEG_signal_Processing" class="no-external">
+<div class="listing-description">
+<a href="https://github.com/giorgioarcara/EEG_signal_Processing" class="no-external-icon">
 <p>Code accompanying the undergraduate course on human electrophysiology and EEG analysis.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://github.com/giorgioarcara/EEG_signal_Processing" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="11" data-categories="Q291cnNlJTIwbWF0ZXJpYWxzJTJDTmV1cm9zY2llbmNlJTIwJTI2JTIwRUVHJTJDRW5nbGlzaCUyQ0JlZ2lubmVyJTJDU2xpZGVzJTJDU2lnbmFsJTIwcHJvY2Vzc2luZw==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B" class="no-external">Analyzing EEG data course (slides)</a>
+<a href="https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B" class="no-external-icon">Analyzing EEG data course (slides)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B" class="no-external">by Giorgio Arcara</a>
+<a href="https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B" class="no-external-icon">by Giorgio Arcara</a>
 </div>
 <div class="listing-categories">
 
@@ -1103,22 +1094,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('U2lnbmFsJTIwcHJvY2Vzc2luZw=='); return false;">Signal processing</div>
 
 </div>
-<div class="delink listing-description"><a href="https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B" class="no-external">
+<div class="listing-description">
+<a href="https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B" class="no-external-icon">
 <p>Slides of the undergraduate course on human electrophysiology and EEG analysis.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="12" data-categories="Q291cnNlJTIwbWF0ZXJpYWxzJTJDTmV1cm9zY2llbmNlJTIwJTI2JTIwRUVHJTJDRW5nbGlzaCUyQ0JlZ2lubmVyJTJDVmlkZW8lMjBsZWN0dXJlcyUyQ01BVExBQiUyQ1NpZ25hbCUyMHByb2Nlc3Npbmc=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ" class="no-external">Analyzing EEG data course (video lectures)</a>
+<a href="https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ" class="no-external-icon">Analyzing EEG data course (video lectures)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ" class="no-external">by Giorgio Arcara</a>
+<a href="https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ" class="no-external-icon">by Giorgio Arcara</a>
 </div>
 <div class="listing-categories">
 
@@ -1137,22 +1129,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('U2lnbmFsJTIwcHJvY2Vzc2luZw=='); return false;">Signal processing</div>
 
 </div>
-<div class="delink listing-description"><a href="https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ" class="no-external">
+<div class="listing-description">
+<a href="https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ" class="no-external-icon">
 <p>Videos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="13" data-categories="Qm9vayUyQ0RhdGElMjBzY2llbmNlJTJDUiUyQ1B5dGhvbiUyQ1Byb2dyYW1taW5nJTJDRW5nbGlzaA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.anotherbookondatascience.com/chapter1.html" class="no-external">Another Book on Data Science</a>
+<a href="https://www.anotherbookondatascience.com/chapter1.html" class="no-external-icon">Another Book on Data Science</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.anotherbookondatascience.com/chapter1.html" class="no-external">by Nailong Zhang</a>
+<a href="https://www.anotherbookondatascience.com/chapter1.html" class="no-external-icon">by Nailong Zhang</a>
 </div>
 <div class="listing-categories">
 
@@ -1169,23 +1162,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.anotherbookondatascience.com/chapter1.html" class="no-external">
+<div class="listing-description">
+<a href="https://www.anotherbookondatascience.com/chapter1.html" class="no-external-icon">
 <p>Learning data science with R and Python side by side.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.anotherbookondatascience.com/chapter1.html" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="14" data-categories="UmVzb3VyY2UlMjBsaXN0JTJDTWFjaGluZSUyMGxlYXJuaW5nJTJDRW5nbGlzaCUyQ0FkdmFuY2Vk">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.mltut.com/best-advanced-machine-learning-courses/" class="no-external">Best advanced machine learning courses (list)</a>
+<a href="https://www.mltut.com/best-advanced-machine-learning-courses/" class="no-external-icon">Best advanced machine learning courses (list)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.mltut.com/best-advanced-machine-learning-courses/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVzb3VyY2UlMjBsaXN0'); return false;">Resource list</div>
@@ -1197,23 +1188,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QWR2YW5jZWQ='); return false;">Advanced</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.mltut.com/best-advanced-machine-learning-courses/" class="no-external">
+<div class="listing-description">
+<a href="https://www.mltut.com/best-advanced-machine-learning-courses/" class="no-external-icon">
 <p>A list of resources and courses on machine learning.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.mltut.com/best-advanced-machine-learning-courses/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="15" data-categories="UmVzb3VyY2UlMjBsaXN0JTJDU3RhdGlzdGljcyUyQ0RhdGElMjBzY2llbmNlJTJDRW5nbGlzaA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.mltut.com/best-course-on-statistics-for-data-science/" class="no-external">Best courses on statistics for data science (list)</a>
+<a href="https://www.mltut.com/best-course-on-statistics-for-data-science/" class="no-external-icon">Best courses on statistics for data science (list)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.mltut.com/best-course-on-statistics-for-data-science/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVzb3VyY2UlMjBsaXN0'); return false;">Resource list</div>
@@ -1225,22 +1214,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.mltut.com/best-course-on-statistics-for-data-science/" class="no-external">
+<div class="listing-description">
+<a href="https://www.mltut.com/best-course-on-statistics-for-data-science/" class="no-external-icon">
 <p>A list of statistics courses.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.mltut.com/best-course-on-statistics-for-data-science/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="16" data-categories="Qm9vayUyQ0Jpb3N0YXRpc3RpY3MlMkNTdGF0aXN0aWNzJTJDUiUyQ0VuZ2xpc2g=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://hbiostat.org/bbr/" class="no-external">Biostatistics for Biomedical Research</a>
+<a href="https://hbiostat.org/bbr/" class="no-external-icon">Biostatistics for Biomedical Research</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://hbiostat.org/bbr/" class="no-external">by Frank E. Harrell Jr.</a>
+<a href="https://hbiostat.org/bbr/" class="no-external-icon">by Frank E. Harrell Jr.</a>
 </div>
 <div class="listing-categories">
 
@@ -1255,23 +1245,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://hbiostat.org/bbr/" class="no-external">
+<div class="listing-description">
+<a href="https://hbiostat.org/bbr/" class="no-external-icon">
 <p>A free book on biostatistics.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://hbiostat.org/bbr/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="17" data-categories="VHV0b3JpYWwlMkNQcm9ncmFtbWluZyUyQ0VuZ2xpc2glMkNDU1M=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://css-tricks.com/" class="no-external">CSS-Tricks</a>
+<a href="https://css-tricks.com/" class="no-external-icon">CSS-Tricks</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://css-tricks.com/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VHV0b3JpYWw='); return false;">Tutorial</div>
@@ -1283,22 +1271,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('Q1NT'); return false;">CSS</div>
 
 </div>
-<div class="delink listing-description"><a href="https://css-tricks.com/" class="no-external">
+<div class="listing-description">
+<a href="https://css-tricks.com/" class="no-external-icon">
 <p>Articles and guides on CSS.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://css-tricks.com/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="18" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDRW5nbGlzaCUyQ0NhbGN1bHVz">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/" class="no-external">Calculus (Strang)</a>
+<a href="https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/" class="no-external-icon">Calculus (Strang)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/" class="no-external">by Gilbert Strang</a>
+<a href="https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/" class="no-external-icon">by Gilbert Strang</a>
 </div>
 <div class="listing-categories">
 
@@ -1311,22 +1300,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('Q2FsY3VsdXM='); return false;">Calculus</div>
 
 </div>
-<div class="delink listing-description"><a href="https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/" class="no-external">
+<div class="listing-description">
+<a href="https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/" class="no-external-icon">
 <p>The calculus textbook by Gilbert Strang, free on MIT OpenCourseWare.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="19" data-categories="Qm9vayUyQ0NhdXNhbCUyMGluZmVyZW5jZSUyQ1N0YXRpc3RpY3MlMkNCaW9zdGF0aXN0aWNzJTJDRW5nbGlzaCUyQ0VwaWRlbWlvbG9neQ==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://miguelhernan.org/whatifbook" class="no-external">Causal Inference: What If</a>
+<a href="https://miguelhernan.org/whatifbook" class="no-external-icon">Causal Inference: What If</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://miguelhernan.org/whatifbook" class="no-external">by Miguel A. Hernán, James M. Robins</a>
+<a href="https://miguelhernan.org/whatifbook" class="no-external-icon">by Miguel A. Hernán, James M. Robins</a>
 </div>
 <div class="listing-categories">
 
@@ -1343,22 +1333,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RXBpZGVtaW9sb2d5'); return false;">Epidemiology</div>
 
 </div>
-<div class="delink listing-description"><a href="https://miguelhernan.org/whatifbook" class="no-external">
+<div class="listing-description">
+<a href="https://miguelhernan.org/whatifbook" class="no-external-icon">
 <p>A free book on causal inference.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://miguelhernan.org/whatifbook" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="20" data-categories="QXJ0aWNsZSUyQ0NhdXNhbCUyMGluZmVyZW5jZSUyQ1N0YXRpc3RpY3MlMkNSJTJDRW5nbGlzaCUyQ0V4cGVyaW1lbnRhbCUyMGRlc2lnbg==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/" class="no-external">Causal inference — boost your power with baseline covariates</a>
+<a href="https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/" class="no-external-icon">Causal inference — boost your power with baseline covariates</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/" class="no-external">by A. Solomon Kurz</a>
+<a href="https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/" class="no-external-icon">by A. Solomon Kurz</a>
 </div>
 <div class="listing-categories">
 
@@ -1375,23 +1366,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RXhwZXJpbWVudGFsJTIwZGVzaWdu'); return false;">Experimental design</div>
 
 </div>
-<div class="delink listing-description"><a href="https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/" class="no-external">
+<div class="listing-description">
+<a href="https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/" class="no-external-icon">
 <p>A blog post on using baseline covariates to increase power in causal inference for experiments.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="21" data-categories="V2Vic2l0ZSUyMCUyRiUyMHRvb2wlMkNQcm9ncmFtbWluZyUyQ1B5dGhvbiUyQ0VuZ2xpc2glMkNCZWdpbm5lciUyQ0ludGVyYWN0aXZlJTJDUGxhdGZvcm0lMkNQYXJ0bHklMjBwYWlk">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.codecademy.com/" class="no-external">Codecademy</a>
+<a href="https://www.codecademy.com/" class="no-external-icon">Codecademy</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.codecademy.com/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('V2Vic2l0ZSUyMCUyRiUyMHRvb2w='); return false;">Website / tool</div>
@@ -1411,22 +1400,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UGFydGx5JTIwcGFpZA=='); return false;">Partly paid</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.codecademy.com/" class="no-external">
+<div class="listing-description">
+<a href="https://www.codecademy.com/" class="no-external-icon">
 <p>Interactive online lessons for learning to code in several languages, Python included.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.codecademy.com/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="22" data-categories="QXJ0aWNsZSUyQ1N0YXRpc3RpY3MlMkNSJTJDRW5nbGlzaCUyQ0NoZWF0JTIwc2hlZXQlMkNSZWdyZXNzaW9u">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://lindeloev.github.io/tests-as-linear/" class="no-external">Common statistical tests are linear models (cheat sheet)</a>
+<a href="https://lindeloev.github.io/tests-as-linear/" class="no-external-icon">Common statistical tests are linear models (cheat sheet)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://lindeloev.github.io/tests-as-linear/" class="no-external">by Jonas Kristoffer Lindeløv</a>
+<a href="https://lindeloev.github.io/tests-as-linear/" class="no-external-icon">by Jonas Kristoffer Lindeløv</a>
 </div>
 <div class="listing-categories">
 
@@ -1443,23 +1433,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UmVncmVzc2lvbg=='); return false;">Regression</div>
 
 </div>
-<div class="delink listing-description"><a href="https://lindeloev.github.io/tests-as-linear/" class="no-external">
+<div class="listing-description">
+<a href="https://lindeloev.github.io/tests-as-linear/" class="no-external-icon">
 <p>A cheat sheet showing how common statistical tests correspond to linear models.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://lindeloev.github.io/tests-as-linear/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="23" data-categories="UmVzb3VyY2UlMjBsaXN0JTJDUHJvZ3JhbW1pbmclMkNNYWNoaW5lJTIwbGVhcm5pbmclMkNNYXRoZW1hdGljcyUyQ0VuZ2xpc2glMkNWaWRlbyUyMGxlY3R1cmVz">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://github.com/Developer-Y/cs-video-courses" class="no-external">Computer science courses with video lectures</a>
+<a href="https://github.com/Developer-Y/cs-video-courses" class="no-external-icon">Computer science courses with video lectures</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://github.com/Developer-Y/cs-video-courses" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('UmVzb3VyY2UlMjBsaXN0'); return false;">Resource list</div>
@@ -1475,23 +1463,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('VmlkZW8lMjBsZWN0dXJlcw=='); return false;">Video lectures</div>
 
 </div>
-<div class="delink listing-description"><a href="https://github.com/Developer-Y/cs-video-courses" class="no-external">
+<div class="listing-description">
+<a href="https://github.com/Developer-Y/cs-video-courses" class="no-external-icon">
 <p>A curated list of hundreds of university computer science courses with video lectures.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://github.com/Developer-Y/cs-video-courses" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="24" data-categories="T25saW5lJTIwY291cnNlJTJDR2VuZXJhbCUyQ0VuZ2xpc2glMkNQbGF0Zm9ybSUyQ1BhcnRseSUyMHBhaWQ=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.coursera.org/" class="no-external">Coursera</a>
+<a href="https://www.coursera.org/" class="no-external-icon">Coursera</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.coursera.org/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('T25saW5lJTIwY291cnNl'); return false;">Online course</div>
@@ -1505,22 +1491,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UGFydGx5JTIwcGFpZA=='); return false;">Partly paid</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.coursera.org/" class="no-external">
+<div class="listing-description">
+<a href="https://www.coursera.org/" class="no-external-icon">
 <p>A platform with many free online courses (some must be paid for).</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.coursera.org/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="25" data-categories="UHJlc2VudGF0aW9uJTJDT3BlbiUyMHNjaWVuY2UlMjAlMjYlMjByZXByb2R1Y2liaWxpdHklMkNJdGFsaWFuJTJDRGF0YSUyMG1hbmFnZW1lbnQlMkNTbGlkZXM=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://zenodo.org/records/20345771" class="no-external">Data Management Plan — resources (in Italian)</a>
+<a href="https://zenodo.org/records/20345771" class="no-external-icon">Data Management Plan — resources (in Italian)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://zenodo.org/records/20345771" class="no-external">by Luca Visentin, Filippo Vasone</a>
+<a href="https://zenodo.org/records/20345771" class="no-external-icon">by Luca Visentin, Filippo Vasone</a>
 </div>
 <div class="listing-categories">
 
@@ -1535,22 +1522,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('U2xpZGVz'); return false;">Slides</div>
 
 </div>
-<div class="delink listing-description"><a href="https://zenodo.org/records/20345771" class="no-external">
+<div class="listing-description">
+<a href="https://zenodo.org/records/20345771" class="no-external-icon">
 <p>A presentation (May 2026) collecting many links and resources on writing a Data Management Plan.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://zenodo.org/records/20345771" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="26" data-categories="Qm9vayUyQ01hY2hpbmUlMjBsZWFybmluZyUyQ0VuZ2xpc2glMkNBZHZhbmNlZCUyQ0RlZXAlMjBsZWFybmluZw==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.deeplearningbook.org/" class="no-external">Deep Learning</a>
+<a href="https://www.deeplearningbook.org/" class="no-external-icon">Deep Learning</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.deeplearningbook.org/" class="no-external">by Ian Goodfellow, Yoshua Bengio, Aaron Courville</a>
+<a href="https://www.deeplearningbook.org/" class="no-external-icon">by Ian Goodfellow, Yoshua Bengio, Aaron Courville</a>
 </div>
 <div class="listing-categories">
 
@@ -1565,22 +1553,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RGVlcCUyMGxlYXJuaW5n'); return false;">Deep learning</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.deeplearningbook.org/" class="no-external">
+<div class="listing-description">
+<a href="https://www.deeplearningbook.org/" class="no-external-icon">
 <p>A more advanced textbook on deep learning.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.deeplearningbook.org/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="27" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDRW5nbGlzaCUyQ0FkdmFuY2VkJTJDRGlmZmVyZW50aWFsJTIwZXF1YXRpb25z">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.jirka.org/diffyqs/" class="no-external">Differential Equations for Engineers (Diffy Qs)</a>
+<a href="https://www.jirka.org/diffyqs/" class="no-external-icon">Differential Equations for Engineers (Diffy Qs)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.jirka.org/diffyqs/" class="no-external">by Jiří Lebl</a>
+<a href="https://www.jirka.org/diffyqs/" class="no-external-icon">by Jiří Lebl</a>
 </div>
 <div class="listing-categories">
 
@@ -1595,22 +1584,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RGlmZmVyZW50aWFsJTIwZXF1YXRpb25z'); return false;">Differential equations</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.jirka.org/diffyqs/" class="no-external">
+<div class="listing-description">
+<a href="https://www.jirka.org/diffyqs/" class="no-external-icon">
 <p>A free book on differential equations.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.jirka.org/diffyqs/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="28" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDRW5nbGlzaCUyQ0Rpc2NyZXRlJTIwbWF0aGVtYXRpY3MlMkNFeGVyY2lzZXM=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://discrete.openmathbooks.org/" class="no-external">Discrete Mathematics: An Open Introduction</a>
+<a href="https://discrete.openmathbooks.org/" class="no-external-icon">Discrete Mathematics: An Open Introduction</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://discrete.openmathbooks.org/" class="no-external">by Oscar Levin</a>
+<a href="https://discrete.openmathbooks.org/" class="no-external-icon">by Oscar Levin</a>
 </div>
 <div class="listing-categories">
 
@@ -1625,22 +1615,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RXhlcmNpc2Vz'); return false;">Exercises</div>
 
 </div>
-<div class="delink listing-description"><a href="https://discrete.openmathbooks.org/" class="no-external">
+<div class="listing-description">
+<a href="https://discrete.openmathbooks.org/" class="no-external-icon">
 <p>A free, openly licensed textbook on discrete mathematics for computer science.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://discrete.openmathbooks.org/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="29" data-categories="VmlkZW8lMjBzZXJpZXMlMkNOZXVyb3NjaWVuY2UlMjAlMjYlMjBFRUclMkNFbmdsaXNoJTJDVmlkZW8lMjBsZWN0dXJlcyUyQ01BVExBQiUyQ1NpZ25hbCUyMHByb2Nlc3Npbmc=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.youtube.com/watch?v=QQ5NIIqEMNk" class="no-external">EEG data analysis lecturelets</a>
+<a href="https://www.youtube.com/watch?v=QQ5NIIqEMNk" class="no-external-icon">EEG data analysis lecturelets</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.youtube.com/watch?v=QQ5NIIqEMNk" class="no-external">by Mike X Cohen</a>
+<a href="https://www.youtube.com/watch?v=QQ5NIIqEMNk" class="no-external-icon">by Mike X Cohen</a>
 </div>
 <div class="listing-categories">
 
@@ -1657,22 +1648,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('U2lnbmFsJTIwcHJvY2Vzc2luZw=='); return false;">Signal processing</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.youtube.com/watch?v=QQ5NIIqEMNk" class="no-external">
+<div class="listing-description">
+<a href="https://www.youtube.com/watch?v=QQ5NIIqEMNk" class="no-external-icon">
 <p>Free, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.youtube.com/watch?v=QQ5NIIqEMNk" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="30" data-categories="Qm9vayUyQ09wZW4lMjBzY2llbmNlJTIwJTI2JTIwcmVwcm9kdWNpYmlsaXR5JTJDU3RhdGlzdGljcyUyQ0VuZ2xpc2glMkNFeHBlcmltZW50YWwlMjBkZXNpZ24=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://experimentology.io/" class="no-external">Experimentology: An Open Science Approach to Experimental Psychology Methods</a>
+<a href="https://experimentology.io/" class="no-external-icon">Experimentology: An Open Science Approach to Experimental Psychology Methods</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://experimentology.io/" class="no-external">by Michael C. Frank et al.</a>
+<a href="https://experimentology.io/" class="no-external-icon">by Michael C. Frank et al.</a>
 </div>
 <div class="listing-categories">
 
@@ -1687,23 +1679,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RXhwZXJpbWVudGFsJTIwZGVzaWdu'); return false;">Experimental design</div>
 
 </div>
-<div class="delink listing-description"><a href="https://experimentology.io/" class="no-external">
+<div class="listing-description">
+<a href="https://experimentology.io/" class="no-external-icon">
 <p>A free online book on open science and experimental design.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://experimentology.io/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="31" data-categories="V2Vic2l0ZSUyMCUyRiUyMHRvb2wlMkNHZW5lcmFsJTJDRW5nbGlzaCUyQ0ltYWdlcyUyQ1BhcnRseSUyMHBhaWQ=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.freepik.com/" class="no-external">Freepik</a>
+<a href="https://www.freepik.com/" class="no-external-icon">Freepik</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.freepik.com/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('V2Vic2l0ZSUyMCUyRiUyMHRvb2w='); return false;">Website / tool</div>
@@ -1717,23 +1707,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UGFydGx5JTIwcGFpZA=='); return false;">Partly paid</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.freepik.com/" class="no-external">
+<div class="listing-description">
+<a href="https://www.freepik.com/" class="no-external-icon">
 <p>Images for slides and papers. Remember to filter for free images and check the license.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.freepik.com/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="32" data-categories="VHV0b3JpYWwlMkNQcm9ncmFtbWluZyUyQ09wZW4lMjBzY2llbmNlJTIwJTI2JTIwcmVwcm9kdWNpYmlsaXR5JTJDRW5nbGlzaCUyQ0dpdA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.atlassian.com/git/tutorials" class="no-external">Git tutorials (Atlassian)</a>
+<a href="https://www.atlassian.com/git/tutorials" class="no-external-icon">Git tutorials (Atlassian)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.atlassian.com/git/tutorials" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VHV0b3JpYWw='); return false;">Tutorial</div>
@@ -1747,22 +1735,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('R2l0'); return false;">Git</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.atlassian.com/git/tutorials" class="no-external">
+<div class="listing-description">
+<a href="https://www.atlassian.com/git/tutorials" class="no-external-icon">
 <p>Tutorials on Git, from the basics to advanced workflows.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.atlassian.com/git/tutorials" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="33" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDU3RhdGlzdGljcyUyQ0VuZ2xpc2glMkNQcm9iYWJpbGl0eQ==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://math.dartmouth.edu/~prob/prob/prob.pdf" class="no-external">Grinstead and Snell’s Introduction to Probability</a>
+<a href="https://math.dartmouth.edu/~prob/prob/prob.pdf" class="no-external-icon">Grinstead and Snell’s Introduction to Probability</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://math.dartmouth.edu/~prob/prob/prob.pdf" class="no-external">by Charles M. Grinstead, J. Laurie Snell</a>
+<a href="https://math.dartmouth.edu/~prob/prob/prob.pdf" class="no-external-icon">by Charles M. Grinstead, J. Laurie Snell</a>
 </div>
 <div class="listing-categories">
 
@@ -1777,22 +1766,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvYmFiaWxpdHk='); return false;">Probability</div>
 
 </div>
-<div class="delink listing-description"><a href="https://math.dartmouth.edu/~prob/prob/prob.pdf" class="no-external">
+<div class="listing-description">
+<a href="https://math.dartmouth.edu/~prob/prob/prob.pdf" class="no-external-icon">
 <p>A free book on probability (GNU Free Documentation License).</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://math.dartmouth.edu/~prob/prob/prob.pdf" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="34" data-categories="Qm9vayUyQ0NhdXNhbCUyMGluZmVyZW5jZSUyQ1N0YXRpc3RpY3MlMkNSJTJDRW5nbGlzaCUyQ1JlZ3Jlc3Npb24=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://peopleanalytics-regression-book.org/causal_inference.html" class="no-external">Handbook of Regression Modeling in People Analytics (causal inference chapter)</a>
+<a href="https://peopleanalytics-regression-book.org/causal_inference.html" class="no-external-icon">Handbook of Regression Modeling in People Analytics (causal inference chapter)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://peopleanalytics-regression-book.org/causal_inference.html" class="no-external">by Keith McNulty</a>
+<a href="https://peopleanalytics-regression-book.org/causal_inference.html" class="no-external-icon">by Keith McNulty</a>
 </div>
 <div class="listing-categories">
 
@@ -1809,22 +1799,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UmVncmVzc2lvbg=='); return false;">Regression</div>
 
 </div>
-<div class="delink listing-description"><a href="https://peopleanalytics-regression-book.org/causal_inference.html" class="no-external">
+<div class="listing-description">
+<a href="https://peopleanalytics-regression-book.org/causal_inference.html" class="no-external-icon">
 <p>The chapter on causal inference of a free book on regression modeling.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://peopleanalytics-regression-book.org/causal_inference.html" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="35" data-categories="T25saW5lJTIwY291cnNlJTJDQ2F1c2FsJTIwaW5mZXJlbmNlJTJDTWFjaGluZSUyMGxlYXJuaW5nJTJDRW5nbGlzaCUyQ1ZpZGVvJTIwbGVjdHVyZXM=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.bradyneal.com/causal-inference-course" class="no-external">Introduction to Causal Inference (course)</a>
+<a href="https://www.bradyneal.com/causal-inference-course" class="no-external-icon">Introduction to Causal Inference (course)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.bradyneal.com/causal-inference-course" class="no-external">by Brady Neal</a>
+<a href="https://www.bradyneal.com/causal-inference-course" class="no-external-icon">by Brady Neal</a>
 </div>
 <div class="listing-categories">
 
@@ -1839,22 +1830,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('VmlkZW8lMjBsZWN0dXJlcw=='); return false;">Video lectures</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.bradyneal.com/causal-inference-course" class="no-external">
+<div class="listing-description">
+<a href="https://www.bradyneal.com/causal-inference-course" class="no-external-icon">
 <p>A free course on causal inference from a machine learning perspective, with lecture videos and a book draft.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.bradyneal.com/causal-inference-course" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="36" data-categories="Qm9vayUyQ0RhdGElMjBzY2llbmNlJTJDUiUyQ1N0YXRpc3RpY3MlMkNFbmdsaXNo">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://rafalab.dfci.harvard.edu/dsbook-part-1/" class="no-external">Introduction to Data Science</a>
+<a href="https://rafalab.dfci.harvard.edu/dsbook-part-1/" class="no-external-icon">Introduction to Data Science</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://rafalab.dfci.harvard.edu/dsbook-part-1/" class="no-external">by Rafael A. Irizarry</a>
+<a href="https://rafalab.dfci.harvard.edu/dsbook-part-1/" class="no-external-icon">by Rafael A. Irizarry</a>
 </div>
 <div class="listing-categories">
 
@@ -1869,22 +1861,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://rafalab.dfci.harvard.edu/dsbook-part-1/" class="no-external">
-</a><p><a href="https://rafalab.dfci.harvard.edu/dsbook-part-1/" class="no-external">A free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms (</a><a href="https://rafalab.dfci.harvard.edu/dsbook-part-2/">part 2</a>).</p>
+<div class="listing-description">
+<a href="https://rafalab.dfci.harvard.edu/dsbook-part-1/" class="no-external-icon">
+<p>A free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms (<span>part 2</span>).</p>
+</a>
 </div>
 </div>
 <div class="metadata">
-<a href="https://rafalab.dfci.harvard.edu/dsbook-part-1/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="37" data-categories="VmlkZW8lMjBzZXJpZXMlMkNOZXVyb3NjaWVuY2UlMjAlMjYlMjBFRUclMkNFbmdsaXNoJTJDVmlkZW8lMjBsZWN0dXJlcyUyQ01FRw==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5" class="no-external">Introduction to EEG/MEG analysis</a>
+<a href="https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5" class="no-external-icon">Introduction to EEG/MEG analysis</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5" class="no-external">by Olaf Hauk</a>
+<a href="https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5" class="no-external-icon">by Olaf Hauk</a>
 </div>
 <div class="listing-categories">
 
@@ -1899,23 +1892,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('TUVH'); return false;">MEG</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5" class="no-external">
+<div class="listing-description">
+<a href="https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5" class="no-external-icon">
 <p>A lecture series on EEG and MEG analysis.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="38" data-categories="VHV0b3JpYWwlMkNQc3ljaG9tZXRyaWNzJTJDU3RhdGlzdGljcyUyQ1IlMkNFbmdsaXNoJTJDQmVnaW5uZXIlMkNTRU0=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://rpubs.com/Agrele/SEM" class="no-external">Introduction to Structural Equation Modeling</a>
+<a href="https://rpubs.com/Agrele/SEM" class="no-external-icon">Introduction to Structural Equation Modeling</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://rpubs.com/Agrele/SEM" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VHV0b3JpYWw='); return false;">Tutorial</div>
@@ -1933,22 +1924,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('U0VN'); return false;">SEM</div>
 
 </div>
-<div class="delink listing-description"><a href="https://rpubs.com/Agrele/SEM" class="no-external">
+<div class="listing-description">
+<a href="https://rpubs.com/Agrele/SEM" class="no-external-icon">
 <p>An introductory tutorial on structural equation modeling in R.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://rpubs.com/Agrele/SEM" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="39" data-categories="Qm9vayUyQ1N0YXRpc3RpY3MlMkNFbmdsaXNoJTJDQmVnaW5uZXIlMkNFeGVyY2lzZXM=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://openstax.org/details/books/introductory-statistics-2e" class="no-external">Introductory Statistics (OpenStax)</a>
+<a href="https://openstax.org/details/books/introductory-statistics-2e" class="no-external-icon">Introductory Statistics (OpenStax)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://openstax.org/details/books/introductory-statistics-2e" class="no-external">by OpenStax</a>
+<a href="https://openstax.org/details/books/introductory-statistics-2e" class="no-external-icon">by OpenStax</a>
 </div>
 <div class="listing-categories">
 
@@ -1963,23 +1955,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RXhlcmNpc2Vz'); return false;">Exercises</div>
 
 </div>
-<div class="delink listing-description"><a href="https://openstax.org/details/books/introductory-statistics-2e" class="no-external">
+<div class="listing-description">
+<a href="https://openstax.org/details/books/introductory-statistics-2e" class="no-external-icon">
 <p>A detailed, openly licensed introductory statistics textbook.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://openstax.org/details/books/introductory-statistics-2e" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="40" data-categories="T25saW5lJTIwY291cnNlJTJDTWF0aGVtYXRpY3MlMkNHZW5lcmFsJTJDRW5nbGlzaCUyQ0JlZ2lubmVyJTJDUGxhdGZvcm0lMkNDYWxjdWx1cyUyQ0xpbmVhciUyMGFsZ2VicmE=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.khanacademy.org/" class="no-external">Khan Academy</a>
+<a href="https://www.khanacademy.org/" class="no-external-icon">Khan Academy</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.khanacademy.org/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('T25saW5lJTIwY291cnNl'); return false;">Online course</div>
@@ -1999,23 +1989,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('TGluZWFyJTIwYWxnZWJyYQ=='); return false;">Linear algebra</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.khanacademy.org/" class="no-external">
+<div class="listing-description">
+<a href="https://www.khanacademy.org/" class="no-external-icon">
 <p>Free online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.khanacademy.org/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="41" data-categories="VHV0b3JpYWwlMkNQcm9ncmFtbWluZyUyQ0VuZ2xpc2glMkNCZWdpbm5lciUyQ0phdmFTY3JpcHQlMkNJbnRlcmFjdGl2ZSUyQ1BhcnRseSUyMHBhaWQ=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://learnjavascript.online/" class="no-external">Learn JavaScript</a>
+<a href="https://learnjavascript.online/" class="no-external-icon">Learn JavaScript</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://learnjavascript.online/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VHV0b3JpYWw='); return false;">Tutorial</div>
@@ -2033,22 +2021,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UGFydGx5JTIwcGFpZA=='); return false;">Partly paid</div>
 
 </div>
-<div class="delink listing-description"><a href="https://learnjavascript.online/" class="no-external">
+<div class="listing-description">
+<a href="https://learnjavascript.online/" class="no-external-icon">
 <p>An interactive JavaScript course.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://learnjavascript.online/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="42" data-categories="Qm9vayUyQ1N0YXRpc3RpY3MlMkNSJTJDRW5nbGlzaCUyQ1NpbXVsYXRpb24lMkNNaXhlZCUyMG1vZGVscyUyQ1JlZ3Jlc3Npb24=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://psyteachr.github.io/stat-models-v1/" class="no-external">Learning Statistical Models Through Simulation in R</a>
+<a href="https://psyteachr.github.io/stat-models-v1/" class="no-external-icon">Learning Statistical Models Through Simulation in R</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://psyteachr.github.io/stat-models-v1/" class="no-external">by Dale J. Barr</a>
+<a href="https://psyteachr.github.io/stat-models-v1/" class="no-external-icon">by Dale J. Barr</a>
 </div>
 <div class="listing-categories">
 
@@ -2067,22 +2056,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UmVncmVzc2lvbg=='); return false;">Regression</div>
 
 </div>
-<div class="delink listing-description"><a href="https://psyteachr.github.io/stat-models-v1/" class="no-external">
+<div class="listing-description">
+<a href="https://psyteachr.github.io/stat-models-v1/" class="no-external-icon">
 <p>Learning statistics through simulations in R, from regression to linear mixed-effects models.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://psyteachr.github.io/stat-models-v1/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="43" data-categories="Qm9vayUyQ1N0YXRpc3RpY3MlMkNSJTJDRW5nbGlzaCUyQ0JlZ2lubmVy">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://learningstatisticswithr.com/" class="no-external">Learning statistics with R</a>
+<a href="https://learningstatisticswithr.com/" class="no-external-icon">Learning statistics with R</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://learningstatisticswithr.com/" class="no-external">by Danielle Navarro</a>
+<a href="https://learningstatisticswithr.com/" class="no-external-icon">by Danielle Navarro</a>
 </div>
 <div class="listing-categories">
 
@@ -2097,22 +2087,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QmVnaW5uZXI='); return false;">Beginner</div>
 
 </div>
-<div class="delink listing-description"><a href="https://learningstatisticswithr.com/" class="no-external">
+<div class="listing-description">
+<a href="https://learningstatisticswithr.com/" class="no-external-icon">
 <p>A free downloadable book to learn statistics with R, designed for psychology students.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://learningstatisticswithr.com/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="44" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDRW5nbGlzaCUyQ0xpbmVhciUyMGFsZ2VicmElMkNFeGVyY2lzZXM=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://hefferon.net/linearalgebra/" class="no-external">Linear Algebra (Hefferon)</a>
+<a href="https://hefferon.net/linearalgebra/" class="no-external-icon">Linear Algebra (Hefferon)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://hefferon.net/linearalgebra/" class="no-external">by Jim Hefferon</a>
+<a href="https://hefferon.net/linearalgebra/" class="no-external-icon">by Jim Hefferon</a>
 </div>
 <div class="listing-categories">
 
@@ -2127,22 +2118,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RXhlcmNpc2Vz'); return false;">Exercises</div>
 
 </div>
-<div class="delink listing-description"><a href="https://hefferon.net/linearalgebra/" class="no-external">
+<div class="listing-description">
+<a href="https://hefferon.net/linearalgebra/" class="no-external-icon">
 <p>A free, openly licensed textbook on linear algebra, with exercises and answers.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://hefferon.net/linearalgebra/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="45" data-categories="T25saW5lJTIwY291cnNlJTJDTWF0aGVtYXRpY3MlMkNFbmdsaXNoJTJDTGluZWFyJTIwYWxnZWJyYQ==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.edx.org/learn/linear-algebra/the-university-of-texas-at-austin-linear-algebra-foundations-to-frontiers" class="no-external">Linear Algebra: Foundations to Frontiers (LAFF)</a>
+<a href="https://www.edx.org/learn/linear-algebra/the-university-of-texas-at-austin-linear-algebra-foundations-to-frontiers" class="no-external-icon">Linear Algebra: Foundations to Frontiers (LAFF)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.edx.org/learn/linear-algebra/the-university-of-texas-at-austin-linear-algebra-foundations-to-frontiers" class="no-external">by The University of Texas at Austin</a>
+<a href="https://www.edx.org/learn/linear-algebra/the-university-of-texas-at-austin-linear-algebra-foundations-to-frontiers" class="no-external-icon">by The University of Texas at Austin</a>
 </div>
 <div class="listing-categories">
 
@@ -2155,23 +2147,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('TGluZWFyJTIwYWxnZWJyYQ=='); return false;">Linear algebra</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.edx.org/learn/linear-algebra/the-university-of-texas-at-austin-linear-algebra-foundations-to-frontiers" class="no-external">
+<div class="listing-description">
+<a href="https://www.edx.org/learn/linear-algebra/the-university-of-texas-at-austin-linear-algebra-foundations-to-frontiers" class="no-external-icon">
 <p>A free online course on linear algebra.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.edx.org/learn/linear-algebra/the-university-of-texas-at-austin-linear-algebra-foundations-to-frontiers" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="46" data-categories="T25saW5lJTIwY291cnNlJTJDR2VuZXJhbCUyQ0VuZ2xpc2glMkNQbGF0Zm9ybQ==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://ocw.mit.edu/" class="no-external">MIT OpenCourseWare</a>
+<a href="https://ocw.mit.edu/" class="no-external-icon">MIT OpenCourseWare</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://ocw.mit.edu/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('T25saW5lJTIwY291cnNl'); return false;">Online course</div>
@@ -2183,22 +2173,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UGxhdGZvcm0='); return false;">Platform</div>
 
 </div>
-<div class="delink listing-description"><a href="https://ocw.mit.edu/" class="no-external">
+<div class="listing-description">
+<a href="https://ocw.mit.edu/" class="no-external-icon">
 <p>Free course materials from the Massachusetts Institute of Technology.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://ocw.mit.edu/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="47" data-categories="VHV0b3JpYWwlMkNDYXVzYWwlMjBpbmZlcmVuY2UlMkNTdGF0aXN0aWNzJTJDRW5nbGlzaCUyQ1Byb3BlbnNpdHklMjBzY29yZXM=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://danieljordanviray.github.io/applied-data-science-lab/causal-inference/matching-and-propensity-scores/matching-and-propensity-scores.html" class="no-external">Matching and propensity score matching: the practical playbook</a>
+<a href="https://danieljordanviray.github.io/applied-data-science-lab/causal-inference/matching-and-propensity-scores/matching-and-propensity-scores.html" class="no-external-icon">Matching and propensity score matching: the practical playbook</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://danieljordanviray.github.io/applied-data-science-lab/causal-inference/matching-and-propensity-scores/matching-and-propensity-scores.html" class="no-external">by Daniel Jordan Viray</a>
+<a href="https://danieljordanviray.github.io/applied-data-science-lab/causal-inference/matching-and-propensity-scores/matching-and-propensity-scores.html" class="no-external-icon">by Daniel Jordan Viray</a>
 </div>
 <div class="listing-categories">
 
@@ -2213,22 +2204,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvcGVuc2l0eSUyMHNjb3Jlcw=='); return false;">Propensity scores</div>
 
 </div>
-<div class="delink listing-description"><a href="https://danieljordanviray.github.io/applied-data-science-lab/causal-inference/matching-and-propensity-scores/matching-and-propensity-scores.html" class="no-external">
+<div class="listing-description">
+<a href="https://danieljordanviray.github.io/applied-data-science-lab/causal-inference/matching-and-propensity-scores/matching-and-propensity-scores.html" class="no-external-icon">
 <p>A practical guide to matching and propensity score methods.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://danieljordanviray.github.io/applied-data-science-lab/causal-inference/matching-and-propensity-scores/matching-and-propensity-scores.html" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="48" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDRGF0YSUyMHNjaWVuY2UlMkNFbmdsaXNoJTJDQWR2YW5jZWQ=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://mathematical-tours.github.io/book/" class="no-external">Mathematical Foundations of Data Sciences</a>
+<a href="https://mathematical-tours.github.io/book/" class="no-external-icon">Mathematical Foundations of Data Sciences</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://mathematical-tours.github.io/book/" class="no-external">by Gabriel Peyré</a>
+<a href="https://mathematical-tours.github.io/book/" class="no-external-icon">by Gabriel Peyré</a>
 </div>
 <div class="listing-categories">
 
@@ -2243,22 +2235,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QWR2YW5jZWQ='); return false;">Advanced</div>
 
 </div>
-<div class="delink listing-description"><a href="https://mathematical-tours.github.io/book/" class="no-external">
-</a><p><a href="https://mathematical-tours.github.io/book/" class="no-external">A book on the mathematics of data science. See also the other </a><a href="https://github.com/mathematical-tours">Mathematical Tours</a> resources.</p>
+<div class="listing-description">
+<a href="https://mathematical-tours.github.io/book/" class="no-external-icon">
+<p>A book on the mathematics of data science. See also the other <span>Mathematical Tours</span> resources.</p>
+</a>
 </div>
 </div>
 <div class="metadata">
-<a href="https://mathematical-tours.github.io/book/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="49" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDRGF0YSUyMHNjaWVuY2UlMkNQeXRob24lMkNFbmdsaXNoJTJDTGluZWFyJTIwYWxnZWJyYQ==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://mmids-textbook.github.io/" class="no-external">Mathematical Methods in Data Science</a>
+<a href="https://mmids-textbook.github.io/" class="no-external-icon">Mathematical Methods in Data Science</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://mmids-textbook.github.io/" class="no-external">by Sébastien Roch</a>
+<a href="https://mmids-textbook.github.io/" class="no-external-icon">by Sébastien Roch</a>
 </div>
 <div class="listing-categories">
 
@@ -2275,22 +2268,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('TGluZWFyJTIwYWxnZWJyYQ=='); return false;">Linear algebra</div>
 
 </div>
-<div class="delink listing-description"><a href="https://mmids-textbook.github.io/" class="no-external">
+<div class="listing-description">
+<a href="https://mmids-textbook.github.io/" class="no-external-icon">
 <p>A textbook on the mathematical methods behind data science, with Python code.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://mmids-textbook.github.io/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="50" data-categories="T25saW5lJTIwY291cnNlJTJDTWF0aGVtYXRpY3MlMkNOZXVyb3NjaWVuY2UlMjAlMjYlMjBFRUclMkNDb2duaXRpdmUlMjBzY2llbmNlJTJDRW5nbGlzaCUyQ0JlZ2lubmVyJTJDTGluZWFyJTIwYWxnZWJyYQ==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.cns.nyu.edu/~eero/math-tools/" class="no-external">Mathematical Tools for Neural and Cognitive Science</a>
+<a href="https://www.cns.nyu.edu/~eero/math-tools/" class="no-external-icon">Mathematical Tools for Neural and Cognitive Science</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.cns.nyu.edu/~eero/math-tools/" class="no-external">by Eero Simoncelli (NYU)</a>
+<a href="https://www.cns.nyu.edu/~eero/math-tools/" class="no-external-icon">by Eero Simoncelli (NYU)</a>
 </div>
 <div class="listing-categories">
 
@@ -2309,22 +2303,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('TGluZWFyJTIwYWxnZWJyYQ=='); return false;">Linear algebra</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.cns.nyu.edu/~eero/math-tools/" class="no-external">
+<div class="listing-description">
+<a href="https://www.cns.nyu.edu/~eero/math-tools/" class="no-external-icon">
 <p>A course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.cns.nyu.edu/~eero/math-tools/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="51" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDRW5nbGlzaCUyQ1Byb29mcyUyQ0Rpc2NyZXRlJTIwbWF0aGVtYXRpY3M=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf" class="no-external">Mathematics for Computer Science</a>
+<a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf" class="no-external-icon">Mathematics for Computer Science</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf" class="no-external">by Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)</a>
+<a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf" class="no-external-icon">by Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)</a>
 </div>
 <div class="listing-categories">
 
@@ -2339,22 +2334,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RGlzY3JldGUlMjBtYXRoZW1hdGljcw=='); return false;">Discrete mathematics</div>
 
 </div>
-<div class="delink listing-description"><a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf" class="no-external">
+<div class="listing-description">
+<a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf" class="no-external-icon">
 <p>A free book on mathematics for computer science, with interesting parts on proofs and demonstrations.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="52" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDTWFjaGluZSUyMGxlYXJuaW5nJTJDRW5nbGlzaCUyQ0xpbmVhciUyMGFsZ2VicmElMkNDYWxjdWx1cyUyQ1Byb2JhYmlsaXR5">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://mml-book.github.io/" class="no-external">Mathematics for Machine Learning</a>
+<a href="https://mml-book.github.io/" class="no-external-icon">Mathematics for Machine Learning</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://mml-book.github.io/" class="no-external">by Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong</a>
+<a href="https://mml-book.github.io/" class="no-external-icon">by Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong</a>
 </div>
 <div class="listing-categories">
 
@@ -2373,22 +2369,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvYmFiaWxpdHk='); return false;">Probability</div>
 
 </div>
-<div class="delink listing-description"><a href="https://mml-book.github.io/" class="no-external">
+<div class="listing-description">
+<a href="https://mml-book.github.io/" class="no-external-icon">
 <p>Linear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://mml-book.github.io/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="53" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDTWFjaGluZSUyMGxlYXJuaW5nJTJDRW5nbGlzaCUyQ0xpbmVhciUyMGFsZ2VicmElMkNQcm9iYWJpbGl0eQ==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://gwthomas.github.io/docs/math4ml.pdf" class="no-external">Mathematics for Machine Learning (lecture notes)</a>
+<a href="https://gwthomas.github.io/docs/math4ml.pdf" class="no-external-icon">Mathematics for Machine Learning (lecture notes)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://gwthomas.github.io/docs/math4ml.pdf" class="no-external">by Garrett Thomas (UC Berkeley)</a>
+<a href="https://gwthomas.github.io/docs/math4ml.pdf" class="no-external-icon">by Garrett Thomas (UC Berkeley)</a>
 </div>
 <div class="listing-categories">
 
@@ -2405,22 +2402,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvYmFiaWxpdHk='); return false;">Probability</div>
 
 </div>
-<div class="delink listing-description"><a href="https://gwthomas.github.io/docs/math4ml.pdf" class="no-external">
+<div class="listing-description">
+<a href="https://gwthomas.github.io/docs/math4ml.pdf" class="no-external-icon">
 <p>Compact notes on the mathematics needed for machine learning.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://gwthomas.github.io/docs/math4ml.pdf" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="54" data-categories="VHV0b3JpYWwlMkNTdGF0aXN0aWNzJTJDUiUyQ0VuZ2xpc2glMkNCZWdpbm5lciUyQ01peGVkJTIwbW9kZWxzJTJDUmVncmVzc2lvbg==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf" class="no-external">Mixed models in R — tutorial 1 (linear models)</a>
+<a href="https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf" class="no-external-icon">Mixed models in R — tutorial 1 (linear models)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf" class="no-external">by Bodo Winter</a>
+<a href="https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf" class="no-external-icon">by Bodo Winter</a>
 </div>
 <div class="listing-categories">
 
@@ -2439,22 +2437,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UmVncmVzc2lvbg=='); return false;">Regression</div>
 
 </div>
-<div class="delink listing-description"><a href="https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf" class="no-external">
+<div class="listing-description">
+<a href="https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf" class="no-external-icon">
 <p>The first of two plain-language guides to (mixed effects) models in R.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="55" data-categories="VHV0b3JpYWwlMkNTdGF0aXN0aWNzJTJDUiUyQ0VuZ2xpc2glMkNCZWdpbm5lciUyQ01peGVkJTIwbW9kZWxz">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf" class="no-external">Mixed models in R — tutorial 2 (mixed effects models)</a>
+<a href="https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf" class="no-external-icon">Mixed models in R — tutorial 2 (mixed effects models)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf" class="no-external">by Bodo Winter</a>
+<a href="https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf" class="no-external-icon">by Bodo Winter</a>
 </div>
 <div class="listing-categories">
 
@@ -2471,22 +2470,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('TWl4ZWQlMjBtb2RlbHM='); return false;">Mixed models</div>
 
 </div>
-<div class="delink listing-description"><a href="https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf" class="no-external">
+<div class="listing-description">
+<a href="https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf" class="no-external-icon">
 <p>The second of two plain-language guides to mixed effects models in R.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="56" data-categories="T25saW5lJTIwY291cnNlJTJDTWF0aGVtYXRpY3MlMkNFbmdsaXNoJTJDQ2FsY3VsdXM=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://ximera.osu.edu/mooculus" class="no-external">Mooculus</a>
+<a href="https://ximera.osu.edu/mooculus" class="no-external-icon">Mooculus</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://ximera.osu.edu/mooculus" class="no-external">by The Ohio State University</a>
+<a href="https://ximera.osu.edu/mooculus" class="no-external-icon">by The Ohio State University</a>
 </div>
 <div class="listing-categories">
 
@@ -2499,22 +2499,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('Q2FsY3VsdXM='); return false;">Calculus</div>
 
 </div>
-<div class="delink listing-description"><a href="https://ximera.osu.edu/mooculus" class="no-external">
+<div class="listing-description">
+<a href="https://ximera.osu.edu/mooculus" class="no-external-icon">
 <p>A free course on calculus with a free accompanying book.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://ximera.osu.edu/mooculus" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="57" data-categories="Qm9vayUyQ01hdGhlbWF0aWNzJTJDRW5nbGlzaCUyQ0NhbGN1bHVzJTJDQmVnaW5uZXI=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://ia800506.us.archive.org/35/items/mooculus-calc1-book/mooculus.pdf" class="no-external">Mooculus — Calculus One (book)</a>
+<a href="https://ia800506.us.archive.org/35/items/mooculus-calc1-book/mooculus.pdf" class="no-external-icon">Mooculus — Calculus One (book)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://ia800506.us.archive.org/35/items/mooculus-calc1-book/mooculus.pdf" class="no-external">by The Ohio State University</a>
+<a href="https://ia800506.us.archive.org/35/items/mooculus-calc1-book/mooculus.pdf" class="no-external-icon">by The Ohio State University</a>
 </div>
 <div class="listing-categories">
 
@@ -2529,23 +2530,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QmVnaW5uZXI='); return false;">Beginner</div>
 
 </div>
-<div class="delink listing-description"><a href="https://ia800506.us.archive.org/35/items/mooculus-calc1-book/mooculus.pdf" class="no-external">
+<div class="listing-description">
+<a href="https://ia800506.us.archive.org/35/items/mooculus-calc1-book/mooculus.pdf" class="no-external-icon">
 <p>The book associated with the Mooculus course.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://ia800506.us.archive.org/35/items/mooculus-calc1-book/mooculus.pdf" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="58" data-categories="T25saW5lJTIwY291cnNlJTJDTWF0aGVtYXRpY3MlMkNEYXRhJTIwc2NpZW5jZSUyQ0VuZ2xpc2glMkNOZXR3b3JrJTIwc2NpZW5jZSUyQ0dyYXBoJTIwdGhlb3J5">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://net-science.github.io/" class="no-external">Network Science (course)</a>
+<a href="https://net-science.github.io/" class="no-external-icon">Network Science (course)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://net-science.github.io/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('T25saW5lJTIwY291cnNl'); return false;">Online course</div>
@@ -2561,23 +2560,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('R3JhcGglMjB0aGVvcnk='); return false;">Graph theory</div>
 
 </div>
-<div class="delink listing-description"><a href="https://net-science.github.io/" class="no-external">
+<div class="listing-description">
+<a href="https://net-science.github.io/" class="no-external-icon">
 <p>A course on network science.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://net-science.github.io/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="59" data-categories="VmlkZW8lMjBzZXJpZXMlMkNOZXVyb3NjaWVuY2UlMjAlMjYlMjBFRUclMkNEYXRhJTIwc2NpZW5jZSUyQ1B5dGhvbiUyQ0VuZ2xpc2glMkNWaWRlbyUyMGxlY3R1cmVzJTJDTmV1cm9pbWFnaW5n">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://neurohackademy.org/archive/" class="no-external">Neurohackademy lectures</a>
+<a href="https://neurohackademy.org/archive/" class="no-external-icon">Neurohackademy lectures</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://neurohackademy.org/archive/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VmlkZW8lMjBzZXJpZXM='); return false;">Video series</div>
@@ -2595,23 +2592,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('TmV1cm9pbWFnaW5n'); return false;">Neuroimaging</div>
 
 </div>
-<div class="delink listing-description"><a href="https://neurohackademy.org/archive/" class="no-external">
+<div class="listing-description">
+<a href="https://neurohackademy.org/archive/" class="no-external-icon">
 <p>Recorded lectures from the Neurohackademy summer school on neuroimaging and data science.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://neurohackademy.org/archive/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="60" data-categories="T25saW5lJTIwY291cnNlJTJDTmV1cm9zY2llbmNlJTIwJTI2JTIwRUVHJTJDTWFjaGluZSUyMGxlYXJuaW5nJTJDUHl0aG9uJTJDRW5nbGlzaCUyQ0NvbXB1dGF0aW9uYWwlMjBuZXVyb3NjaWVuY2U=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://github.com/NeuromatchAcademy/course-content" class="no-external">Neuromatch Academy course content</a>
+<a href="https://github.com/NeuromatchAcademy/course-content" class="no-external-icon">Neuromatch Academy course content</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://github.com/NeuromatchAcademy/course-content" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('T25saW5lJTIwY291cnNl'); return false;">Online course</div>
@@ -2627,23 +2622,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('Q29tcHV0YXRpb25hbCUyMG5ldXJvc2NpZW5jZQ=='); return false;">Computational neuroscience</div>
 
 </div>
-<div class="delink listing-description"><a href="https://github.com/NeuromatchAcademy/course-content" class="no-external">
+<div class="listing-description">
+<a href="https://github.com/NeuromatchAcademy/course-content" class="no-external-icon">
 <p>Materials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://github.com/NeuromatchAcademy/course-content" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="61" data-categories="V2Vic2l0ZSUyMCUyRiUyMHRvb2wlMkNHZW5lcmFsJTJDRW5nbGlzaCUyQ0ltYWdlcw==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.pngwing.com/" class="no-external">PNGWing</a>
+<a href="https://www.pngwing.com/" class="no-external-icon">PNGWing</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.pngwing.com/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('V2Vic2l0ZSUyMCUyRiUyMHRvb2w='); return false;">Website / tool</div>
@@ -2655,22 +2648,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('SW1hZ2Vz'); return false;">Images</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.pngwing.com/" class="no-external">
+<div class="listing-description">
+<a href="https://www.pngwing.com/" class="no-external-icon">
 <p>Free PNG images with transparent background. Remember to select free images and check the license.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.pngwing.com/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="62" data-categories="Qm9vayUyQ0Jpb3N0YXRpc3RpY3MlMkNSJTJDU3RhdGlzdGljcyUyQ0VuZ2xpc2glMkNCZWdpbm5lcg==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://practical-stats-med-r.netlify.app/" class="no-external">Practical Statistics in Medicine with R</a>
+<a href="https://practical-stats-med-r.netlify.app/" class="no-external-icon">Practical Statistics in Medicine with R</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://practical-stats-med-r.netlify.app/" class="no-external">by Konstantinos I. Bougioukas</a>
+<a href="https://practical-stats-med-r.netlify.app/" class="no-external-icon">by Konstantinos I. Bougioukas</a>
 </div>
 <div class="listing-categories">
 
@@ -2687,23 +2681,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QmVnaW5uZXI='); return false;">Beginner</div>
 
 </div>
-<div class="delink listing-description"><a href="https://practical-stats-med-r.netlify.app/" class="no-external">
+<div class="listing-description">
+<a href="https://practical-stats-med-r.netlify.app/" class="no-external-icon">
 <p>An introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://practical-stats-med-r.netlify.app/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="63" data-categories="T25saW5lJTIwY291cnNlJTJDQ29nbml0aXZlJTIwc2NpZW5jZSUyQ1Byb2dyYW1taW5nJTJDRW5nbGlzaCUyQ0JheWVzaWFu">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://faustocarcassi.com/pLoT_course/intro.html" class="no-external">Probabilistic Language of Thought (course)</a>
+<a href="https://faustocarcassi.com/pLoT_course/intro.html" class="no-external-icon">Probabilistic Language of Thought (course)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://faustocarcassi.com/pLoT_course/intro.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('T25saW5lJTIwY291cnNl'); return false;">Online course</div>
@@ -2717,22 +2709,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QmF5ZXNpYW4='); return false;">Bayesian</div>
 
 </div>
-<div class="delink listing-description"><a href="https://faustocarcassi.com/pLoT_course/intro.html" class="no-external">
+<div class="listing-description">
+<a href="https://faustocarcassi.com/pLoT_course/intro.html" class="no-external-icon">
 <p>A course on probabilistic language-of-thought models of cognition.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://faustocarcassi.com/pLoT_course/intro.html" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="64" data-categories="Qm9vayUyQ1N0YXRpc3RpY3MlMkNEYXRhJTIwc2NpZW5jZSUyQ01hdGhlbWF0aWNzJTJDRW5nbGlzaCUyQ1Byb2JhYmlsaXR5">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf" class="no-external">Probability and Statistics for Data Science</a>
+<a href="https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf" class="no-external-icon">Probability and Statistics for Data Science</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf" class="no-external">by Carlos Fernandez-Granda (NYU)</a>
+<a href="https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf" class="no-external-icon">by Carlos Fernandez-Granda (NYU)</a>
 </div>
 <div class="listing-categories">
 
@@ -2749,22 +2742,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UHJvYmFiaWxpdHk='); return false;">Probability</div>
 
 </div>
-<div class="delink listing-description"><a href="https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf" class="no-external">
+<div class="listing-description">
+<a href="https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf" class="no-external-icon">
 <p>Lecture notes on probability and statistics for data science.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="65" data-categories="Q291cnNlJTIwbWF0ZXJpYWxzJTJDU3RhdGlzdGljcyUyQ1BzeWNob21ldHJpY3MlMkNSJTJDRW5nbGlzaA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://pages.mtu.edu/~shanem/psy5220/index.html" class="no-external">Psychology and Human Factors in R II (PSY5220)</a>
+<a href="https://pages.mtu.edu/~shanem/psy5220/index.html" class="no-external-icon">Psychology and Human Factors in R II (PSY5220)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://pages.mtu.edu/~shanem/psy5220/index.html" class="no-external">by Shane Mueller (Michigan Tech)</a>
+<a href="https://pages.mtu.edu/~shanem/psy5220/index.html" class="no-external-icon">by Shane Mueller (Michigan Tech)</a>
 </div>
 <div class="listing-categories">
 
@@ -2779,23 +2773,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://pages.mtu.edu/~shanem/psy5220/index.html" class="no-external">
+<div class="listing-description">
+<a href="https://pages.mtu.edu/~shanem/psy5220/index.html" class="no-external-icon">
 <p>An online course on statistics and psychometrics in R.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://pages.mtu.edu/~shanem/psy5220/index.html" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="66" data-categories="VHV0b3JpYWwlMkNQcm9ncmFtbWluZyUyQ1B5dGhvbiUyQ0VuZ2xpc2glMkNCZWdpbm5lcg==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.pythontutorial.net/" class="no-external">Python Tutorial</a>
+<a href="https://www.pythontutorial.net/" class="no-external-icon">Python Tutorial</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.pythontutorial.net/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VHV0b3JpYWw='); return false;">Tutorial</div>
@@ -2809,22 +2801,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QmVnaW5uZXI='); return false;">Beginner</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.pythontutorial.net/" class="no-external">
+<div class="listing-description">
+<a href="https://www.pythontutorial.net/" class="no-external-icon">
 <p>A step-by-step Python tutorial.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.pythontutorial.net/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="67" data-categories="Qm9vayUyQ1B5dGhvbiUyQ0RhdGElMjBzY2llbmNlJTJDUHJvZ3JhbW1pbmclMkNFbmdsaXNoJTJDUGFuZGFz">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://wesmckinney.com/book/" class="no-external">Python for Data Analysis (3e)</a>
+<a href="https://wesmckinney.com/book/" class="no-external-icon">Python for Data Analysis (3e)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://wesmckinney.com/book/" class="no-external">by Wes McKinney</a>
+<a href="https://wesmckinney.com/book/" class="no-external-icon">by Wes McKinney</a>
 </div>
 <div class="listing-categories">
 
@@ -2841,22 +2834,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UGFuZGFz'); return false;">Pandas</div>
 
 </div>
-<div class="delink listing-description"><a href="https://wesmckinney.com/book/" class="no-external">
+<div class="listing-description">
+<a href="https://wesmckinney.com/book/" class="no-external-icon">
 <p>The open-access edition of the book on data analysis with Python and pandas.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://wesmckinney.com/book/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="68" data-categories="V2Vic2l0ZSUyMCUyRiUyMHRvb2wlMkNTdGF0aXN0aWNzJTJDRW5nbGlzaCUyQ0ludGVyYWN0aXZlJTJDVmlzdWFsJTIwZXhwbGFuYXRpb25zJTJDQmVnaW5uZXI=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://rpsychologist.com/viz" class="no-external">R Psychologist — interactive visualizations</a>
+<a href="https://rpsychologist.com/viz" class="no-external-icon">R Psychologist — interactive visualizations</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://rpsychologist.com/viz" class="no-external">by Kristoffer Magnusson</a>
+<a href="https://rpsychologist.com/viz" class="no-external-icon">by Kristoffer Magnusson</a>
 </div>
 <div class="listing-categories">
 
@@ -2873,22 +2867,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QmVnaW5uZXI='); return false;">Beginner</div>
 
 </div>
-<div class="delink listing-description"><a href="https://rpsychologist.com/viz" class="no-external">
+<div class="listing-description">
+<a href="https://rpsychologist.com/viz" class="no-external-icon">
 <p>Interactive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://rpsychologist.com/viz" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="69" data-categories="VHV0b3JpYWwlMkNNYXRoZW1hdGljcyUyQ1IlMkNFbmdsaXNoJTJDTGluZWFyJTIwYWxnZWJyYQ==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://alexander-pastukhov.github.io/cohen-linear-algebra/" class="no-external">R code for Cohen’s ‘Linear Algebra: Theory, Intuition, Code’</a>
+<a href="https://alexander-pastukhov.github.io/cohen-linear-algebra/" class="no-external-icon">R code for Cohen’s ‘Linear Algebra: Theory, Intuition, Code’</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://alexander-pastukhov.github.io/cohen-linear-algebra/" class="no-external">by Alexander Pastukhov</a>
+<a href="https://alexander-pastukhov.github.io/cohen-linear-algebra/" class="no-external-icon">by Alexander Pastukhov</a>
 </div>
 <div class="listing-categories">
 
@@ -2903,22 +2898,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('TGluZWFyJTIwYWxnZWJyYQ=='); return false;">Linear algebra</div>
 
 </div>
-<div class="delink listing-description"><a href="https://alexander-pastukhov.github.io/cohen-linear-algebra/" class="no-external">
+<div class="listing-description">
+<a href="https://alexander-pastukhov.github.io/cohen-linear-algebra/" class="no-external-icon">
 <p>An R version of the code associated with Mike X Cohen’s book on linear algebra (the book itself is commercial).</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://alexander-pastukhov.github.io/cohen-linear-algebra/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="70" data-categories="Qm9vayUyQ0RhdGElMjBzY2llbmNlJTJDUiUyQ1Byb2dyYW1taW5nJTJDRW5nbGlzaCUyQ0JlZ2lubmVyJTJDVGlkeXZlcnNl">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://r4ds.hadley.nz/" class="no-external">R for Data Science (2e)</a>
+<a href="https://r4ds.hadley.nz/" class="no-external-icon">R for Data Science (2e)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://r4ds.hadley.nz/" class="no-external">by Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund</a>
+<a href="https://r4ds.hadley.nz/" class="no-external-icon">by Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund</a>
 </div>
 <div class="listing-categories">
 
@@ -2937,22 +2933,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('VGlkeXZlcnNl'); return false;">Tidyverse</div>
 
 </div>
-<div class="delink listing-description"><a href="https://r4ds.hadley.nz/" class="no-external">
+<div class="listing-description">
+<a href="https://r4ds.hadley.nz/" class="no-external-icon">
 <p>A free online book on doing data science with R and the tidyverse.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://r4ds.hadley.nz/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="71" data-categories="T25saW5lJTIwY291cnNlJTJDT3BlbiUyMHNjaWVuY2UlMjAlMjYlMjByZXByb2R1Y2liaWxpdHklMkNFbmdsaXNo">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-ii-practices-and-tools-for-managing-comput/" class="no-external">Reproducible Research II: practices and tools for managing computations and data (MOOC)</a>
+<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-ii-practices-and-tools-for-managing-comput/" class="no-external-icon">Reproducible Research II: practices and tools for managing computations and data (MOOC)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-ii-practices-and-tools-for-managing-comput/" class="no-external">by Inria</a>
+<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-ii-practices-and-tools-for-managing-comput/" class="no-external-icon">by Inria</a>
 </div>
 <div class="listing-categories">
 
@@ -2963,22 +2960,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.fun-mooc.fr/en/courses/reproducible-research-ii-practices-and-tools-for-managing-comput/" class="no-external">
+<div class="listing-description">
+<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-ii-practices-and-tools-for-managing-comput/" class="no-external-icon">
 <p>The second MOOC of the series, on practices and tools for managing computations and data.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-ii-practices-and-tools-for-managing-comput/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="72" data-categories="T25saW5lJTIwY291cnNlJTJDT3BlbiUyMHNjaWVuY2UlMjAlMjYlMjByZXByb2R1Y2liaWxpdHklMkNFbmdsaXNo">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-methodological-principles-transparent-scie/" class="no-external">Reproducible research: methodological principles for transparent science (MOOC)</a>
+<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-methodological-principles-transparent-scie/" class="no-external-icon">Reproducible research: methodological principles for transparent science (MOOC)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-methodological-principles-transparent-scie/" class="no-external">by Inria</a>
+<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-methodological-principles-transparent-scie/" class="no-external-icon">by Inria</a>
 </div>
 <div class="listing-categories">
 
@@ -2989,22 +2987,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.fun-mooc.fr/en/courses/reproducible-research-methodological-principles-transparent-scie/" class="no-external">
+<div class="listing-description">
+<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-methodological-principles-transparent-scie/" class="no-external-icon">
 <p>A continuously open MOOC on methodological principles for open and transparent science. It deals in a practical way with note-taking, computational documentation and replicability of analyses.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.fun-mooc.fr/en/courses/reproducible-research-methodological-principles-transparent-scie/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="73" data-categories="Qm9vayUyQ1NjaWVudGlmaWMlMjB3cml0aW5nJTJDRW5nbGlzaA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://link.springer.com/book/10.1007/978-3-030-64865-7" class="no-external">Research Methodology and Scientific Writing</a>
+<a href="https://link.springer.com/book/10.1007/978-3-030-64865-7" class="no-external-icon">Research Methodology and Scientific Writing</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://link.springer.com/book/10.1007/978-3-030-64865-7" class="no-external">by C. George Thomas</a>
+<a href="https://link.springer.com/book/10.1007/978-3-030-64865-7" class="no-external-icon">by C. George Thomas</a>
 </div>
 <div class="listing-categories">
 
@@ -3015,23 +3014,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://link.springer.com/book/10.1007/978-3-030-64865-7" class="no-external">
+<div class="listing-description">
+<a href="https://link.springer.com/book/10.1007/978-3-030-64865-7" class="no-external-icon">
 <p>A free e-book (Springer) on research methodology and scientific writing.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://link.springer.com/book/10.1007/978-3-030-64865-7" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="74" data-categories="Q291cnNlJTIwbWF0ZXJpYWxzJTJDTmV1cm9zY2llbmNlJTIwJTI2JTIwRUVHJTJDRW5nbGlzaCUyQ1NQTSUyQ01BVExBQiUyQ01FRw==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/" class="no-external">SPM course for M/EEG (UCL)</a>
+<a href="https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/" class="no-external-icon">SPM course for M/EEG (UCL)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('Q291cnNlJTIwbWF0ZXJpYWxz'); return false;">Course materials</div>
@@ -3047,23 +3044,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('TUVH'); return false;">MEG</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/" class="no-external">
+<div class="listing-description">
+<a href="https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/" class="no-external-icon">
 <p>UCL provides free materials (slides and videos) of the SPM course.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="75" data-categories="VHV0b3JpYWwlMkNQcm9ncmFtbWluZyUyQ0VuZ2xpc2glMkNCZWdpbm5lciUyQ1NRTCUyQ0ludGVyYWN0aXZlJTJDRXhlcmNpc2Vz">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://sqlbolt.com/" class="no-external">SQLBolt</a>
+<a href="https://sqlbolt.com/" class="no-external-icon">SQLBolt</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://sqlbolt.com/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VHV0b3JpYWw='); return false;">Tutorial</div>
@@ -3081,23 +3076,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RXhlcmNpc2Vz'); return false;">Exercises</div>
 
 </div>
-<div class="delink listing-description"><a href="https://sqlbolt.com/" class="no-external">
+<div class="listing-description">
+<a href="https://sqlbolt.com/" class="no-external-icon">
 <p>Interactive lessons and exercises to learn SQL.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://sqlbolt.com/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="76" data-categories="V2Vic2l0ZSUyMCUyRiUyMHRvb2wlMkNTY2llbnRpZmljJTIwd3JpdGluZyUyQ0VuZ2xpc2g=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://dlwiki.spinozacentre.nl/Writing_and_publishing" class="no-external">Scientific writing advice (Dumoulin group wiki)</a>
+<a href="https://dlwiki.spinozacentre.nl/Writing_and_publishing" class="no-external-icon">Scientific writing advice (Dumoulin group wiki)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://dlwiki.spinozacentre.nl/Writing_and_publishing" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('V2Vic2l0ZSUyMCUyRiUyMHRvb2w='); return false;">Website / tool</div>
@@ -3107,22 +3100,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://dlwiki.spinozacentre.nl/Writing_and_publishing" class="no-external">
+<div class="listing-description">
+<a href="https://dlwiki.spinozacentre.nl/Writing_and_publishing" class="no-external-icon">
 <p>Suggestions and resources for scientific writing and publishing.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://dlwiki.spinozacentre.nl/Writing_and_publishing" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="77" data-categories="VmlkZW8lMjBzZXJpZXMlMkNTY2llbnRpZmljJTIwd3JpdGluZyUyQ0VuZ2xpc2glMkNWaWRlbyUyMGxlY3R1cmVz">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.youtube.com/playlist?list=PLGNyy-rO8GoM7uUxVfYJbccEO8eNFfr1M" class="no-external">Stanford course on Scientific Writing</a>
+<a href="https://www.youtube.com/playlist?list=PLGNyy-rO8GoM7uUxVfYJbccEO8eNFfr1M" class="no-external-icon">Stanford course on Scientific Writing</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.youtube.com/playlist?list=PLGNyy-rO8GoM7uUxVfYJbccEO8eNFfr1M" class="no-external">by Kristin Sainani (Stanford)</a>
+<a href="https://www.youtube.com/playlist?list=PLGNyy-rO8GoM7uUxVfYJbccEO8eNFfr1M" class="no-external-icon">by Kristin Sainani (Stanford)</a>
 </div>
 <div class="listing-categories">
 
@@ -3135,22 +3129,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('VmlkZW8lMjBsZWN0dXJlcw=='); return false;">Video lectures</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.youtube.com/playlist?list=PLGNyy-rO8GoM7uUxVfYJbccEO8eNFfr1M" class="no-external">
+<div class="listing-description">
+<a href="https://www.youtube.com/playlist?list=PLGNyy-rO8GoM7uUxVfYJbccEO8eNFfr1M" class="no-external-icon">
 <p>Video lectures of a course on scientific writing.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.youtube.com/playlist?list=PLGNyy-rO8GoM7uUxVfYJbccEO8eNFfr1M" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="78" data-categories="VmlkZW8lMjBzZXJpZXMlMkNTdGF0aXN0aWNzJTJDTWFjaGluZSUyMGxlYXJuaW5nJTJDRW5nbGlzaCUyQ0JlZ2lubmVyJTJDVmlzdWFsJTIwZXhwbGFuYXRpb25z">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw" class="no-external">StatQuest</a>
+<a href="https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw" class="no-external-icon">StatQuest</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw" class="no-external">by Josh Starmer</a>
+<a href="https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw" class="no-external-icon">by Josh Starmer</a>
 </div>
 <div class="listing-categories">
 
@@ -3167,22 +3162,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('VmlzdWFsJTIwZXhwbGFuYXRpb25z'); return false;">Visual explanations</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw" class="no-external">
+<div class="listing-description">
+<a href="https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw" class="no-external-icon">
 <p>A YouTube channel on statistics, from basic concepts to more advanced analyses.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="79" data-categories="Qm9vayUyQ1N0YXRpc3RpY3MlMkNFbmdsaXNoJTJDQmVnaW5uZXI=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://statsthinking21.github.io/statsthinking21-core-site/" class="no-external">Statistical Thinking for the 21st Century</a>
+<a href="https://statsthinking21.github.io/statsthinking21-core-site/" class="no-external-icon">Statistical Thinking for the 21st Century</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://statsthinking21.github.io/statsthinking21-core-site/" class="no-external">by Russell A. Poldrack</a>
+<a href="https://statsthinking21.github.io/statsthinking21-core-site/" class="no-external-icon">by Russell A. Poldrack</a>
 </div>
 <div class="listing-categories">
 
@@ -3195,22 +3191,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QmVnaW5uZXI='); return false;">Beginner</div>
 
 </div>
-<div class="delink listing-description"><a href="https://statsthinking21.github.io/statsthinking21-core-site/" class="no-external">
+<div class="listing-description">
+<a href="https://statsthinking21.github.io/statsthinking21-core-site/" class="no-external-icon">
 <p>A free introductory statistics book.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://statsthinking21.github.io/statsthinking21-core-site/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="80" data-categories="QXJ0aWNsZSUyQ1NjaWVudGlmaWMlMjB3cml0aW5nJTJDRW5nbGlzaA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205" class="no-external">Ten simple (empirical) rules for writing science</a>
+<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205" class="no-external-icon">Ten simple (empirical) rules for writing science</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205" class="no-external">by Cody J. Weinberger, James A. Evans, Stefano Allesina</a>
+<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205" class="no-external-icon">by Cody J. Weinberger, James A. Evans, Stefano Allesina</a>
 </div>
 <div class="listing-categories">
 
@@ -3221,22 +3218,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205" class="no-external">
-</a><p><a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205" class="no-external">Ten simple rules for writing easy-to-read papers, with an empirical analysis relating writing habits to citations. The analysis has been criticized; see the </a><a href="https://pubpeer.com/publications/C5312469FEDC07DD49CA4EFACFFA77">comment on PubPeer</a>.</p>
+<div class="listing-description">
+<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205" class="no-external-icon">
+<p>Ten simple rules for writing easy-to-read papers, with an empirical analysis relating writing habits to citations. The analysis has been criticized; see the <span>comment on PubPeer</span>.</p>
+</a>
 </div>
 </div>
 <div class="metadata">
-<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="81" data-categories="QXJ0aWNsZSUyQ1NjaWVudGlmaWMlMjB3cml0aW5nJTJDRW5nbGlzaA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619" class="no-external">Ten simple rules for structuring papers</a>
+<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619" class="no-external-icon">Ten simple rules for structuring papers</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619" class="no-external">by Brett Mensh, Konrad Kording</a>
+<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619" class="no-external-icon">by Brett Mensh, Konrad Kording</a>
 </div>
 <div class="listing-categories">
 
@@ -3247,22 +3245,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RW5nbGlzaA=='); return false;">English</div>
 
 </div>
-<div class="delink listing-description"><a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619" class="no-external">
+<div class="listing-description">
+<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619" class="no-external-icon">
 <p>A nice article on how a scientific paper should be structured.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="82" data-categories="Qm9vayUyQ1BzeWNob21ldHJpY3MlMkNSJTJDSXRhbGlhbiUyQ0NUVCUyQ0lSVA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://ccaudek.github.io/testing_psicologico/" class="no-external">Testing psicologico</a>
+<a href="https://ccaudek.github.io/testing_psicologico/" class="no-external-icon">Testing psicologico</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://ccaudek.github.io/testing_psicologico/" class="no-external">by Corrado Caudek</a>
+<a href="https://ccaudek.github.io/testing_psicologico/" class="no-external-icon">by Corrado Caudek</a>
 </div>
 <div class="listing-categories">
 
@@ -3279,22 +3278,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('SVJU'); return false;">IRT</div>
 
 </div>
-<div class="delink listing-description"><a href="https://ccaudek.github.io/testing_psicologico/" class="no-external">
+<div class="listing-description">
+<a href="https://ccaudek.github.io/testing_psicologico/" class="no-external-icon">
 <p>Psychometrics, classical test theory (CTT) and item response theory (IRT).</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://ccaudek.github.io/testing_psicologico/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="83" data-categories="Qm9vayUyQ01hY2hpbmUlMjBsZWFybmluZyUyQ1N0YXRpc3RpY3MlMkNFbmdsaXNoJTJDQWR2YW5jZWQ=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://hastie.su.domains/ElemStatLearn/" class="no-external">The Elements of Statistical Learning</a>
+<a href="https://hastie.su.domains/ElemStatLearn/" class="no-external-icon">The Elements of Statistical Learning</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://hastie.su.domains/ElemStatLearn/" class="no-external">by Trevor Hastie, Robert Tibshirani, Jerome Friedman</a>
+<a href="https://hastie.su.domains/ElemStatLearn/" class="no-external-icon">by Trevor Hastie, Robert Tibshirani, Jerome Friedman</a>
 </div>
 <div class="listing-categories">
 
@@ -3309,22 +3309,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('QWR2YW5jZWQ='); return false;">Advanced</div>
 
 </div>
-<div class="delink listing-description"><a href="https://hastie.su.domains/ElemStatLearn/" class="no-external">
+<div class="listing-description">
+<a href="https://hastie.su.domains/ElemStatLearn/" class="no-external-icon">
 <p>The advanced companion to ISL on statistical learning (i.e., machine learning as seen by statisticians).</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://hastie.su.domains/ElemStatLearn/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="84" data-categories="Qm9vayUyQ09wZW4lMjBzY2llbmNlJTIwJTI2JTIwcmVwcm9kdWNpYmlsaXR5JTJDRGF0YSUyMHNjaWVuY2UlMkNFbmdsaXNoJTJDR2l0">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://book.the-turing-way.org/" class="no-external">The Turing Way</a>
+<a href="https://book.the-turing-way.org/" class="no-external-icon">The Turing Way</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://book.the-turing-way.org/" class="no-external">by The Turing Way Community</a>
+<a href="https://book.the-turing-way.org/" class="no-external-icon">by The Turing Way Community</a>
 </div>
 <div class="listing-categories">
 
@@ -3339,22 +3340,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('R2l0'); return false;">Git</div>
 
 </div>
-<div class="delink listing-description"><a href="https://book.the-turing-way.org/" class="no-external">
+<div class="listing-description">
+<a href="https://book.the-turing-way.org/" class="no-external-icon">
 <p>A community handbook on reproducible, ethical and collaborative data science.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://book.the-turing-way.org/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="85" data-categories="Qm9vayUyQ1BzeWNob21ldHJpY3MlMkNTdGF0aXN0aWNzJTJDUiUyQ0VuZ2xpc2glMkNTRU0=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://book.lavaan.org/" class="no-external">The lavaan book</a>
+<a href="https://book.lavaan.org/" class="no-external-icon">The lavaan book</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://book.lavaan.org/" class="no-external">by Yves Rosseel</a>
+<a href="https://book.lavaan.org/" class="no-external-icon">by Yves Rosseel</a>
 </div>
 <div class="listing-categories">
 
@@ -3371,23 +3373,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('U0VN'); return false;">SEM</div>
 
 </div>
-<div class="delink listing-description"><a href="https://book.lavaan.org/" class="no-external">
+<div class="listing-description">
+<a href="https://book.lavaan.org/" class="no-external-icon">
 <p>A book on structural equation modeling with the lavaan R package.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://book.lavaan.org/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="86" data-categories="VHV0b3JpYWwlMkNQcm9ncmFtbWluZyUyQ0VuZ2xpc2glMkNCZWdpbm5lciUyQ0hUTUwlMkNDU1MlMkNJbnRlcmFjdGl2ZQ==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.w3schools.com/" class="no-external">W3Schools</a>
+<a href="https://www.w3schools.com/" class="no-external-icon">W3Schools</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.w3schools.com/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('VHV0b3JpYWw='); return false;">Tutorial</div>
@@ -3405,23 +3405,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('SW50ZXJhY3RpdmU='); return false;">Interactive</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.w3schools.com/" class="no-external">
+<div class="listing-description">
+<a href="https://www.w3schools.com/" class="no-external-icon">
 <p>Tutorials and references on HTML and other web technologies.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.w3schools.com/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="87" data-categories="V2Vic2l0ZSUyMCUyRiUyMHRvb2wlMkNOZXVyb3NjaWVuY2UlMjAlMjYlMjBFRUclMkNFbmdsaXNoJTJDU291cmNlJTIwZXN0aW1hdGlvbiUyQ0ludGVyYWN0aXZl">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://roehrin.github.io/webapps_for_EEG_courses/" class="no-external">Web apps for EEG source estimation courses</a>
+<a href="https://roehrin.github.io/webapps_for_EEG_courses/" class="no-external-icon">Web apps for EEG source estimation courses</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://roehrin.github.io/webapps_for_EEG_courses/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('V2Vic2l0ZSUyMCUyRiUyMHRvb2w='); return false;">Website / tool</div>
@@ -3435,22 +3433,23 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('SW50ZXJhY3RpdmU='); return false;">Interactive</div>
 
 </div>
-<div class="delink listing-description"><a href="https://roehrin.github.io/webapps_for_EEG_courses/" class="no-external">
+<div class="listing-description">
+<a href="https://roehrin.github.io/webapps_for_EEG_courses/" class="no-external-icon">
 <p>Free interactive course materials on EEG source estimation from the University of Geneva.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://roehrin.github.io/webapps_for_EEG_courses/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="88" data-categories="V2Vic2l0ZSUyMCUyRiUyMHRvb2wlMkNPcGVuJTIwc2NpZW5jZSUyMCUyNiUyMHJlcHJvZHVjaWJpbGl0eSUyQ0VuZ2xpc2glMkNEYXRhJTIwbWFuYWdlbWVudA==">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://libraries.mit.edu/data-management/plan/write/" class="no-external">Write a data management plan (MIT Libraries)</a>
+<a href="https://libraries.mit.edu/data-management/plan/write/" class="no-external-icon">Write a data management plan (MIT Libraries)</a>
 </h3>
 <div class="listing-subtitle">
-<a href="https://libraries.mit.edu/data-management/plan/write/" class="no-external">by MIT Libraries</a>
+<a href="https://libraries.mit.edu/data-management/plan/write/" class="no-external-icon">by MIT Libraries</a>
 </div>
 <div class="listing-categories">
 
@@ -3463,23 +3462,21 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('RGF0YSUyMG1hbmFnZW1lbnQ='); return false;">Data management</div>
 
 </div>
-<div class="delink listing-description"><a href="https://libraries.mit.edu/data-management/plan/write/" class="no-external">
+<div class="listing-description">
+<a href="https://libraries.mit.edu/data-management/plan/write/" class="no-external-icon">
 <p>A guide to writing a data management plan.</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://libraries.mit.edu/data-management/plan/write/" class="no-external">
-</a>
+
 </div>
 </div>
 <div class="quarto-post image-right" data-index="89" data-categories="T25saW5lJTIwY291cnNlJTJDR2VuZXJhbCUyQ0VuZ2xpc2glMkNQbGF0Zm9ybSUyQ1BhcnRseSUyMHBhaWQ=">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://www.edx.org/" class="no-external">edX</a>
+<a href="https://www.edx.org/" class="no-external-icon">edX</a>
 </h3>
-<div class="listing-subtitle">
-<a href="https://www.edx.org/" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('T25saW5lJTIwY291cnNl'); return false;">Online course</div>
@@ -3493,13 +3490,14 @@ window.Quarto = {
 <div class="listing-category" onclick="window.quartoListingCategory('UGFydGx5JTIwcGFpZA=='); return false;">Partly paid</div>
 
 </div>
-<div class="delink listing-description"><a href="https://www.edx.org/" class="no-external">
+<div class="listing-description">
+<a href="https://www.edx.org/" class="no-external-icon">
 <p>A platform with many free online courses (some must be paid for).</p>
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="https://www.edx.org/" class="no-external">
-</a>
+
 </div>
 </div>
 </div>
@@ -3570,13 +3568,14 @@ document.addEventListener("DOMContentLoaded", function () {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -3592,11 +3591,30 @@ document.addEventListener("DOMContentLoaded", function () {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/giorgioarcara\.github\.io\/free-resources\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -3610,8 +3628,70 @@ document.addEventListener("DOMContentLoaded", function () {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -3625,6 +3705,7 @@ document.addEventListener("DOMContentLoaded", function () {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -3787,44 +3868,54 @@ document.addEventListener("DOMContentLoaded", function () {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -3923,7 +4014,10 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">
