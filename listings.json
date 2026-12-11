@@ -1,0 +1,298 @@
+[
+  {
+    "listing": "/browse/type/video-series.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/type/resource-list.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/type/online-course.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/type/book.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/statistics.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/r.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/psychometrics.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/open-science-and-reproducibility.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/mathematics.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/general.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/cognitive-science.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/biostatistics.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/video-lectures.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/sql.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/source-estimation.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/simulation.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/sem.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/propensity-scores.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/probability.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/partly-paid.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/neuroimaging.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/mixed-models.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/matlab.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/javascript.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/interactive.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/html.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/graph-theory.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/factor-analysis.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/exercises.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/discrete-mathematics.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/deep-learning.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/ctt.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/computational-neuroscience.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/calculus.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/bayesian.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/language/italian.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/language/english.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/advanced.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/beginner.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/cheat-sheet.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/css.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/data-management.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/differential-equations.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/epidemiology.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/experimental-design.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/git.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/healthcare.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/images.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/irt.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/linear-algebra.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/meg.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/network-science.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/pandas.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/platform.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/proofs.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/regression.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/signal-processing.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/slides.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/spm.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/tidyverse.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/visual-explanations.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/causal-inference.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/data-science.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/machine-learning.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/neuroscience-and-eeg.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/programming.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/python.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/topic/scientific-writing.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/type/article.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/type/course-materials.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/type/presentation.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/type/tutorial.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/type/website-tool.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": []
+  }
+]

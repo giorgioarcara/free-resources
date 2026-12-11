@@ -1,0 +1,1014 @@
+[
+  {
+    "objectID": "license.html",
+    "href": "license.html",
+    "title": "License",
+    "section": "",
+    "text": "Content (the list of resources, the descriptions and the text of the site) is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may share and adapt it for any purpose, as long as you give appropriate credit and link to this site.\nCode (the scripts in the scripts/ folder and the site configuration) is released under the MIT License.\n\nSuggested attribution: Giorgio Arcara, “Free Resources”, https://giorgioarcara.github.io/free-resources/, CC BY 4.0."
+  },
+  {
+    "objectID": "license.html#this-site",
+    "href": "license.html#this-site",
+    "title": "License",
+    "section": "",
+    "text": "Content (the list of resources, the descriptions and the text of the site) is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may share and adapt it for any purpose, as long as you give appropriate credit and link to this site.\nCode (the scripts in the scripts/ folder and the site configuration) is released under the MIT License.\n\nSuggested attribution: Giorgio Arcara, “Free Resources”, https://giorgioarcara.github.io/free-resources/, CC BY 4.0."
+  },
+  {
+    "objectID": "license.html#the-linked-resources",
+    "href": "license.html#the-linked-resources",
+    "title": "License",
+    "section": "The linked resources",
+    "text": "The linked resources\nThis site only links to resources. It does not host or redistribute them. Every linked resource is the work of its authors and keeps its own license and copyright: check the terms on the resource’s own site before reusing it.\nOnly links to official or author-provided free versions are listed. If you think a link should not be here, or a resource is no longer free, please open an issue."
+  },
+  {
+    "objectID": "license.html#no-warranty",
+    "href": "license.html#no-warranty",
+    "title": "License",
+    "section": "No warranty",
+    "text": "No warranty\nThe list is provided as is, for reference. Links are checked periodically, but they can change or disappear."
+  },
+  {
+    "objectID": "contribute.html",
+    "href": "contribute.html",
+    "title": "Add a resource",
+    "section": "",
+    "text": "All the content of the site comes from a single file, resources.yml. The pages, the tag lists and the sidebar are generated from it automatically."
+  },
+  {
+    "objectID": "contribute.html#add-a-resource-in-three-steps",
+    "href": "contribute.html#add-a-resource-in-three-steps",
+    "title": "Add a resource",
+    "section": "Add a resource in three steps",
+    "text": "Add a resource in three steps\n\nOpen resources.yml. You can do it on GitHub too: open the file and click the pencil icon.\nCopy an existing block under resources: and fill it in:\n  - title: Learning statistics with R\n    url: https://learningstatisticswithr.com/\n    description: A free book to learn statistics with R, for psychology students.\n    author: Danielle Navarro          # optional\n    type: Book                        # exactly one, from vocabulary.type\n    topics: [Statistics, R]           # one or more, from vocabulary.topic\n    language: English                 # from vocabulary.language\n    tags: [Beginner, Exercises]       # optional, free-form\nSave (commit) and push. The site rebuilds by itself in a couple of minutes.\n\nIndentation matters in YAML: keep the - aligned with the other entries and the fields aligned under title."
+  },
+  {
+    "objectID": "contribute.html#tags",
+    "href": "contribute.html#tags",
+    "title": "Add a resource",
+    "section": "Tags",
+    "text": "Tags\nThere are two kinds of tags:\n\nControlled tags (type, topics, language) must use one of the values listed under vocabulary: at the top of the file. This catches typos. To introduce a new topic, add it to vocabulary.topic first.\nFree tags (tags:) can be anything, for example Beginner, MATLAB or Video lectures. A new tag gets its own page automatically. The build warns you if two tags differ only in spelling, like Cheat sheet and cheat-sheet.\n\nNew groupings. To add a whole new controlled grouping, for example a level of difficulty, add it to the vocabulary:\nvocabulary:\n  level: [Beginner, Intermediate, Advanced]\nThen use level: Beginner in the resources. A “By level” section appears in the sidebar automatically. You can set its label under labels:."
+  },
+  {
+    "objectID": "contribute.html#remove-a-resource",
+    "href": "contribute.html#remove-a-resource",
+    "title": "Add a resource",
+    "section": "Remove a resource",
+    "text": "Remove a resource\nResources are never just deleted: they are archived in removed_resources.yml with the date and the reason, so there is a record of what was removed and why.\n.venv/bin/python scripts/remove_resource.py \"&lt;title or url&gt;\" --reason \"Link dead (404), no new location\"\nThis moves the block out of resources.yml and adds removed: &lt;today&gt; and reason: ... to it in the archive. Add --dry-run to preview it first. You can also move the block by hand and add those two lines yourself. The build stops if an archived entry has no reason or no date."
+  },
+  {
+    "objectID": "contribute.html#preview-the-site-locally-optional",
+    "href": "contribute.html#preview-the-site-locally-optional",
+    "title": "Add a resource",
+    "section": "Preview the site locally (optional)",
+    "text": "Preview the site locally (optional)\nYou need Quarto and Python 3. Set it up once:\npython3 -m venv .venv\n.venv/bin/pip install -r requirements.txt\nThen preview the site:\nquarto preview\nIf resources.yml contains a mistake, the build stops and tells you which entry and which field to fix. After editing resources.yml, restart quarto preview (or run quarto render) to regenerate the pages."
+  },
+  {
+    "objectID": "contribute.html#check-that-all-links-still-work",
+    "href": "contribute.html#check-that-all-links-still-work",
+    "title": "Add a resource",
+    "section": "Check that all links still work",
+    "text": "Check that all links still work\n.venv/bin/python scripts/check_links.py\nThe checker tests every URL and writes a dated report to link-check/: a readable .md table of the problem links and a .csv with every result. Links are grouped as:\n\nBroken: not found, server error, unknown domain, timeout. Fix or remove them.\nCheck manually: the site refused an automated request (401/403/429). These links are often fine in a browser.\nMoved: the link redirects to a different domain. Consider updating it.\n\nOn GitHub the same check runs automatically once a month and opens an issue if something is broken."
+  },
+  {
+    "objectID": "browse/type/video-series.html",
+    "href": "browse/type/video-series.html",
+    "title": "Video series",
+    "section": "",
+    "text": "7 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\n3Blue1Brown\n\n\nby Grant Sanderson\n\n\n\nVideo series\n\nMathematics\n\nEnglish\n\nVisual explanations\n\nLinear algebra\n\nCalculus\n\n\n\nA YouTube channel with visual explanations of mathematical concepts.\n\n\n\n\n\n\n\n\n\n\nAI in Healthcare (Stanford)\n\n\n\n\n\n\nVideo series\n\nMachine learning\n\nBiostatistics\n\nEnglish\n\nVideo lectures\n\nHealthcare\n\n\n\nLecture series on artificial intelligence in healthcare.\n\n\n\n\n\n\n\n\n\n\nEEG data analysis lecturelets\n\n\nby Mike X Cohen\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nFree, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.\n\n\n\n\n\n\n\n\n\n\nIntroduction to EEG/MEG analysis\n\n\nby Olaf Hauk\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMEG\n\n\n\nA lecture series on EEG and MEG analysis.\n\n\n\n\n\n\n\n\n\n\nNeurohackademy lectures\n\n\n\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nData science\n\nPython\n\nEnglish\n\nVideo lectures\n\nNeuroimaging\n\n\n\nRecorded lectures from the Neurohackademy summer school on neuroimaging and data science.\n\n\n\n\n\n\n\n\n\n\nStanford course on Scientific Writing\n\n\nby Kristin Sainani (Stanford)\n\n\n\nVideo series\n\nScientific writing\n\nEnglish\n\nVideo lectures\n\n\n\nVideo lectures of a course on scientific writing.\n\n\n\n\n\n\n\n\n\n\nStatQuest\n\n\nby Josh Starmer\n\n\n\nVideo series\n\nStatistics\n\nMachine learning\n\nEnglish\n\nBeginner\n\nVisual explanations\n\n\n\nA YouTube channel on statistics, from basic concepts to more advanced analyses.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By type",
+      "Video series (7)"
+    ]
+  },
+  {
+    "objectID": "browse/type/resource-list.html",
+    "href": "browse/type/resource-list.html",
+    "title": "Resource list",
+    "section": "",
+    "text": "3 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nBest advanced machine learning courses (list)\n\n\n\n\n\n\nResource list\n\nMachine learning\n\nEnglish\n\nAdvanced\n\n\n\nA list of resources and courses on machine learning.\n\n\n\n\n\n\n\n\n\n\nBest courses on statistics for data science (list)\n\n\n\n\n\n\nResource list\n\nStatistics\n\nData science\n\nEnglish\n\n\n\nA list of statistics courses.\n\n\n\n\n\n\n\n\n\n\nComputer science courses with video lectures\n\n\n\n\n\n\nResource list\n\nProgramming\n\nMachine learning\n\nMathematics\n\nEnglish\n\nVideo lectures\n\n\n\nA curated list of hundreds of university computer science courses with video lectures.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By type",
+      "Resource list (3)"
+    ]
+  },
+  {
+    "objectID": "browse/type/online-course.html",
+    "href": "browse/type/online-course.html",
+    "title": "Online course",
+    "section": "",
+    "text": "13 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCoursera\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\n\n\nIntroduction to Causal Inference (course)\n\n\nby Brady Neal\n\n\n\nOnline course\n\nCausal inference\n\nMachine learning\n\nEnglish\n\nVideo lectures\n\n\n\nA free course on causal inference from a machine learning perspective, with lecture videos and a book draft.\n\n\n\n\n\n\n\n\n\n\nKhan Academy\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nGeneral\n\nEnglish\n\nBeginner\n\nPlatform\n\nCalculus\n\nLinear algebra\n\n\n\nFree online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra: Foundations to Frontiers (LAFF)\n\n\nby The University of Texas at Austin\n\n\n\nOnline course\n\nMathematics\n\nEnglish\n\nLinear algebra\n\n\n\nA free online course on linear algebra.\n\n\n\n\n\n\n\n\n\n\nMIT OpenCourseWare\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\n\n\nFree course materials from the Massachusetts Institute of Technology.\n\n\n\n\n\n\n\n\n\n\nMathematical Tools for Neural and Cognitive Science\n\n\nby Eero Simoncelli (NYU)\n\n\n\nOnline course\n\nMathematics\n\nNeuroscience & EEG\n\nCognitive science\n\nEnglish\n\nBeginner\n\nLinear algebra\n\n\n\nA course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.\n\n\n\n\n\n\n\n\n\n\nMooculus\n\n\nby The Ohio State University\n\n\n\nOnline course\n\nMathematics\n\nEnglish\n\nCalculus\n\n\n\nA free course on calculus with a free accompanying book.\n\n\n\n\n\n\n\n\n\n\nNetwork Science (course)\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nData science\n\nEnglish\n\nNetwork science\n\nGraph theory\n\n\n\nA course on network science.\n\n\n\n\n\n\n\n\n\n\nNeuromatch Academy course content\n\n\n\n\n\n\nOnline course\n\nNeuroscience & EEG\n\nMachine learning\n\nPython\n\nEnglish\n\nComputational neuroscience\n\n\n\nMaterials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.\n\n\n\n\n\n\n\n\n\n\nProbabilistic Language of Thought (course)\n\n\n\n\n\n\nOnline course\n\nCognitive science\n\nProgramming\n\nEnglish\n\nBayesian\n\n\n\nA course on probabilistic language-of-thought models of cognition.\n\n\n\n\n\n\n\n\n\n\nReproducible Research II: practices and tools for managing computations and data (MOOC)\n\n\nby Inria\n\n\n\nOnline course\n\nOpen science & reproducibility\n\nEnglish\n\n\n\nThe second MOOC of the series, on practices and tools for managing computations and data.\n\n\n\n\n\n\n\n\n\n\nReproducible research: methodological principles for transparent science (MOOC)\n\n\nby Inria\n\n\n\nOnline course\n\nOpen science & reproducibility\n\nEnglish\n\n\n\nA continuously open MOOC on methodological principles for open and transparent science. It deals in a practical way with note-taking, computational documentation and replicability of analyses.\n\n\n\n\n\n\n\n\n\n\nedX\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By type",
+      "Online course (13)"
+    ]
+  },
+  {
+    "objectID": "browse/type/book.html",
+    "href": "browse/type/book.html",
+    "title": "Book",
+    "section": "",
+    "text": "38 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nA Little Book of R for Biomedical Statistics\n\n\nby Avril Coghlan\n\n\n\nBook\n\nBiostatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.\n\n\n\n\n\n\n\n\n\n\nA guide to abstract mathematics (CMU course book)\n\n\n\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\n\n\nA book introducing abstract mathematics and proofs.\n\n\n\n\n\n\n\n\n\n\nAdvanced R\n\n\nby Hadley Wickham\n\n\n\nBook\n\nProgramming\n\nR\n\nEnglish\n\nAdvanced\n\n\n\nA free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nAn Introduction to Graph Theory\n\n\n\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nGraph theory\n\n\n\nA free book on graph theory.\n\n\n\n\n\n\n\n\n\n\nAn Introduction to Statistical Learning\n\n\nby Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nR\n\nPython\n\nEnglish\n\n\n\nAn introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.\n\n\n\n\n\n\n\n\n\n\nAn introduction to psychometric theory with applications in R\n\n\nby William Revelle\n\n\n\nBook\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nA free book on psychometrics.\n\n\n\n\n\n\n\n\n\n\nAnalisi fattoriale per psicologi (Factor analysis for psychologists)\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nItalian\n\nFactor analysis\n\nSEM\n\n\n\nA book on factor analysis for psychologists (and others).\n\n\n\n\n\n\n\n\n\n\nAnother Book on Data Science\n\n\nby Nailong Zhang\n\n\n\nBook\n\nData science\n\nR\n\nPython\n\nProgramming\n\nEnglish\n\n\n\nLearning data science with R and Python side by side.\n\n\n\n\n\n\n\n\n\n\nBiostatistics for Biomedical Research\n\n\nby Frank E. Harrell Jr.\n\n\n\nBook\n\nBiostatistics\n\nStatistics\n\nR\n\nEnglish\n\n\n\nA free book on biostatistics.\n\n\n\n\n\n\n\n\n\n\nCalculus (Strang)\n\n\nby Gilbert Strang\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\n\n\nThe calculus textbook by Gilbert Strang, free on MIT OpenCourseWare.\n\n\n\n\n\n\n\n\n\n\nCausal Inference: What If\n\n\nby Miguel A. Hernán, James M. Robins\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nBiostatistics\n\nEnglish\n\nEpidemiology\n\n\n\nA free book on causal inference.\n\n\n\n\n\n\n\n\n\n\nDeep Learning\n\n\nby Ian Goodfellow, Yoshua Bengio, Aaron Courville\n\n\n\nBook\n\nMachine learning\n\nEnglish\n\nAdvanced\n\nDeep learning\n\n\n\nA more advanced textbook on deep learning.\n\n\n\n\n\n\n\n\n\n\nDifferential Equations for Engineers (Diffy Qs)\n\n\nby Jiří Lebl\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nAdvanced\n\nDifferential equations\n\n\n\nA free book on differential equations.\n\n\n\n\n\n\n\n\n\n\nDiscrete Mathematics: An Open Introduction\n\n\nby Oscar Levin\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nDiscrete mathematics\n\nExercises\n\n\n\nA free, openly licensed textbook on discrete mathematics for computer science.\n\n\n\n\n\n\n\n\n\n\nExperimentology: An Open Science Approach to Experimental Psychology Methods\n\n\nby Michael C. Frank et al.\n\n\n\nBook\n\nOpen science & reproducibility\n\nStatistics\n\nEnglish\n\nExperimental design\n\n\n\nA free online book on open science and experimental design.\n\n\n\n\n\n\n\n\n\n\nGrinstead and Snell’s Introduction to Probability\n\n\nby Charles M. Grinstead, J. Laurie Snell\n\n\n\nBook\n\nMathematics\n\nStatistics\n\nEnglish\n\nProbability\n\n\n\nA free book on probability (GNU Free Documentation License).\n\n\n\n\n\n\n\n\n\n\nHandbook of Regression Modeling in People Analytics (causal inference chapter)\n\n\nby Keith McNulty\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nRegression\n\n\n\nThe chapter on causal inference of a free book on regression modeling.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Data Science\n\n\nby Rafael A. Irizarry\n\n\n\nBook\n\nData science\n\nR\n\nStatistics\n\nEnglish\n\n\n\nA free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms (part 2).\n\n\n\n\n\n\n\n\n\n\nIntroductory Statistics (OpenStax)\n\n\nby OpenStax\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\nExercises\n\n\n\nA detailed, openly licensed introductory statistics textbook.\n\n\n\n\n\n\n\n\n\n\nLearning Statistical Models Through Simulation in R\n\n\nby Dale J. Barr\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nSimulation\n\nMixed models\n\nRegression\n\n\n\nLearning statistics through simulations in R, from regression to linear mixed-effects models.\n\n\n\n\n\n\n\n\n\n\nLearning statistics with R\n\n\nby Danielle Navarro\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA free downloadable book to learn statistics with R, designed for psychology students.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra (Hefferon)\n\n\nby Jim Hefferon\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nLinear algebra\n\nExercises\n\n\n\nA free, openly licensed textbook on linear algebra, with exercises and answers.\n\n\n\n\n\n\n\n\n\n\nMathematical Foundations of Data Sciences\n\n\nby Gabriel Peyré\n\n\n\nBook\n\nMathematics\n\nData science\n\nEnglish\n\nAdvanced\n\n\n\nA book on the mathematics of data science. See also the other Mathematical Tours resources.\n\n\n\n\n\n\n\n\n\n\nMathematical Methods in Data Science\n\n\nby Sébastien Roch\n\n\n\nBook\n\nMathematics\n\nData science\n\nPython\n\nEnglish\n\nLinear algebra\n\n\n\nA textbook on the mathematical methods behind data science, with Python code.\n\n\n\n\n\n\n\n\n\n\nMathematics for Computer Science\n\n\nby Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\nDiscrete mathematics\n\n\n\nA free book on mathematics for computer science, with interesting parts on proofs and demonstrations.\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning\n\n\nby Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nCalculus\n\nProbability\n\n\n\nLinear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning (lecture notes)\n\n\nby Garrett Thomas (UC Berkeley)\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nProbability\n\n\n\nCompact notes on the mathematics needed for machine learning.\n\n\n\n\n\n\n\n\n\n\nMooculus — Calculus One (book)\n\n\nby The Ohio State University\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\nBeginner\n\n\n\nThe book associated with the Mooculus course.\n\n\n\n\n\n\n\n\n\n\nPractical Statistics in Medicine with R\n\n\nby Konstantinos I. Bougioukas\n\n\n\nBook\n\nBiostatistics\n\nR\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nAn introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.\n\n\n\n\n\n\n\n\n\n\nProbability and Statistics for Data Science\n\n\nby Carlos Fernandez-Granda (NYU)\n\n\n\nBook\n\nStatistics\n\nData science\n\nMathematics\n\nEnglish\n\nProbability\n\n\n\nLecture notes on probability and statistics for data science.\n\n\n\n\n\n\n\n\n\n\nPython for Data Analysis (3e)\n\n\nby Wes McKinney\n\n\n\nBook\n\nPython\n\nData science\n\nProgramming\n\nEnglish\n\nPandas\n\n\n\nThe open-access edition of the book on data analysis with Python and pandas.\n\n\n\n\n\n\n\n\n\n\nR for Data Science (2e)\n\n\nby Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund\n\n\n\nBook\n\nData science\n\nR\n\nProgramming\n\nEnglish\n\nBeginner\n\nTidyverse\n\n\n\nA free online book on doing data science with R and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nResearch Methodology and Scientific Writing\n\n\nby C. George Thomas\n\n\n\nBook\n\nScientific writing\n\nEnglish\n\n\n\nA free e-book (Springer) on research methodology and scientific writing.\n\n\n\n\n\n\n\n\n\n\nStatistical Thinking for the 21st Century\n\n\nby Russell A. Poldrack\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nA free introductory statistics book.\n\n\n\n\n\n\n\n\n\n\nTesting psicologico\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nR\n\nItalian\n\nCTT\n\nIRT\n\n\n\nPsychometrics, classical test theory (CTT) and item response theory (IRT).\n\n\n\n\n\n\n\n\n\n\nThe Elements of Statistical Learning\n\n\nby Trevor Hastie, Robert Tibshirani, Jerome Friedman\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nEnglish\n\nAdvanced\n\n\n\nThe advanced companion to ISL on statistical learning (i.e., machine learning as seen by statisticians).\n\n\n\n\n\n\n\n\n\n\nThe Turing Way\n\n\nby The Turing Way Community\n\n\n\nBook\n\nOpen science & reproducibility\n\nData science\n\nEnglish\n\nGit\n\n\n\nA community handbook on reproducible, ethical and collaborative data science.\n\n\n\n\n\n\n\n\n\n\nThe lavaan book\n\n\nby Yves Rosseel\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nSEM\n\n\n\nA book on structural equation modeling with the lavaan R package.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By type",
+      "Book (38)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/statistics.html",
+    "href": "browse/topic/statistics.html",
+    "title": "Statistics",
+    "section": "",
+    "text": "26 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAn Introduction to Statistical Learning\n\n\nby Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nR\n\nPython\n\nEnglish\n\n\n\nAn introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.\n\n\n\n\n\n\n\n\n\n\nAnalisi fattoriale per psicologi (Factor analysis for psychologists)\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nItalian\n\nFactor analysis\n\nSEM\n\n\n\nA book on factor analysis for psychologists (and others).\n\n\n\n\n\n\n\n\n\n\nBest courses on statistics for data science (list)\n\n\n\n\n\n\nResource list\n\nStatistics\n\nData science\n\nEnglish\n\n\n\nA list of statistics courses.\n\n\n\n\n\n\n\n\n\n\nBiostatistics for Biomedical Research\n\n\nby Frank E. Harrell Jr.\n\n\n\nBook\n\nBiostatistics\n\nStatistics\n\nR\n\nEnglish\n\n\n\nA free book on biostatistics.\n\n\n\n\n\n\n\n\n\n\nCausal Inference: What If\n\n\nby Miguel A. Hernán, James M. Robins\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nBiostatistics\n\nEnglish\n\nEpidemiology\n\n\n\nA free book on causal inference.\n\n\n\n\n\n\n\n\n\n\nCausal inference — boost your power with baseline covariates\n\n\nby A. Solomon Kurz\n\n\n\nArticle\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nExperimental design\n\n\n\nA blog post on using baseline covariates to increase power in causal inference for experiments.\n\n\n\n\n\n\n\n\n\n\nCommon statistical tests are linear models (cheat sheet)\n\n\nby Jonas Kristoffer Lindeløv\n\n\n\nArticle\n\nStatistics\n\nR\n\nEnglish\n\nCheat sheet\n\nRegression\n\n\n\nA cheat sheet showing how common statistical tests correspond to linear models.\n\n\n\n\n\n\n\n\n\n\nExperimentology: An Open Science Approach to Experimental Psychology Methods\n\n\nby Michael C. Frank et al.\n\n\n\nBook\n\nOpen science & reproducibility\n\nStatistics\n\nEnglish\n\nExperimental design\n\n\n\nA free online book on open science and experimental design.\n\n\n\n\n\n\n\n\n\n\nGrinstead and Snell’s Introduction to Probability\n\n\nby Charles M. Grinstead, J. Laurie Snell\n\n\n\nBook\n\nMathematics\n\nStatistics\n\nEnglish\n\nProbability\n\n\n\nA free book on probability (GNU Free Documentation License).\n\n\n\n\n\n\n\n\n\n\nHandbook of Regression Modeling in People Analytics (causal inference chapter)\n\n\nby Keith McNulty\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nRegression\n\n\n\nThe chapter on causal inference of a free book on regression modeling.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Data Science\n\n\nby Rafael A. Irizarry\n\n\n\nBook\n\nData science\n\nR\n\nStatistics\n\nEnglish\n\n\n\nA free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms (part 2).\n\n\n\n\n\n\n\n\n\n\nIntroduction to Structural Equation Modeling\n\n\n\n\n\n\nTutorial\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nSEM\n\n\n\nAn introductory tutorial on structural equation modeling in R.\n\n\n\n\n\n\n\n\n\n\nIntroductory Statistics (OpenStax)\n\n\nby OpenStax\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\nExercises\n\n\n\nA detailed, openly licensed introductory statistics textbook.\n\n\n\n\n\n\n\n\n\n\nLearning Statistical Models Through Simulation in R\n\n\nby Dale J. Barr\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nSimulation\n\nMixed models\n\nRegression\n\n\n\nLearning statistics through simulations in R, from regression to linear mixed-effects models.\n\n\n\n\n\n\n\n\n\n\nLearning statistics with R\n\n\nby Danielle Navarro\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA free downloadable book to learn statistics with R, designed for psychology students.\n\n\n\n\n\n\n\n\n\n\nMatching and propensity score matching: the practical playbook\n\n\nby Daniel Jordan Viray\n\n\n\nTutorial\n\nCausal inference\n\nStatistics\n\nEnglish\n\nPropensity scores\n\n\n\nA practical guide to matching and propensity score methods.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 1 (linear models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\nRegression\n\n\n\nThe first of two plain-language guides to (mixed effects) models in R.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 2 (mixed effects models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\n\n\nThe second of two plain-language guides to mixed effects models in R.\n\n\n\n\n\n\n\n\n\n\nPractical Statistics in Medicine with R\n\n\nby Konstantinos I. Bougioukas\n\n\n\nBook\n\nBiostatistics\n\nR\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nAn introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.\n\n\n\n\n\n\n\n\n\n\nProbability and Statistics for Data Science\n\n\nby Carlos Fernandez-Granda (NYU)\n\n\n\nBook\n\nStatistics\n\nData science\n\nMathematics\n\nEnglish\n\nProbability\n\n\n\nLecture notes on probability and statistics for data science.\n\n\n\n\n\n\n\n\n\n\nPsychology and Human Factors in R II (PSY5220)\n\n\nby Shane Mueller (Michigan Tech)\n\n\n\nCourse materials\n\nStatistics\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nAn online course on statistics and psychometrics in R.\n\n\n\n\n\n\n\n\n\n\nR Psychologist — interactive visualizations\n\n\nby Kristoffer Magnusson\n\n\n\nWebsite / tool\n\nStatistics\n\nEnglish\n\nInteractive\n\nVisual explanations\n\nBeginner\n\n\n\nInteractive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).\n\n\n\n\n\n\n\n\n\n\nStatQuest\n\n\nby Josh Starmer\n\n\n\nVideo series\n\nStatistics\n\nMachine learning\n\nEnglish\n\nBeginner\n\nVisual explanations\n\n\n\nA YouTube channel on statistics, from basic concepts to more advanced analyses.\n\n\n\n\n\n\n\n\n\n\nStatistical Thinking for the 21st Century\n\n\nby Russell A. Poldrack\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nA free introductory statistics book.\n\n\n\n\n\n\n\n\n\n\nThe Elements of Statistical Learning\n\n\nby Trevor Hastie, Robert Tibshirani, Jerome Friedman\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nEnglish\n\nAdvanced\n\n\n\nThe advanced companion to ISL on statistical learning (i.e., machine learning as seen by statisticians).\n\n\n\n\n\n\n\n\n\n\nThe lavaan book\n\n\nby Yves Rosseel\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nSEM\n\n\n\nA book on structural equation modeling with the lavaan R package.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Statistics (26)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/r.html",
+    "href": "browse/topic/r.html",
+    "title": "R",
+    "section": "",
+    "text": "23 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nA Little Book of R for Biomedical Statistics\n\n\nby Avril Coghlan\n\n\n\nBook\n\nBiostatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.\n\n\n\n\n\n\n\n\n\n\nAdvanced R\n\n\nby Hadley Wickham\n\n\n\nBook\n\nProgramming\n\nR\n\nEnglish\n\nAdvanced\n\n\n\nA free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nAn Introduction to Statistical Learning\n\n\nby Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nR\n\nPython\n\nEnglish\n\n\n\nAn introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.\n\n\n\n\n\n\n\n\n\n\nAn introduction to Item Response Theory models with R\n\n\nby Ottavia M. Epifania\n\n\n\nCourse materials\n\nPsychometrics\n\nR\n\nEnglish\n\nIRT\n\n\n\nA course on Item Response Theory.\n\n\n\n\n\n\n\n\n\n\nAn introduction to psychometric theory with applications in R\n\n\nby William Revelle\n\n\n\nBook\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nA free book on psychometrics.\n\n\n\n\n\n\n\n\n\n\nAnalisi fattoriale per psicologi (Factor analysis for psychologists)\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nItalian\n\nFactor analysis\n\nSEM\n\n\n\nA book on factor analysis for psychologists (and others).\n\n\n\n\n\n\n\n\n\n\nAnother Book on Data Science\n\n\nby Nailong Zhang\n\n\n\nBook\n\nData science\n\nR\n\nPython\n\nProgramming\n\nEnglish\n\n\n\nLearning data science with R and Python side by side.\n\n\n\n\n\n\n\n\n\n\nBiostatistics for Biomedical Research\n\n\nby Frank E. Harrell Jr.\n\n\n\nBook\n\nBiostatistics\n\nStatistics\n\nR\n\nEnglish\n\n\n\nA free book on biostatistics.\n\n\n\n\n\n\n\n\n\n\nCausal inference — boost your power with baseline covariates\n\n\nby A. Solomon Kurz\n\n\n\nArticle\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nExperimental design\n\n\n\nA blog post on using baseline covariates to increase power in causal inference for experiments.\n\n\n\n\n\n\n\n\n\n\nCommon statistical tests are linear models (cheat sheet)\n\n\nby Jonas Kristoffer Lindeløv\n\n\n\nArticle\n\nStatistics\n\nR\n\nEnglish\n\nCheat sheet\n\nRegression\n\n\n\nA cheat sheet showing how common statistical tests correspond to linear models.\n\n\n\n\n\n\n\n\n\n\nHandbook of Regression Modeling in People Analytics (causal inference chapter)\n\n\nby Keith McNulty\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nRegression\n\n\n\nThe chapter on causal inference of a free book on regression modeling.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Data Science\n\n\nby Rafael A. Irizarry\n\n\n\nBook\n\nData science\n\nR\n\nStatistics\n\nEnglish\n\n\n\nA free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms (part 2).\n\n\n\n\n\n\n\n\n\n\nIntroduction to Structural Equation Modeling\n\n\n\n\n\n\nTutorial\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nSEM\n\n\n\nAn introductory tutorial on structural equation modeling in R.\n\n\n\n\n\n\n\n\n\n\nLearning Statistical Models Through Simulation in R\n\n\nby Dale J. Barr\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nSimulation\n\nMixed models\n\nRegression\n\n\n\nLearning statistics through simulations in R, from regression to linear mixed-effects models.\n\n\n\n\n\n\n\n\n\n\nLearning statistics with R\n\n\nby Danielle Navarro\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA free downloadable book to learn statistics with R, designed for psychology students.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 1 (linear models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\nRegression\n\n\n\nThe first of two plain-language guides to (mixed effects) models in R.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 2 (mixed effects models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\n\n\nThe second of two plain-language guides to mixed effects models in R.\n\n\n\n\n\n\n\n\n\n\nPractical Statistics in Medicine with R\n\n\nby Konstantinos I. Bougioukas\n\n\n\nBook\n\nBiostatistics\n\nR\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nAn introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.\n\n\n\n\n\n\n\n\n\n\nPsychology and Human Factors in R II (PSY5220)\n\n\nby Shane Mueller (Michigan Tech)\n\n\n\nCourse materials\n\nStatistics\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nAn online course on statistics and psychometrics in R.\n\n\n\n\n\n\n\n\n\n\nR code for Cohen’s ‘Linear Algebra: Theory, Intuition, Code’\n\n\nby Alexander Pastukhov\n\n\n\nTutorial\n\nMathematics\n\nR\n\nEnglish\n\nLinear algebra\n\n\n\nAn R version of the code associated with Mike X Cohen’s book on linear algebra (the book itself is commercial).\n\n\n\n\n\n\n\n\n\n\nR for Data Science (2e)\n\n\nby Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund\n\n\n\nBook\n\nData science\n\nR\n\nProgramming\n\nEnglish\n\nBeginner\n\nTidyverse\n\n\n\nA free online book on doing data science with R and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nTesting psicologico\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nR\n\nItalian\n\nCTT\n\nIRT\n\n\n\nPsychometrics, classical test theory (CTT) and item response theory (IRT).\n\n\n\n\n\n\n\n\n\n\nThe lavaan book\n\n\nby Yves Rosseel\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nSEM\n\n\n\nA book on structural equation modeling with the lavaan R package.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "R (23)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/psychometrics.html",
+    "href": "browse/topic/psychometrics.html",
+    "title": "Psychometrics",
+    "section": "",
+    "text": "7 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAn introduction to Item Response Theory models with R\n\n\nby Ottavia M. Epifania\n\n\n\nCourse materials\n\nPsychometrics\n\nR\n\nEnglish\n\nIRT\n\n\n\nA course on Item Response Theory.\n\n\n\n\n\n\n\n\n\n\nAn introduction to psychometric theory with applications in R\n\n\nby William Revelle\n\n\n\nBook\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nA free book on psychometrics.\n\n\n\n\n\n\n\n\n\n\nAnalisi fattoriale per psicologi (Factor analysis for psychologists)\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nItalian\n\nFactor analysis\n\nSEM\n\n\n\nA book on factor analysis for psychologists (and others).\n\n\n\n\n\n\n\n\n\n\nIntroduction to Structural Equation Modeling\n\n\n\n\n\n\nTutorial\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nSEM\n\n\n\nAn introductory tutorial on structural equation modeling in R.\n\n\n\n\n\n\n\n\n\n\nPsychology and Human Factors in R II (PSY5220)\n\n\nby Shane Mueller (Michigan Tech)\n\n\n\nCourse materials\n\nStatistics\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nAn online course on statistics and psychometrics in R.\n\n\n\n\n\n\n\n\n\n\nTesting psicologico\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nR\n\nItalian\n\nCTT\n\nIRT\n\n\n\nPsychometrics, classical test theory (CTT) and item response theory (IRT).\n\n\n\n\n\n\n\n\n\n\nThe lavaan book\n\n\nby Yves Rosseel\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nSEM\n\n\n\nA book on structural equation modeling with the lavaan R package.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Psychometrics (7)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/open-science-and-reproducibility.html",
+    "href": "browse/topic/open-science-and-reproducibility.html",
+    "title": "Open science & reproducibility",
+    "section": "",
+    "text": "7 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nData Management Plan — resources (in Italian)\n\n\nby Luca Visentin, Filippo Vasone\n\n\n\nPresentation\n\nOpen science & reproducibility\n\nItalian\n\nData management\n\nSlides\n\n\n\nA presentation (May 2026) collecting many links and resources on writing a Data Management Plan.\n\n\n\n\n\n\n\n\n\n\nExperimentology: An Open Science Approach to Experimental Psychology Methods\n\n\nby Michael C. Frank et al.\n\n\n\nBook\n\nOpen science & reproducibility\n\nStatistics\n\nEnglish\n\nExperimental design\n\n\n\nA free online book on open science and experimental design.\n\n\n\n\n\n\n\n\n\n\nGit tutorials (Atlassian)\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nOpen science & reproducibility\n\nEnglish\n\nGit\n\n\n\nTutorials on Git, from the basics to advanced workflows.\n\n\n\n\n\n\n\n\n\n\nReproducible Research II: practices and tools for managing computations and data (MOOC)\n\n\nby Inria\n\n\n\nOnline course\n\nOpen science & reproducibility\n\nEnglish\n\n\n\nThe second MOOC of the series, on practices and tools for managing computations and data.\n\n\n\n\n\n\n\n\n\n\nReproducible research: methodological principles for transparent science (MOOC)\n\n\nby Inria\n\n\n\nOnline course\n\nOpen science & reproducibility\n\nEnglish\n\n\n\nA continuously open MOOC on methodological principles for open and transparent science. It deals in a practical way with note-taking, computational documentation and replicability of analyses.\n\n\n\n\n\n\n\n\n\n\nThe Turing Way\n\n\nby The Turing Way Community\n\n\n\nBook\n\nOpen science & reproducibility\n\nData science\n\nEnglish\n\nGit\n\n\n\nA community handbook on reproducible, ethical and collaborative data science.\n\n\n\n\n\n\n\n\n\n\nWrite a data management plan (MIT Libraries)\n\n\nby MIT Libraries\n\n\n\nWebsite / tool\n\nOpen science & reproducibility\n\nEnglish\n\nData management\n\n\n\nA guide to writing a data management plan.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Open science & reproducibility (7)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/mathematics.html",
+    "href": "browse/topic/mathematics.html",
+    "title": "Mathematics",
+    "section": "",
+    "text": "22 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\n3Blue1Brown\n\n\nby Grant Sanderson\n\n\n\nVideo series\n\nMathematics\n\nEnglish\n\nVisual explanations\n\nLinear algebra\n\nCalculus\n\n\n\nA YouTube channel with visual explanations of mathematical concepts.\n\n\n\n\n\n\n\n\n\n\nA guide to abstract mathematics (CMU course book)\n\n\n\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\n\n\nA book introducing abstract mathematics and proofs.\n\n\n\n\n\n\n\n\n\n\nAn Introduction to Graph Theory\n\n\n\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nGraph theory\n\n\n\nA free book on graph theory.\n\n\n\n\n\n\n\n\n\n\nCalculus (Strang)\n\n\nby Gilbert Strang\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\n\n\nThe calculus textbook by Gilbert Strang, free on MIT OpenCourseWare.\n\n\n\n\n\n\n\n\n\n\nComputer science courses with video lectures\n\n\n\n\n\n\nResource list\n\nProgramming\n\nMachine learning\n\nMathematics\n\nEnglish\n\nVideo lectures\n\n\n\nA curated list of hundreds of university computer science courses with video lectures.\n\n\n\n\n\n\n\n\n\n\nDifferential Equations for Engineers (Diffy Qs)\n\n\nby Jiří Lebl\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nAdvanced\n\nDifferential equations\n\n\n\nA free book on differential equations.\n\n\n\n\n\n\n\n\n\n\nDiscrete Mathematics: An Open Introduction\n\n\nby Oscar Levin\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nDiscrete mathematics\n\nExercises\n\n\n\nA free, openly licensed textbook on discrete mathematics for computer science.\n\n\n\n\n\n\n\n\n\n\nGrinstead and Snell’s Introduction to Probability\n\n\nby Charles M. Grinstead, J. Laurie Snell\n\n\n\nBook\n\nMathematics\n\nStatistics\n\nEnglish\n\nProbability\n\n\n\nA free book on probability (GNU Free Documentation License).\n\n\n\n\n\n\n\n\n\n\nKhan Academy\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nGeneral\n\nEnglish\n\nBeginner\n\nPlatform\n\nCalculus\n\nLinear algebra\n\n\n\nFree online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra (Hefferon)\n\n\nby Jim Hefferon\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nLinear algebra\n\nExercises\n\n\n\nA free, openly licensed textbook on linear algebra, with exercises and answers.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra: Foundations to Frontiers (LAFF)\n\n\nby The University of Texas at Austin\n\n\n\nOnline course\n\nMathematics\n\nEnglish\n\nLinear algebra\n\n\n\nA free online course on linear algebra.\n\n\n\n\n\n\n\n\n\n\nMathematical Foundations of Data Sciences\n\n\nby Gabriel Peyré\n\n\n\nBook\n\nMathematics\n\nData science\n\nEnglish\n\nAdvanced\n\n\n\nA book on the mathematics of data science. See also the other Mathematical Tours resources.\n\n\n\n\n\n\n\n\n\n\nMathematical Methods in Data Science\n\n\nby Sébastien Roch\n\n\n\nBook\n\nMathematics\n\nData science\n\nPython\n\nEnglish\n\nLinear algebra\n\n\n\nA textbook on the mathematical methods behind data science, with Python code.\n\n\n\n\n\n\n\n\n\n\nMathematical Tools for Neural and Cognitive Science\n\n\nby Eero Simoncelli (NYU)\n\n\n\nOnline course\n\nMathematics\n\nNeuroscience & EEG\n\nCognitive science\n\nEnglish\n\nBeginner\n\nLinear algebra\n\n\n\nA course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.\n\n\n\n\n\n\n\n\n\n\nMathematics for Computer Science\n\n\nby Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\nDiscrete mathematics\n\n\n\nA free book on mathematics for computer science, with interesting parts on proofs and demonstrations.\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning\n\n\nby Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nCalculus\n\nProbability\n\n\n\nLinear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning (lecture notes)\n\n\nby Garrett Thomas (UC Berkeley)\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nProbability\n\n\n\nCompact notes on the mathematics needed for machine learning.\n\n\n\n\n\n\n\n\n\n\nMooculus\n\n\nby The Ohio State University\n\n\n\nOnline course\n\nMathematics\n\nEnglish\n\nCalculus\n\n\n\nA free course on calculus with a free accompanying book.\n\n\n\n\n\n\n\n\n\n\nMooculus — Calculus One (book)\n\n\nby The Ohio State University\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\nBeginner\n\n\n\nThe book associated with the Mooculus course.\n\n\n\n\n\n\n\n\n\n\nNetwork Science (course)\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nData science\n\nEnglish\n\nNetwork science\n\nGraph theory\n\n\n\nA course on network science.\n\n\n\n\n\n\n\n\n\n\nProbability and Statistics for Data Science\n\n\nby Carlos Fernandez-Granda (NYU)\n\n\n\nBook\n\nStatistics\n\nData science\n\nMathematics\n\nEnglish\n\nProbability\n\n\n\nLecture notes on probability and statistics for data science.\n\n\n\n\n\n\n\n\n\n\nR code for Cohen’s ‘Linear Algebra: Theory, Intuition, Code’\n\n\nby Alexander Pastukhov\n\n\n\nTutorial\n\nMathematics\n\nR\n\nEnglish\n\nLinear algebra\n\n\n\nAn R version of the code associated with Mike X Cohen’s book on linear algebra (the book itself is commercial).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Mathematics (22)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/general.html",
+    "href": "browse/topic/general.html",
+    "title": "General",
+    "section": "",
+    "text": "6 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCoursera\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\n\n\nFreepik\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\nPartly paid\n\n\n\nImages for slides and papers. Remember to filter for free images and check the license.\n\n\n\n\n\n\n\n\n\n\nKhan Academy\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nGeneral\n\nEnglish\n\nBeginner\n\nPlatform\n\nCalculus\n\nLinear algebra\n\n\n\nFree online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.\n\n\n\n\n\n\n\n\n\n\nMIT OpenCourseWare\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\n\n\nFree course materials from the Massachusetts Institute of Technology.\n\n\n\n\n\n\n\n\n\n\nPNGWing\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\n\n\nFree PNG images with transparent background. Remember to select free images and check the license.\n\n\n\n\n\n\n\n\n\n\nedX\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "General (6)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/cognitive-science.html",
+    "href": "browse/topic/cognitive-science.html",
+    "title": "Cognitive science",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nMathematical Tools for Neural and Cognitive Science\n\n\nby Eero Simoncelli (NYU)\n\n\n\nOnline course\n\nMathematics\n\nNeuroscience & EEG\n\nCognitive science\n\nEnglish\n\nBeginner\n\nLinear algebra\n\n\n\nA course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.\n\n\n\n\n\n\n\n\n\n\nProbabilistic Language of Thought (course)\n\n\n\n\n\n\nOnline course\n\nCognitive science\n\nProgramming\n\nEnglish\n\nBayesian\n\n\n\nA course on probabilistic language-of-thought models of cognition.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Cognitive science (2)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/biostatistics.html",
+    "href": "browse/topic/biostatistics.html",
+    "title": "Biostatistics",
+    "section": "",
+    "text": "5 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nA Little Book of R for Biomedical Statistics\n\n\nby Avril Coghlan\n\n\n\nBook\n\nBiostatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.\n\n\n\n\n\n\n\n\n\n\nAI in Healthcare (Stanford)\n\n\n\n\n\n\nVideo series\n\nMachine learning\n\nBiostatistics\n\nEnglish\n\nVideo lectures\n\nHealthcare\n\n\n\nLecture series on artificial intelligence in healthcare.\n\n\n\n\n\n\n\n\n\n\nBiostatistics for Biomedical Research\n\n\nby Frank E. Harrell Jr.\n\n\n\nBook\n\nBiostatistics\n\nStatistics\n\nR\n\nEnglish\n\n\n\nA free book on biostatistics.\n\n\n\n\n\n\n\n\n\n\nCausal Inference: What If\n\n\nby Miguel A. Hernán, James M. Robins\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nBiostatistics\n\nEnglish\n\nEpidemiology\n\n\n\nA free book on causal inference.\n\n\n\n\n\n\n\n\n\n\nPractical Statistics in Medicine with R\n\n\nby Konstantinos I. Bougioukas\n\n\n\nBook\n\nBiostatistics\n\nR\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nAn introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Biostatistics (5)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/video-lectures.html",
+    "href": "browse/tag/video-lectures.html",
+    "title": "Video lectures",
+    "section": "",
+    "text": "8 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAI in Healthcare (Stanford)\n\n\n\n\n\n\nVideo series\n\nMachine learning\n\nBiostatistics\n\nEnglish\n\nVideo lectures\n\nHealthcare\n\n\n\nLecture series on artificial intelligence in healthcare.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (video lectures)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nVideos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.\n\n\n\n\n\n\n\n\n\n\nComputer science courses with video lectures\n\n\n\n\n\n\nResource list\n\nProgramming\n\nMachine learning\n\nMathematics\n\nEnglish\n\nVideo lectures\n\n\n\nA curated list of hundreds of university computer science courses with video lectures.\n\n\n\n\n\n\n\n\n\n\nEEG data analysis lecturelets\n\n\nby Mike X Cohen\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nFree, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Causal Inference (course)\n\n\nby Brady Neal\n\n\n\nOnline course\n\nCausal inference\n\nMachine learning\n\nEnglish\n\nVideo lectures\n\n\n\nA free course on causal inference from a machine learning perspective, with lecture videos and a book draft.\n\n\n\n\n\n\n\n\n\n\nIntroduction to EEG/MEG analysis\n\n\nby Olaf Hauk\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMEG\n\n\n\nA lecture series on EEG and MEG analysis.\n\n\n\n\n\n\n\n\n\n\nNeurohackademy lectures\n\n\n\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nData science\n\nPython\n\nEnglish\n\nVideo lectures\n\nNeuroimaging\n\n\n\nRecorded lectures from the Neurohackademy summer school on neuroimaging and data science.\n\n\n\n\n\n\n\n\n\n\nStanford course on Scientific Writing\n\n\nby Kristin Sainani (Stanford)\n\n\n\nVideo series\n\nScientific writing\n\nEnglish\n\nVideo lectures\n\n\n\nVideo lectures of a course on scientific writing.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Video lectures (8)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/sql.html",
+    "href": "browse/tag/sql.html",
+    "title": "SQL",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nSQLBolt\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nSQL\n\nInteractive\n\nExercises\n\n\n\nInteractive lessons and exercises to learn SQL.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "SQL (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/source-estimation.html",
+    "href": "browse/tag/source-estimation.html",
+    "title": "Source estimation",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nWeb apps for EEG source estimation courses\n\n\n\n\n\n\nWebsite / tool\n\nNeuroscience & EEG\n\nEnglish\n\nSource estimation\n\nInteractive\n\n\n\nFree interactive course materials on EEG source estimation from the University of Geneva.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Source estimation (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/simulation.html",
+    "href": "browse/tag/simulation.html",
+    "title": "Simulation",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nLearning Statistical Models Through Simulation in R\n\n\nby Dale J. Barr\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nSimulation\n\nMixed models\n\nRegression\n\n\n\nLearning statistics through simulations in R, from regression to linear mixed-effects models.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Simulation (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/sem.html",
+    "href": "browse/tag/sem.html",
+    "title": "SEM",
+    "section": "",
+    "text": "3 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAnalisi fattoriale per psicologi (Factor analysis for psychologists)\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nItalian\n\nFactor analysis\n\nSEM\n\n\n\nA book on factor analysis for psychologists (and others).\n\n\n\n\n\n\n\n\n\n\nIntroduction to Structural Equation Modeling\n\n\n\n\n\n\nTutorial\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nSEM\n\n\n\nAn introductory tutorial on structural equation modeling in R.\n\n\n\n\n\n\n\n\n\n\nThe lavaan book\n\n\nby Yves Rosseel\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nSEM\n\n\n\nA book on structural equation modeling with the lavaan R package.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "SEM (3)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/propensity-scores.html",
+    "href": "browse/tag/propensity-scores.html",
+    "title": "Propensity scores",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nMatching and propensity score matching: the practical playbook\n\n\nby Daniel Jordan Viray\n\n\n\nTutorial\n\nCausal inference\n\nStatistics\n\nEnglish\n\nPropensity scores\n\n\n\nA practical guide to matching and propensity score methods.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Propensity scores (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/probability.html",
+    "href": "browse/tag/probability.html",
+    "title": "Probability",
+    "section": "",
+    "text": "4 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nGrinstead and Snell’s Introduction to Probability\n\n\nby Charles M. Grinstead, J. Laurie Snell\n\n\n\nBook\n\nMathematics\n\nStatistics\n\nEnglish\n\nProbability\n\n\n\nA free book on probability (GNU Free Documentation License).\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning\n\n\nby Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nCalculus\n\nProbability\n\n\n\nLinear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning (lecture notes)\n\n\nby Garrett Thomas (UC Berkeley)\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nProbability\n\n\n\nCompact notes on the mathematics needed for machine learning.\n\n\n\n\n\n\n\n\n\n\nProbability and Statistics for Data Science\n\n\nby Carlos Fernandez-Granda (NYU)\n\n\n\nBook\n\nStatistics\n\nData science\n\nMathematics\n\nEnglish\n\nProbability\n\n\n\nLecture notes on probability and statistics for data science.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Probability (4)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/partly-paid.html",
+    "href": "browse/tag/partly-paid.html",
+    "title": "Partly paid",
+    "section": "",
+    "text": "5 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCodecademy\n\n\n\n\n\n\nWebsite / tool\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\nInteractive\n\nPlatform\n\nPartly paid\n\n\n\nInteractive online lessons for learning to code in several languages, Python included.\n\n\n\n\n\n\n\n\n\n\nCoursera\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\n\n\nFreepik\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\nPartly paid\n\n\n\nImages for slides and papers. Remember to filter for free images and check the license.\n\n\n\n\n\n\n\n\n\n\nLearn JavaScript\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nJavaScript\n\nInteractive\n\nPartly paid\n\n\n\nAn interactive JavaScript course.\n\n\n\n\n\n\n\n\n\n\nedX\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Partly paid (5)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/neuroimaging.html",
+    "href": "browse/tag/neuroimaging.html",
+    "title": "Neuroimaging",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nNeurohackademy lectures\n\n\n\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nData science\n\nPython\n\nEnglish\n\nVideo lectures\n\nNeuroimaging\n\n\n\nRecorded lectures from the Neurohackademy summer school on neuroimaging and data science.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Neuroimaging (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/mixed-models.html",
+    "href": "browse/tag/mixed-models.html",
+    "title": "Mixed models",
+    "section": "",
+    "text": "3 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nLearning Statistical Models Through Simulation in R\n\n\nby Dale J. Barr\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nSimulation\n\nMixed models\n\nRegression\n\n\n\nLearning statistics through simulations in R, from regression to linear mixed-effects models.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 1 (linear models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\nRegression\n\n\n\nThe first of two plain-language guides to (mixed effects) models in R.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 2 (mixed effects models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\n\n\nThe second of two plain-language guides to mixed effects models in R.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Mixed models (3)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/matlab.html",
+    "href": "browse/tag/matlab.html",
+    "title": "MATLAB",
+    "section": "",
+    "text": "4 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAnalyzing EEG data course (code)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nProgramming\n\nEnglish\n\nBeginner\n\nMATLAB\n\nSignal processing\n\n\n\nCode accompanying the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (video lectures)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nVideos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.\n\n\n\n\n\n\n\n\n\n\nEEG data analysis lecturelets\n\n\nby Mike X Cohen\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nFree, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.\n\n\n\n\n\n\n\n\n\n\nSPM course for M/EEG (UCL)\n\n\n\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nSPM\n\nMATLAB\n\nMEG\n\n\n\nUCL provides free materials (slides and videos) of the SPM course.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "MATLAB (4)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/javascript.html",
+    "href": "browse/tag/javascript.html",
+    "title": "JavaScript",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nLearn JavaScript\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nJavaScript\n\nInteractive\n\nPartly paid\n\n\n\nAn interactive JavaScript course.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "JavaScript (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/interactive.html",
+    "href": "browse/tag/interactive.html",
+    "title": "Interactive",
+    "section": "",
+    "text": "6 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCodecademy\n\n\n\n\n\n\nWebsite / tool\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\nInteractive\n\nPlatform\n\nPartly paid\n\n\n\nInteractive online lessons for learning to code in several languages, Python included.\n\n\n\n\n\n\n\n\n\n\nLearn JavaScript\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nJavaScript\n\nInteractive\n\nPartly paid\n\n\n\nAn interactive JavaScript course.\n\n\n\n\n\n\n\n\n\n\nR Psychologist — interactive visualizations\n\n\nby Kristoffer Magnusson\n\n\n\nWebsite / tool\n\nStatistics\n\nEnglish\n\nInteractive\n\nVisual explanations\n\nBeginner\n\n\n\nInteractive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).\n\n\n\n\n\n\n\n\n\n\nSQLBolt\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nSQL\n\nInteractive\n\nExercises\n\n\n\nInteractive lessons and exercises to learn SQL.\n\n\n\n\n\n\n\n\n\n\nW3Schools\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nHTML\n\nCSS\n\nInteractive\n\n\n\nTutorials and references on HTML and other web technologies.\n\n\n\n\n\n\n\n\n\n\nWeb apps for EEG source estimation courses\n\n\n\n\n\n\nWebsite / tool\n\nNeuroscience & EEG\n\nEnglish\n\nSource estimation\n\nInteractive\n\n\n\nFree interactive course materials on EEG source estimation from the University of Geneva.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Interactive (6)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/html.html",
+    "href": "browse/tag/html.html",
+    "title": "HTML",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nW3Schools\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nHTML\n\nCSS\n\nInteractive\n\n\n\nTutorials and references on HTML and other web technologies.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "HTML (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/graph-theory.html",
+    "href": "browse/tag/graph-theory.html",
+    "title": "Graph theory",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAn Introduction to Graph Theory\n\n\n\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nGraph theory\n\n\n\nA free book on graph theory.\n\n\n\n\n\n\n\n\n\n\nNetwork Science (course)\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nData science\n\nEnglish\n\nNetwork science\n\nGraph theory\n\n\n\nA course on network science.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Graph theory (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/factor-analysis.html",
+    "href": "browse/tag/factor-analysis.html",
+    "title": "Factor analysis",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAnalisi fattoriale per psicologi (Factor analysis for psychologists)\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nItalian\n\nFactor analysis\n\nSEM\n\n\n\nA book on factor analysis for psychologists (and others).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Factor analysis (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/exercises.html",
+    "href": "browse/tag/exercises.html",
+    "title": "Exercises",
+    "section": "",
+    "text": "4 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nDiscrete Mathematics: An Open Introduction\n\n\nby Oscar Levin\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nDiscrete mathematics\n\nExercises\n\n\n\nA free, openly licensed textbook on discrete mathematics for computer science.\n\n\n\n\n\n\n\n\n\n\nIntroductory Statistics (OpenStax)\n\n\nby OpenStax\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\nExercises\n\n\n\nA detailed, openly licensed introductory statistics textbook.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra (Hefferon)\n\n\nby Jim Hefferon\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nLinear algebra\n\nExercises\n\n\n\nA free, openly licensed textbook on linear algebra, with exercises and answers.\n\n\n\n\n\n\n\n\n\n\nSQLBolt\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nSQL\n\nInteractive\n\nExercises\n\n\n\nInteractive lessons and exercises to learn SQL.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Exercises (4)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/discrete-mathematics.html",
+    "href": "browse/tag/discrete-mathematics.html",
+    "title": "Discrete mathematics",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nDiscrete Mathematics: An Open Introduction\n\n\nby Oscar Levin\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nDiscrete mathematics\n\nExercises\n\n\n\nA free, openly licensed textbook on discrete mathematics for computer science.\n\n\n\n\n\n\n\n\n\n\nMathematics for Computer Science\n\n\nby Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\nDiscrete mathematics\n\n\n\nA free book on mathematics for computer science, with interesting parts on proofs and demonstrations.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Discrete mathematics (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/deep-learning.html",
+    "href": "browse/tag/deep-learning.html",
+    "title": "Deep learning",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nDeep Learning\n\n\nby Ian Goodfellow, Yoshua Bengio, Aaron Courville\n\n\n\nBook\n\nMachine learning\n\nEnglish\n\nAdvanced\n\nDeep learning\n\n\n\nA more advanced textbook on deep learning.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Deep learning (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/ctt.html",
+    "href": "browse/tag/ctt.html",
+    "title": "CTT",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nTesting psicologico\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nR\n\nItalian\n\nCTT\n\nIRT\n\n\n\nPsychometrics, classical test theory (CTT) and item response theory (IRT).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "CTT (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/computational-neuroscience.html",
+    "href": "browse/tag/computational-neuroscience.html",
+    "title": "Computational neuroscience",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nNeuromatch Academy course content\n\n\n\n\n\n\nOnline course\n\nNeuroscience & EEG\n\nMachine learning\n\nPython\n\nEnglish\n\nComputational neuroscience\n\n\n\nMaterials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Computational neuroscience (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/calculus.html",
+    "href": "browse/tag/calculus.html",
+    "title": "Calculus",
+    "section": "",
+    "text": "6 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\n3Blue1Brown\n\n\nby Grant Sanderson\n\n\n\nVideo series\n\nMathematics\n\nEnglish\n\nVisual explanations\n\nLinear algebra\n\nCalculus\n\n\n\nA YouTube channel with visual explanations of mathematical concepts.\n\n\n\n\n\n\n\n\n\n\nCalculus (Strang)\n\n\nby Gilbert Strang\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\n\n\nThe calculus textbook by Gilbert Strang, free on MIT OpenCourseWare.\n\n\n\n\n\n\n\n\n\n\nKhan Academy\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nGeneral\n\nEnglish\n\nBeginner\n\nPlatform\n\nCalculus\n\nLinear algebra\n\n\n\nFree online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning\n\n\nby Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nCalculus\n\nProbability\n\n\n\nLinear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).\n\n\n\n\n\n\n\n\n\n\nMooculus\n\n\nby The Ohio State University\n\n\n\nOnline course\n\nMathematics\n\nEnglish\n\nCalculus\n\n\n\nA free course on calculus with a free accompanying book.\n\n\n\n\n\n\n\n\n\n\nMooculus — Calculus One (book)\n\n\nby The Ohio State University\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\nBeginner\n\n\n\nThe book associated with the Mooculus course.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Calculus (6)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/bayesian.html",
+    "href": "browse/tag/bayesian.html",
+    "title": "Bayesian",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nProbabilistic Language of Thought (course)\n\n\n\n\n\n\nOnline course\n\nCognitive science\n\nProgramming\n\nEnglish\n\nBayesian\n\n\n\nA course on probabilistic language-of-thought models of cognition.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Bayesian (1)"
+    ]
+  },
+  {
+    "objectID": "browse/language/italian.html",
+    "href": "browse/language/italian.html",
+    "title": "Italian",
+    "section": "",
+    "text": "3 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAnalisi fattoriale per psicologi (Factor analysis for psychologists)\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nItalian\n\nFactor analysis\n\nSEM\n\n\n\nA book on factor analysis for psychologists (and others).\n\n\n\n\n\n\n\n\n\n\nData Management Plan — resources (in Italian)\n\n\nby Luca Visentin, Filippo Vasone\n\n\n\nPresentation\n\nOpen science & reproducibility\n\nItalian\n\nData management\n\nSlides\n\n\n\nA presentation (May 2026) collecting many links and resources on writing a Data Management Plan.\n\n\n\n\n\n\n\n\n\n\nTesting psicologico\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nR\n\nItalian\n\nCTT\n\nIRT\n\n\n\nPsychometrics, classical test theory (CTT) and item response theory (IRT).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By language",
+      "Italian (3)"
+    ]
+  },
+  {
+    "objectID": "browse/index.html",
+    "href": "browse/index.html",
+    "title": "Browse",
+    "section": "",
+    "text": "The collection holds 90 resources. Browse them by any of the groupings below, or see all resources.",
+    "crumbs": [
+      "Home",
+      "Browse overview"
+    ]
+  },
+  {
+    "objectID": "browse/index.html#by-type",
+    "href": "browse/index.html#by-type",
+    "title": "Browse",
+    "section": "By type",
+    "text": "By type\n\nOnline course (13)\nBook (38)\nTutorial (11)\nVideo series (7)\nArticle (4)\nWebsite / tool (7)\nResource list (3)\nCourse materials (6)\nPresentation (1)",
+    "crumbs": [
+      "Home",
+      "Browse overview"
+    ]
+  },
+  {
+    "objectID": "browse/index.html#by-topic",
+    "href": "browse/index.html#by-topic",
+    "title": "Browse",
+    "section": "By topic",
+    "text": "By topic\n\nStatistics (26)\nPsychometrics (7)\nMachine learning (11)\nMathematics (22)\nCausal inference (5)\nBiostatistics (5)\nData science (11)\nNeuroscience & EEG (10)\nCognitive science (2)\nProgramming (14)\nR (23)\nPython (8)\nScientific writing (5)\nOpen science & reproducibility (7)\nGeneral (6)",
+    "crumbs": [
+      "Home",
+      "Browse overview"
+    ]
+  },
+  {
+    "objectID": "browse/index.html#by-language",
+    "href": "browse/index.html#by-language",
+    "title": "Browse",
+    "section": "By language",
+    "text": "By language\n\nEnglish (87)\nItalian (3)",
+    "crumbs": [
+      "Home",
+      "Browse overview"
+    ]
+  },
+  {
+    "objectID": "browse/index.html#by-tag",
+    "href": "browse/index.html#by-tag",
+    "title": "Browse",
+    "section": "By tag",
+    "text": "By tag\n\nAdvanced (6)\nBayesian (1)\nBeginner (22)\nCalculus (6)\nCheat sheet (1)\nComputational neuroscience (1)\nCSS (2)\nCTT (1)\nData management (2)\nDeep learning (1)\nDifferential equations (1)\nDiscrete mathematics (2)\nEpidemiology (1)\nExercises (4)\nExperimental design (2)\nFactor analysis (1)\nGit (2)\nGraph theory (2)\nHealthcare (1)\nHTML (1)\nImages (2)\nInteractive (6)\nIRT (2)\nJavaScript (1)\nLinear algebra (9)\nMATLAB (4)\nMEG (2)\nMixed models (3)\nNetwork science (1)\nNeuroimaging (1)\nPandas (1)\nPartly paid (5)\nPlatform (5)\nProbability (4)\nProofs (2)\nPropensity scores (1)\nRegression (4)\nSEM (3)\nSignal processing (4)\nSimulation (1)\nSlides (2)\nSource estimation (1)\nSPM (1)\nSQL (1)\nTidyverse (1)\nVideo lectures (8)\nVisual explanations (3)",
+    "crumbs": [
+      "Home",
+      "Browse overview"
+    ]
+  },
+  {
+    "objectID": "browse/language/english.html",
+    "href": "browse/language/english.html",
+    "title": "English",
+    "section": "",
+    "text": "87 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\n3Blue1Brown\n\n\nby Grant Sanderson\n\n\n\nVideo series\n\nMathematics\n\nEnglish\n\nVisual explanations\n\nLinear algebra\n\nCalculus\n\n\n\nA YouTube channel with visual explanations of mathematical concepts.\n\n\n\n\n\n\n\n\n\n\nA Little Book of R for Biomedical Statistics\n\n\nby Avril Coghlan\n\n\n\nBook\n\nBiostatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.\n\n\n\n\n\n\n\n\n\n\nA guide to abstract mathematics (CMU course book)\n\n\n\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\n\n\nA book introducing abstract mathematics and proofs.\n\n\n\n\n\n\n\n\n\n\nAI in Healthcare (Stanford)\n\n\n\n\n\n\nVideo series\n\nMachine learning\n\nBiostatistics\n\nEnglish\n\nVideo lectures\n\nHealthcare\n\n\n\nLecture series on artificial intelligence in healthcare.\n\n\n\n\n\n\n\n\n\n\nAdvanced R\n\n\nby Hadley Wickham\n\n\n\nBook\n\nProgramming\n\nR\n\nEnglish\n\nAdvanced\n\n\n\nA free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nAn Introduction to Graph Theory\n\n\n\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nGraph theory\n\n\n\nA free book on graph theory.\n\n\n\n\n\n\n\n\n\n\nAn Introduction to Statistical Learning\n\n\nby Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nR\n\nPython\n\nEnglish\n\n\n\nAn introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.\n\n\n\n\n\n\n\n\n\n\nAn introduction to Item Response Theory models with R\n\n\nby Ottavia M. Epifania\n\n\n\nCourse materials\n\nPsychometrics\n\nR\n\nEnglish\n\nIRT\n\n\n\nA course on Item Response Theory.\n\n\n\n\n\n\n\n\n\n\nAn introduction to psychometric theory with applications in R\n\n\nby William Revelle\n\n\n\nBook\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nA free book on psychometrics.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (code)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nProgramming\n\nEnglish\n\nBeginner\n\nMATLAB\n\nSignal processing\n\n\n\nCode accompanying the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (slides)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nSlides\n\nSignal processing\n\n\n\nSlides of the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (video lectures)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nVideos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.\n\n\n\n\n\n\n\n\n\n\nAnother Book on Data Science\n\n\nby Nailong Zhang\n\n\n\nBook\n\nData science\n\nR\n\nPython\n\nProgramming\n\nEnglish\n\n\n\nLearning data science with R and Python side by side.\n\n\n\n\n\n\n\n\n\n\nBest advanced machine learning courses (list)\n\n\n\n\n\n\nResource list\n\nMachine learning\n\nEnglish\n\nAdvanced\n\n\n\nA list of resources and courses on machine learning.\n\n\n\n\n\n\n\n\n\n\nBest courses on statistics for data science (list)\n\n\n\n\n\n\nResource list\n\nStatistics\n\nData science\n\nEnglish\n\n\n\nA list of statistics courses.\n\n\n\n\n\n\n\n\n\n\nBiostatistics for Biomedical Research\n\n\nby Frank E. Harrell Jr.\n\n\n\nBook\n\nBiostatistics\n\nStatistics\n\nR\n\nEnglish\n\n\n\nA free book on biostatistics.\n\n\n\n\n\n\n\n\n\n\nCSS-Tricks\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nCSS\n\n\n\nArticles and guides on CSS.\n\n\n\n\n\n\n\n\n\n\nCalculus (Strang)\n\n\nby Gilbert Strang\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\n\n\nThe calculus textbook by Gilbert Strang, free on MIT OpenCourseWare.\n\n\n\n\n\n\n\n\n\n\nCausal Inference: What If\n\n\nby Miguel A. Hernán, James M. Robins\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nBiostatistics\n\nEnglish\n\nEpidemiology\n\n\n\nA free book on causal inference.\n\n\n\n\n\n\n\n\n\n\nCausal inference — boost your power with baseline covariates\n\n\nby A. Solomon Kurz\n\n\n\nArticle\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nExperimental design\n\n\n\nA blog post on using baseline covariates to increase power in causal inference for experiments.\n\n\n\n\n\n\n\n\n\n\nCodecademy\n\n\n\n\n\n\nWebsite / tool\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\nInteractive\n\nPlatform\n\nPartly paid\n\n\n\nInteractive online lessons for learning to code in several languages, Python included.\n\n\n\n\n\n\n\n\n\n\nCommon statistical tests are linear models (cheat sheet)\n\n\nby Jonas Kristoffer Lindeløv\n\n\n\nArticle\n\nStatistics\n\nR\n\nEnglish\n\nCheat sheet\n\nRegression\n\n\n\nA cheat sheet showing how common statistical tests correspond to linear models.\n\n\n\n\n\n\n\n\n\n\nComputer science courses with video lectures\n\n\n\n\n\n\nResource list\n\nProgramming\n\nMachine learning\n\nMathematics\n\nEnglish\n\nVideo lectures\n\n\n\nA curated list of hundreds of university computer science courses with video lectures.\n\n\n\n\n\n\n\n\n\n\nCoursera\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\n\n\nDeep Learning\n\n\nby Ian Goodfellow, Yoshua Bengio, Aaron Courville\n\n\n\nBook\n\nMachine learning\n\nEnglish\n\nAdvanced\n\nDeep learning\n\n\n\nA more advanced textbook on deep learning.\n\n\n\n\n\n\n\n\n\n\nDifferential Equations for Engineers (Diffy Qs)\n\n\nby Jiří Lebl\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nAdvanced\n\nDifferential equations\n\n\n\nA free book on differential equations.\n\n\n\n\n\n\n\n\n\n\nDiscrete Mathematics: An Open Introduction\n\n\nby Oscar Levin\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nDiscrete mathematics\n\nExercises\n\n\n\nA free, openly licensed textbook on discrete mathematics for computer science.\n\n\n\n\n\n\n\n\n\n\nEEG data analysis lecturelets\n\n\nby Mike X Cohen\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nFree, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.\n\n\n\n\n\n\n\n\n\n\nExperimentology: An Open Science Approach to Experimental Psychology Methods\n\n\nby Michael C. Frank et al.\n\n\n\nBook\n\nOpen science & reproducibility\n\nStatistics\n\nEnglish\n\nExperimental design\n\n\n\nA free online book on open science and experimental design.\n\n\n\n\n\n\n\n\n\n\nFreepik\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\nPartly paid\n\n\n\nImages for slides and papers. Remember to filter for free images and check the license.\n\n\n\n\n\n\n\n\n\n\nGit tutorials (Atlassian)\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nOpen science & reproducibility\n\nEnglish\n\nGit\n\n\n\nTutorials on Git, from the basics to advanced workflows.\n\n\n\n\n\n\n\n\n\n\nGrinstead and Snell’s Introduction to Probability\n\n\nby Charles M. Grinstead, J. Laurie Snell\n\n\n\nBook\n\nMathematics\n\nStatistics\n\nEnglish\n\nProbability\n\n\n\nA free book on probability (GNU Free Documentation License).\n\n\n\n\n\n\n\n\n\n\nHandbook of Regression Modeling in People Analytics (causal inference chapter)\n\n\nby Keith McNulty\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nRegression\n\n\n\nThe chapter on causal inference of a free book on regression modeling.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Causal Inference (course)\n\n\nby Brady Neal\n\n\n\nOnline course\n\nCausal inference\n\nMachine learning\n\nEnglish\n\nVideo lectures\n\n\n\nA free course on causal inference from a machine learning perspective, with lecture videos and a book draft.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Data Science\n\n\nby Rafael A. Irizarry\n\n\n\nBook\n\nData science\n\nR\n\nStatistics\n\nEnglish\n\n\n\nA free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms (part 2).\n\n\n\n\n\n\n\n\n\n\nIntroduction to EEG/MEG analysis\n\n\nby Olaf Hauk\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMEG\n\n\n\nA lecture series on EEG and MEG analysis.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Structural Equation Modeling\n\n\n\n\n\n\nTutorial\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nSEM\n\n\n\nAn introductory tutorial on structural equation modeling in R.\n\n\n\n\n\n\n\n\n\n\nIntroductory Statistics (OpenStax)\n\n\nby OpenStax\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\nExercises\n\n\n\nA detailed, openly licensed introductory statistics textbook.\n\n\n\n\n\n\n\n\n\n\nKhan Academy\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nGeneral\n\nEnglish\n\nBeginner\n\nPlatform\n\nCalculus\n\nLinear algebra\n\n\n\nFree online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.\n\n\n\n\n\n\n\n\n\n\nLearn JavaScript\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nJavaScript\n\nInteractive\n\nPartly paid\n\n\n\nAn interactive JavaScript course.\n\n\n\n\n\n\n\n\n\n\nLearning Statistical Models Through Simulation in R\n\n\nby Dale J. Barr\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nSimulation\n\nMixed models\n\nRegression\n\n\n\nLearning statistics through simulations in R, from regression to linear mixed-effects models.\n\n\n\n\n\n\n\n\n\n\nLearning statistics with R\n\n\nby Danielle Navarro\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA free downloadable book to learn statistics with R, designed for psychology students.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra (Hefferon)\n\n\nby Jim Hefferon\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nLinear algebra\n\nExercises\n\n\n\nA free, openly licensed textbook on linear algebra, with exercises and answers.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra: Foundations to Frontiers (LAFF)\n\n\nby The University of Texas at Austin\n\n\n\nOnline course\n\nMathematics\n\nEnglish\n\nLinear algebra\n\n\n\nA free online course on linear algebra.\n\n\n\n\n\n\n\n\n\n\nMIT OpenCourseWare\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\n\n\nFree course materials from the Massachusetts Institute of Technology.\n\n\n\n\n\n\n\n\n\n\nMatching and propensity score matching: the practical playbook\n\n\nby Daniel Jordan Viray\n\n\n\nTutorial\n\nCausal inference\n\nStatistics\n\nEnglish\n\nPropensity scores\n\n\n\nA practical guide to matching and propensity score methods.\n\n\n\n\n\n\n\n\n\n\nMathematical Foundations of Data Sciences\n\n\nby Gabriel Peyré\n\n\n\nBook\n\nMathematics\n\nData science\n\nEnglish\n\nAdvanced\n\n\n\nA book on the mathematics of data science. See also the other Mathematical Tours resources.\n\n\n\n\n\n\n\n\n\n\nMathematical Methods in Data Science\n\n\nby Sébastien Roch\n\n\n\nBook\n\nMathematics\n\nData science\n\nPython\n\nEnglish\n\nLinear algebra\n\n\n\nA textbook on the mathematical methods behind data science, with Python code.\n\n\n\n\n\n\n\n\n\n\nMathematical Tools for Neural and Cognitive Science\n\n\nby Eero Simoncelli (NYU)\n\n\n\nOnline course\n\nMathematics\n\nNeuroscience & EEG\n\nCognitive science\n\nEnglish\n\nBeginner\n\nLinear algebra\n\n\n\nA course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.\n\n\n\n\n\n\n\n\n\n\nMathematics for Computer Science\n\n\nby Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\nDiscrete mathematics\n\n\n\nA free book on mathematics for computer science, with interesting parts on proofs and demonstrations.\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning\n\n\nby Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nCalculus\n\nProbability\n\n\n\nLinear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning (lecture notes)\n\n\nby Garrett Thomas (UC Berkeley)\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nProbability\n\n\n\nCompact notes on the mathematics needed for machine learning.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 1 (linear models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\nRegression\n\n\n\nThe first of two plain-language guides to (mixed effects) models in R.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 2 (mixed effects models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\n\n\nThe second of two plain-language guides to mixed effects models in R.\n\n\n\n\n\n\n\n\n\n\nMooculus\n\n\nby The Ohio State University\n\n\n\nOnline course\n\nMathematics\n\nEnglish\n\nCalculus\n\n\n\nA free course on calculus with a free accompanying book.\n\n\n\n\n\n\n\n\n\n\nMooculus — Calculus One (book)\n\n\nby The Ohio State University\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\nBeginner\n\n\n\nThe book associated with the Mooculus course.\n\n\n\n\n\n\n\n\n\n\nNetwork Science (course)\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nData science\n\nEnglish\n\nNetwork science\n\nGraph theory\n\n\n\nA course on network science.\n\n\n\n\n\n\n\n\n\n\nNeurohackademy lectures\n\n\n\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nData science\n\nPython\n\nEnglish\n\nVideo lectures\n\nNeuroimaging\n\n\n\nRecorded lectures from the Neurohackademy summer school on neuroimaging and data science.\n\n\n\n\n\n\n\n\n\n\nNeuromatch Academy course content\n\n\n\n\n\n\nOnline course\n\nNeuroscience & EEG\n\nMachine learning\n\nPython\n\nEnglish\n\nComputational neuroscience\n\n\n\nMaterials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.\n\n\n\n\n\n\n\n\n\n\nPNGWing\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\n\n\nFree PNG images with transparent background. Remember to select free images and check the license.\n\n\n\n\n\n\n\n\n\n\nPractical Statistics in Medicine with R\n\n\nby Konstantinos I. Bougioukas\n\n\n\nBook\n\nBiostatistics\n\nR\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nAn introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.\n\n\n\n\n\n\n\n\n\n\nProbabilistic Language of Thought (course)\n\n\n\n\n\n\nOnline course\n\nCognitive science\n\nProgramming\n\nEnglish\n\nBayesian\n\n\n\nA course on probabilistic language-of-thought models of cognition.\n\n\n\n\n\n\n\n\n\n\nProbability and Statistics for Data Science\n\n\nby Carlos Fernandez-Granda (NYU)\n\n\n\nBook\n\nStatistics\n\nData science\n\nMathematics\n\nEnglish\n\nProbability\n\n\n\nLecture notes on probability and statistics for data science.\n\n\n\n\n\n\n\n\n\n\nPsychology and Human Factors in R II (PSY5220)\n\n\nby Shane Mueller (Michigan Tech)\n\n\n\nCourse materials\n\nStatistics\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nAn online course on statistics and psychometrics in R.\n\n\n\n\n\n\n\n\n\n\nPython Tutorial\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\n\n\nA step-by-step Python tutorial.\n\n\n\n\n\n\n\n\n\n\nPython for Data Analysis (3e)\n\n\nby Wes McKinney\n\n\n\nBook\n\nPython\n\nData science\n\nProgramming\n\nEnglish\n\nPandas\n\n\n\nThe open-access edition of the book on data analysis with Python and pandas.\n\n\n\n\n\n\n\n\n\n\nR Psychologist — interactive visualizations\n\n\nby Kristoffer Magnusson\n\n\n\nWebsite / tool\n\nStatistics\n\nEnglish\n\nInteractive\n\nVisual explanations\n\nBeginner\n\n\n\nInteractive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).\n\n\n\n\n\n\n\n\n\n\nR code for Cohen’s ‘Linear Algebra: Theory, Intuition, Code’\n\n\nby Alexander Pastukhov\n\n\n\nTutorial\n\nMathematics\n\nR\n\nEnglish\n\nLinear algebra\n\n\n\nAn R version of the code associated with Mike X Cohen’s book on linear algebra (the book itself is commercial).\n\n\n\n\n\n\n\n\n\n\nR for Data Science (2e)\n\n\nby Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund\n\n\n\nBook\n\nData science\n\nR\n\nProgramming\n\nEnglish\n\nBeginner\n\nTidyverse\n\n\n\nA free online book on doing data science with R and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nReproducible Research II: practices and tools for managing computations and data (MOOC)\n\n\nby Inria\n\n\n\nOnline course\n\nOpen science & reproducibility\n\nEnglish\n\n\n\nThe second MOOC of the series, on practices and tools for managing computations and data.\n\n\n\n\n\n\n\n\n\n\nReproducible research: methodological principles for transparent science (MOOC)\n\n\nby Inria\n\n\n\nOnline course\n\nOpen science & reproducibility\n\nEnglish\n\n\n\nA continuously open MOOC on methodological principles for open and transparent science. It deals in a practical way with note-taking, computational documentation and replicability of analyses.\n\n\n\n\n\n\n\n\n\n\nResearch Methodology and Scientific Writing\n\n\nby C. George Thomas\n\n\n\nBook\n\nScientific writing\n\nEnglish\n\n\n\nA free e-book (Springer) on research methodology and scientific writing.\n\n\n\n\n\n\n\n\n\n\nSPM course for M/EEG (UCL)\n\n\n\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nSPM\n\nMATLAB\n\nMEG\n\n\n\nUCL provides free materials (slides and videos) of the SPM course.\n\n\n\n\n\n\n\n\n\n\nSQLBolt\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nSQL\n\nInteractive\n\nExercises\n\n\n\nInteractive lessons and exercises to learn SQL.\n\n\n\n\n\n\n\n\n\n\nScientific writing advice (Dumoulin group wiki)\n\n\n\n\n\n\nWebsite / tool\n\nScientific writing\n\nEnglish\n\n\n\nSuggestions and resources for scientific writing and publishing.\n\n\n\n\n\n\n\n\n\n\nStanford course on Scientific Writing\n\n\nby Kristin Sainani (Stanford)\n\n\n\nVideo series\n\nScientific writing\n\nEnglish\n\nVideo lectures\n\n\n\nVideo lectures of a course on scientific writing.\n\n\n\n\n\n\n\n\n\n\nStatQuest\n\n\nby Josh Starmer\n\n\n\nVideo series\n\nStatistics\n\nMachine learning\n\nEnglish\n\nBeginner\n\nVisual explanations\n\n\n\nA YouTube channel on statistics, from basic concepts to more advanced analyses.\n\n\n\n\n\n\n\n\n\n\nStatistical Thinking for the 21st Century\n\n\nby Russell A. Poldrack\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nA free introductory statistics book.\n\n\n\n\n\n\n\n\n\n\nTen simple (empirical) rules for writing science\n\n\nby Cody J. Weinberger, James A. Evans, Stefano Allesina\n\n\n\nArticle\n\nScientific writing\n\nEnglish\n\n\n\nTen simple rules for writing easy-to-read papers, with an empirical analysis relating writing habits to citations. The analysis has been criticized; see the comment on PubPeer.\n\n\n\n\n\n\n\n\n\n\nTen simple rules for structuring papers\n\n\nby Brett Mensh, Konrad Kording\n\n\n\nArticle\n\nScientific writing\n\nEnglish\n\n\n\nA nice article on how a scientific paper should be structured.\n\n\n\n\n\n\n\n\n\n\nThe Elements of Statistical Learning\n\n\nby Trevor Hastie, Robert Tibshirani, Jerome Friedman\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nEnglish\n\nAdvanced\n\n\n\nThe advanced companion to ISL on statistical learning (i.e., machine learning as seen by statisticians).\n\n\n\n\n\n\n\n\n\n\nThe Turing Way\n\n\nby The Turing Way Community\n\n\n\nBook\n\nOpen science & reproducibility\n\nData science\n\nEnglish\n\nGit\n\n\n\nA community handbook on reproducible, ethical and collaborative data science.\n\n\n\n\n\n\n\n\n\n\nThe lavaan book\n\n\nby Yves Rosseel\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nSEM\n\n\n\nA book on structural equation modeling with the lavaan R package.\n\n\n\n\n\n\n\n\n\n\nW3Schools\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nHTML\n\nCSS\n\nInteractive\n\n\n\nTutorials and references on HTML and other web technologies.\n\n\n\n\n\n\n\n\n\n\nWeb apps for EEG source estimation courses\n\n\n\n\n\n\nWebsite / tool\n\nNeuroscience & EEG\n\nEnglish\n\nSource estimation\n\nInteractive\n\n\n\nFree interactive course materials on EEG source estimation from the University of Geneva.\n\n\n\n\n\n\n\n\n\n\nWrite a data management plan (MIT Libraries)\n\n\nby MIT Libraries\n\n\n\nWebsite / tool\n\nOpen science & reproducibility\n\nEnglish\n\nData management\n\n\n\nA guide to writing a data management plan.\n\n\n\n\n\n\n\n\n\n\nedX\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By language",
+      "English (87)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/advanced.html",
+    "href": "browse/tag/advanced.html",
+    "title": "Advanced",
+    "section": "",
+    "text": "6 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAdvanced R\n\n\nby Hadley Wickham\n\n\n\nBook\n\nProgramming\n\nR\n\nEnglish\n\nAdvanced\n\n\n\nA free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nBest advanced machine learning courses (list)\n\n\n\n\n\n\nResource list\n\nMachine learning\n\nEnglish\n\nAdvanced\n\n\n\nA list of resources and courses on machine learning.\n\n\n\n\n\n\n\n\n\n\nDeep Learning\n\n\nby Ian Goodfellow, Yoshua Bengio, Aaron Courville\n\n\n\nBook\n\nMachine learning\n\nEnglish\n\nAdvanced\n\nDeep learning\n\n\n\nA more advanced textbook on deep learning.\n\n\n\n\n\n\n\n\n\n\nDifferential Equations for Engineers (Diffy Qs)\n\n\nby Jiří Lebl\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nAdvanced\n\nDifferential equations\n\n\n\nA free book on differential equations.\n\n\n\n\n\n\n\n\n\n\nMathematical Foundations of Data Sciences\n\n\nby Gabriel Peyré\n\n\n\nBook\n\nMathematics\n\nData science\n\nEnglish\n\nAdvanced\n\n\n\nA book on the mathematics of data science. See also the other Mathematical Tours resources.\n\n\n\n\n\n\n\n\n\n\nThe Elements of Statistical Learning\n\n\nby Trevor Hastie, Robert Tibshirani, Jerome Friedman\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nEnglish\n\nAdvanced\n\n\n\nThe advanced companion to ISL on statistical learning (i.e., machine learning as seen by statisticians).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Advanced (6)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/beginner.html",
+    "href": "browse/tag/beginner.html",
+    "title": "Beginner",
+    "section": "",
+    "text": "22 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nA Little Book of R for Biomedical Statistics\n\n\nby Avril Coghlan\n\n\n\nBook\n\nBiostatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (code)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nProgramming\n\nEnglish\n\nBeginner\n\nMATLAB\n\nSignal processing\n\n\n\nCode accompanying the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (slides)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nSlides\n\nSignal processing\n\n\n\nSlides of the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (video lectures)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nVideos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.\n\n\n\n\n\n\n\n\n\n\nCodecademy\n\n\n\n\n\n\nWebsite / tool\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\nInteractive\n\nPlatform\n\nPartly paid\n\n\n\nInteractive online lessons for learning to code in several languages, Python included.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Structural Equation Modeling\n\n\n\n\n\n\nTutorial\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nSEM\n\n\n\nAn introductory tutorial on structural equation modeling in R.\n\n\n\n\n\n\n\n\n\n\nIntroductory Statistics (OpenStax)\n\n\nby OpenStax\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\nExercises\n\n\n\nA detailed, openly licensed introductory statistics textbook.\n\n\n\n\n\n\n\n\n\n\nKhan Academy\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nGeneral\n\nEnglish\n\nBeginner\n\nPlatform\n\nCalculus\n\nLinear algebra\n\n\n\nFree online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.\n\n\n\n\n\n\n\n\n\n\nLearn JavaScript\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nJavaScript\n\nInteractive\n\nPartly paid\n\n\n\nAn interactive JavaScript course.\n\n\n\n\n\n\n\n\n\n\nLearning statistics with R\n\n\nby Danielle Navarro\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA free downloadable book to learn statistics with R, designed for psychology students.\n\n\n\n\n\n\n\n\n\n\nMathematical Tools for Neural and Cognitive Science\n\n\nby Eero Simoncelli (NYU)\n\n\n\nOnline course\n\nMathematics\n\nNeuroscience & EEG\n\nCognitive science\n\nEnglish\n\nBeginner\n\nLinear algebra\n\n\n\nA course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 1 (linear models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\nRegression\n\n\n\nThe first of two plain-language guides to (mixed effects) models in R.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 2 (mixed effects models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\n\n\nThe second of two plain-language guides to mixed effects models in R.\n\n\n\n\n\n\n\n\n\n\nMooculus — Calculus One (book)\n\n\nby The Ohio State University\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\nBeginner\n\n\n\nThe book associated with the Mooculus course.\n\n\n\n\n\n\n\n\n\n\nPractical Statistics in Medicine with R\n\n\nby Konstantinos I. Bougioukas\n\n\n\nBook\n\nBiostatistics\n\nR\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nAn introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.\n\n\n\n\n\n\n\n\n\n\nPython Tutorial\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\n\n\nA step-by-step Python tutorial.\n\n\n\n\n\n\n\n\n\n\nR Psychologist — interactive visualizations\n\n\nby Kristoffer Magnusson\n\n\n\nWebsite / tool\n\nStatistics\n\nEnglish\n\nInteractive\n\nVisual explanations\n\nBeginner\n\n\n\nInteractive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).\n\n\n\n\n\n\n\n\n\n\nR for Data Science (2e)\n\n\nby Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund\n\n\n\nBook\n\nData science\n\nR\n\nProgramming\n\nEnglish\n\nBeginner\n\nTidyverse\n\n\n\nA free online book on doing data science with R and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nSQLBolt\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nSQL\n\nInteractive\n\nExercises\n\n\n\nInteractive lessons and exercises to learn SQL.\n\n\n\n\n\n\n\n\n\n\nStatQuest\n\n\nby Josh Starmer\n\n\n\nVideo series\n\nStatistics\n\nMachine learning\n\nEnglish\n\nBeginner\n\nVisual explanations\n\n\n\nA YouTube channel on statistics, from basic concepts to more advanced analyses.\n\n\n\n\n\n\n\n\n\n\nStatistical Thinking for the 21st Century\n\n\nby Russell A. Poldrack\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nA free introductory statistics book.\n\n\n\n\n\n\n\n\n\n\nW3Schools\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nHTML\n\nCSS\n\nInteractive\n\n\n\nTutorials and references on HTML and other web technologies.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Beginner (22)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/cheat-sheet.html",
+    "href": "browse/tag/cheat-sheet.html",
+    "title": "Cheat sheet",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCommon statistical tests are linear models (cheat sheet)\n\n\nby Jonas Kristoffer Lindeløv\n\n\n\nArticle\n\nStatistics\n\nR\n\nEnglish\n\nCheat sheet\n\nRegression\n\n\n\nA cheat sheet showing how common statistical tests correspond to linear models.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Cheat sheet (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/css.html",
+    "href": "browse/tag/css.html",
+    "title": "CSS",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCSS-Tricks\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nCSS\n\n\n\nArticles and guides on CSS.\n\n\n\n\n\n\n\n\n\n\nW3Schools\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nHTML\n\nCSS\n\nInteractive\n\n\n\nTutorials and references on HTML and other web technologies.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "CSS (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/data-management.html",
+    "href": "browse/tag/data-management.html",
+    "title": "Data management",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nData Management Plan — resources (in Italian)\n\n\nby Luca Visentin, Filippo Vasone\n\n\n\nPresentation\n\nOpen science & reproducibility\n\nItalian\n\nData management\n\nSlides\n\n\n\nA presentation (May 2026) collecting many links and resources on writing a Data Management Plan.\n\n\n\n\n\n\n\n\n\n\nWrite a data management plan (MIT Libraries)\n\n\nby MIT Libraries\n\n\n\nWebsite / tool\n\nOpen science & reproducibility\n\nEnglish\n\nData management\n\n\n\nA guide to writing a data management plan.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Data management (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/differential-equations.html",
+    "href": "browse/tag/differential-equations.html",
+    "title": "Differential equations",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nDifferential Equations for Engineers (Diffy Qs)\n\n\nby Jiří Lebl\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nAdvanced\n\nDifferential equations\n\n\n\nA free book on differential equations.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Differential equations (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/epidemiology.html",
+    "href": "browse/tag/epidemiology.html",
+    "title": "Epidemiology",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCausal Inference: What If\n\n\nby Miguel A. Hernán, James M. Robins\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nBiostatistics\n\nEnglish\n\nEpidemiology\n\n\n\nA free book on causal inference.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Epidemiology (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/experimental-design.html",
+    "href": "browse/tag/experimental-design.html",
+    "title": "Experimental design",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCausal inference — boost your power with baseline covariates\n\n\nby A. Solomon Kurz\n\n\n\nArticle\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nExperimental design\n\n\n\nA blog post on using baseline covariates to increase power in causal inference for experiments.\n\n\n\n\n\n\n\n\n\n\nExperimentology: An Open Science Approach to Experimental Psychology Methods\n\n\nby Michael C. Frank et al.\n\n\n\nBook\n\nOpen science & reproducibility\n\nStatistics\n\nEnglish\n\nExperimental design\n\n\n\nA free online book on open science and experimental design.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Experimental design (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/git.html",
+    "href": "browse/tag/git.html",
+    "title": "Git",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nGit tutorials (Atlassian)\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nOpen science & reproducibility\n\nEnglish\n\nGit\n\n\n\nTutorials on Git, from the basics to advanced workflows.\n\n\n\n\n\n\n\n\n\n\nThe Turing Way\n\n\nby The Turing Way Community\n\n\n\nBook\n\nOpen science & reproducibility\n\nData science\n\nEnglish\n\nGit\n\n\n\nA community handbook on reproducible, ethical and collaborative data science.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Git (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/healthcare.html",
+    "href": "browse/tag/healthcare.html",
+    "title": "Healthcare",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAI in Healthcare (Stanford)\n\n\n\n\n\n\nVideo series\n\nMachine learning\n\nBiostatistics\n\nEnglish\n\nVideo lectures\n\nHealthcare\n\n\n\nLecture series on artificial intelligence in healthcare.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Healthcare (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/images.html",
+    "href": "browse/tag/images.html",
+    "title": "Images",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nFreepik\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\nPartly paid\n\n\n\nImages for slides and papers. Remember to filter for free images and check the license.\n\n\n\n\n\n\n\n\n\n\nPNGWing\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\n\n\nFree PNG images with transparent background. Remember to select free images and check the license.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Images (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/irt.html",
+    "href": "browse/tag/irt.html",
+    "title": "IRT",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAn introduction to Item Response Theory models with R\n\n\nby Ottavia M. Epifania\n\n\n\nCourse materials\n\nPsychometrics\n\nR\n\nEnglish\n\nIRT\n\n\n\nA course on Item Response Theory.\n\n\n\n\n\n\n\n\n\n\nTesting psicologico\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nR\n\nItalian\n\nCTT\n\nIRT\n\n\n\nPsychometrics, classical test theory (CTT) and item response theory (IRT).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "IRT (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/linear-algebra.html",
+    "href": "browse/tag/linear-algebra.html",
+    "title": "Linear algebra",
+    "section": "",
+    "text": "9 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\n3Blue1Brown\n\n\nby Grant Sanderson\n\n\n\nVideo series\n\nMathematics\n\nEnglish\n\nVisual explanations\n\nLinear algebra\n\nCalculus\n\n\n\nA YouTube channel with visual explanations of mathematical concepts.\n\n\n\n\n\n\n\n\n\n\nKhan Academy\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nGeneral\n\nEnglish\n\nBeginner\n\nPlatform\n\nCalculus\n\nLinear algebra\n\n\n\nFree online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra (Hefferon)\n\n\nby Jim Hefferon\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nLinear algebra\n\nExercises\n\n\n\nA free, openly licensed textbook on linear algebra, with exercises and answers.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra: Foundations to Frontiers (LAFF)\n\n\nby The University of Texas at Austin\n\n\n\nOnline course\n\nMathematics\n\nEnglish\n\nLinear algebra\n\n\n\nA free online course on linear algebra.\n\n\n\n\n\n\n\n\n\n\nMathematical Methods in Data Science\n\n\nby Sébastien Roch\n\n\n\nBook\n\nMathematics\n\nData science\n\nPython\n\nEnglish\n\nLinear algebra\n\n\n\nA textbook on the mathematical methods behind data science, with Python code.\n\n\n\n\n\n\n\n\n\n\nMathematical Tools for Neural and Cognitive Science\n\n\nby Eero Simoncelli (NYU)\n\n\n\nOnline course\n\nMathematics\n\nNeuroscience & EEG\n\nCognitive science\n\nEnglish\n\nBeginner\n\nLinear algebra\n\n\n\nA course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning\n\n\nby Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nCalculus\n\nProbability\n\n\n\nLinear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning (lecture notes)\n\n\nby Garrett Thomas (UC Berkeley)\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nProbability\n\n\n\nCompact notes on the mathematics needed for machine learning.\n\n\n\n\n\n\n\n\n\n\nR code for Cohen’s ‘Linear Algebra: Theory, Intuition, Code’\n\n\nby Alexander Pastukhov\n\n\n\nTutorial\n\nMathematics\n\nR\n\nEnglish\n\nLinear algebra\n\n\n\nAn R version of the code associated with Mike X Cohen’s book on linear algebra (the book itself is commercial).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Linear algebra (9)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/meg.html",
+    "href": "browse/tag/meg.html",
+    "title": "MEG",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nIntroduction to EEG/MEG analysis\n\n\nby Olaf Hauk\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMEG\n\n\n\nA lecture series on EEG and MEG analysis.\n\n\n\n\n\n\n\n\n\n\nSPM course for M/EEG (UCL)\n\n\n\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nSPM\n\nMATLAB\n\nMEG\n\n\n\nUCL provides free materials (slides and videos) of the SPM course.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "MEG (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/network-science.html",
+    "href": "browse/tag/network-science.html",
+    "title": "Network science",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nNetwork Science (course)\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nData science\n\nEnglish\n\nNetwork science\n\nGraph theory\n\n\n\nA course on network science.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Network science (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/pandas.html",
+    "href": "browse/tag/pandas.html",
+    "title": "Pandas",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nPython for Data Analysis (3e)\n\n\nby Wes McKinney\n\n\n\nBook\n\nPython\n\nData science\n\nProgramming\n\nEnglish\n\nPandas\n\n\n\nThe open-access edition of the book on data analysis with Python and pandas.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Pandas (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/platform.html",
+    "href": "browse/tag/platform.html",
+    "title": "Platform",
+    "section": "",
+    "text": "5 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCodecademy\n\n\n\n\n\n\nWebsite / tool\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\nInteractive\n\nPlatform\n\nPartly paid\n\n\n\nInteractive online lessons for learning to code in several languages, Python included.\n\n\n\n\n\n\n\n\n\n\nCoursera\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\n\n\nKhan Academy\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nGeneral\n\nEnglish\n\nBeginner\n\nPlatform\n\nCalculus\n\nLinear algebra\n\n\n\nFree online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.\n\n\n\n\n\n\n\n\n\n\nMIT OpenCourseWare\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\n\n\nFree course materials from the Massachusetts Institute of Technology.\n\n\n\n\n\n\n\n\n\n\nedX\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Platform (5)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/proofs.html",
+    "href": "browse/tag/proofs.html",
+    "title": "Proofs",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nA guide to abstract mathematics (CMU course book)\n\n\n\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\n\n\nA book introducing abstract mathematics and proofs.\n\n\n\n\n\n\n\n\n\n\nMathematics for Computer Science\n\n\nby Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\nDiscrete mathematics\n\n\n\nA free book on mathematics for computer science, with interesting parts on proofs and demonstrations.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Proofs (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/regression.html",
+    "href": "browse/tag/regression.html",
+    "title": "Regression",
+    "section": "",
+    "text": "4 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCommon statistical tests are linear models (cheat sheet)\n\n\nby Jonas Kristoffer Lindeløv\n\n\n\nArticle\n\nStatistics\n\nR\n\nEnglish\n\nCheat sheet\n\nRegression\n\n\n\nA cheat sheet showing how common statistical tests correspond to linear models.\n\n\n\n\n\n\n\n\n\n\nHandbook of Regression Modeling in People Analytics (causal inference chapter)\n\n\nby Keith McNulty\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nRegression\n\n\n\nThe chapter on causal inference of a free book on regression modeling.\n\n\n\n\n\n\n\n\n\n\nLearning Statistical Models Through Simulation in R\n\n\nby Dale J. Barr\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nSimulation\n\nMixed models\n\nRegression\n\n\n\nLearning statistics through simulations in R, from regression to linear mixed-effects models.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 1 (linear models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\nRegression\n\n\n\nThe first of two plain-language guides to (mixed effects) models in R.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Regression (4)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/signal-processing.html",
+    "href": "browse/tag/signal-processing.html",
+    "title": "Signal processing",
+    "section": "",
+    "text": "4 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAnalyzing EEG data course (code)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nProgramming\n\nEnglish\n\nBeginner\n\nMATLAB\n\nSignal processing\n\n\n\nCode accompanying the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (slides)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nSlides\n\nSignal processing\n\n\n\nSlides of the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (video lectures)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nVideos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.\n\n\n\n\n\n\n\n\n\n\nEEG data analysis lecturelets\n\n\nby Mike X Cohen\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nFree, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Signal processing (4)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/slides.html",
+    "href": "browse/tag/slides.html",
+    "title": "Slides",
+    "section": "",
+    "text": "2 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAnalyzing EEG data course (slides)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nSlides\n\nSignal processing\n\n\n\nSlides of the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nData Management Plan — resources (in Italian)\n\n\nby Luca Visentin, Filippo Vasone\n\n\n\nPresentation\n\nOpen science & reproducibility\n\nItalian\n\nData management\n\nSlides\n\n\n\nA presentation (May 2026) collecting many links and resources on writing a Data Management Plan.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Slides (2)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/spm.html",
+    "href": "browse/tag/spm.html",
+    "title": "SPM",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nSPM course for M/EEG (UCL)\n\n\n\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nSPM\n\nMATLAB\n\nMEG\n\n\n\nUCL provides free materials (slides and videos) of the SPM course.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "SPM (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/tidyverse.html",
+    "href": "browse/tag/tidyverse.html",
+    "title": "Tidyverse",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nR for Data Science (2e)\n\n\nby Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund\n\n\n\nBook\n\nData science\n\nR\n\nProgramming\n\nEnglish\n\nBeginner\n\nTidyverse\n\n\n\nA free online book on doing data science with R and the tidyverse.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Tidyverse (1)"
+    ]
+  },
+  {
+    "objectID": "browse/tag/visual-explanations.html",
+    "href": "browse/tag/visual-explanations.html",
+    "title": "Visual explanations",
+    "section": "",
+    "text": "3 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\n3Blue1Brown\n\n\nby Grant Sanderson\n\n\n\nVideo series\n\nMathematics\n\nEnglish\n\nVisual explanations\n\nLinear algebra\n\nCalculus\n\n\n\nA YouTube channel with visual explanations of mathematical concepts.\n\n\n\n\n\n\n\n\n\n\nR Psychologist — interactive visualizations\n\n\nby Kristoffer Magnusson\n\n\n\nWebsite / tool\n\nStatistics\n\nEnglish\n\nInteractive\n\nVisual explanations\n\nBeginner\n\n\n\nInteractive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).\n\n\n\n\n\n\n\n\n\n\nStatQuest\n\n\nby Josh Starmer\n\n\n\nVideo series\n\nStatistics\n\nMachine learning\n\nEnglish\n\nBeginner\n\nVisual explanations\n\n\n\nA YouTube channel on statistics, from basic concepts to more advanced analyses.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By tag",
+      "Visual explanations (3)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/causal-inference.html",
+    "href": "browse/topic/causal-inference.html",
+    "title": "Causal inference",
+    "section": "",
+    "text": "5 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCausal Inference: What If\n\n\nby Miguel A. Hernán, James M. Robins\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nBiostatistics\n\nEnglish\n\nEpidemiology\n\n\n\nA free book on causal inference.\n\n\n\n\n\n\n\n\n\n\nCausal inference — boost your power with baseline covariates\n\n\nby A. Solomon Kurz\n\n\n\nArticle\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nExperimental design\n\n\n\nA blog post on using baseline covariates to increase power in causal inference for experiments.\n\n\n\n\n\n\n\n\n\n\nHandbook of Regression Modeling in People Analytics (causal inference chapter)\n\n\nby Keith McNulty\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nRegression\n\n\n\nThe chapter on causal inference of a free book on regression modeling.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Causal Inference (course)\n\n\nby Brady Neal\n\n\n\nOnline course\n\nCausal inference\n\nMachine learning\n\nEnglish\n\nVideo lectures\n\n\n\nA free course on causal inference from a machine learning perspective, with lecture videos and a book draft.\n\n\n\n\n\n\n\n\n\n\nMatching and propensity score matching: the practical playbook\n\n\nby Daniel Jordan Viray\n\n\n\nTutorial\n\nCausal inference\n\nStatistics\n\nEnglish\n\nPropensity scores\n\n\n\nA practical guide to matching and propensity score methods.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Causal inference (5)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/data-science.html",
+    "href": "browse/topic/data-science.html",
+    "title": "Data science",
+    "section": "",
+    "text": "11 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAnother Book on Data Science\n\n\nby Nailong Zhang\n\n\n\nBook\n\nData science\n\nR\n\nPython\n\nProgramming\n\nEnglish\n\n\n\nLearning data science with R and Python side by side.\n\n\n\n\n\n\n\n\n\n\nBest courses on statistics for data science (list)\n\n\n\n\n\n\nResource list\n\nStatistics\n\nData science\n\nEnglish\n\n\n\nA list of statistics courses.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Data Science\n\n\nby Rafael A. Irizarry\n\n\n\nBook\n\nData science\n\nR\n\nStatistics\n\nEnglish\n\n\n\nA free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms (part 2).\n\n\n\n\n\n\n\n\n\n\nMathematical Foundations of Data Sciences\n\n\nby Gabriel Peyré\n\n\n\nBook\n\nMathematics\n\nData science\n\nEnglish\n\nAdvanced\n\n\n\nA book on the mathematics of data science. See also the other Mathematical Tours resources.\n\n\n\n\n\n\n\n\n\n\nMathematical Methods in Data Science\n\n\nby Sébastien Roch\n\n\n\nBook\n\nMathematics\n\nData science\n\nPython\n\nEnglish\n\nLinear algebra\n\n\n\nA textbook on the mathematical methods behind data science, with Python code.\n\n\n\n\n\n\n\n\n\n\nNetwork Science (course)\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nData science\n\nEnglish\n\nNetwork science\n\nGraph theory\n\n\n\nA course on network science.\n\n\n\n\n\n\n\n\n\n\nNeurohackademy lectures\n\n\n\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nData science\n\nPython\n\nEnglish\n\nVideo lectures\n\nNeuroimaging\n\n\n\nRecorded lectures from the Neurohackademy summer school on neuroimaging and data science.\n\n\n\n\n\n\n\n\n\n\nProbability and Statistics for Data Science\n\n\nby Carlos Fernandez-Granda (NYU)\n\n\n\nBook\n\nStatistics\n\nData science\n\nMathematics\n\nEnglish\n\nProbability\n\n\n\nLecture notes on probability and statistics for data science.\n\n\n\n\n\n\n\n\n\n\nPython for Data Analysis (3e)\n\n\nby Wes McKinney\n\n\n\nBook\n\nPython\n\nData science\n\nProgramming\n\nEnglish\n\nPandas\n\n\n\nThe open-access edition of the book on data analysis with Python and pandas.\n\n\n\n\n\n\n\n\n\n\nR for Data Science (2e)\n\n\nby Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund\n\n\n\nBook\n\nData science\n\nR\n\nProgramming\n\nEnglish\n\nBeginner\n\nTidyverse\n\n\n\nA free online book on doing data science with R and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nThe Turing Way\n\n\nby The Turing Way Community\n\n\n\nBook\n\nOpen science & reproducibility\n\nData science\n\nEnglish\n\nGit\n\n\n\nA community handbook on reproducible, ethical and collaborative data science.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Data science (11)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/machine-learning.html",
+    "href": "browse/topic/machine-learning.html",
+    "title": "Machine learning",
+    "section": "",
+    "text": "11 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAI in Healthcare (Stanford)\n\n\n\n\n\n\nVideo series\n\nMachine learning\n\nBiostatistics\n\nEnglish\n\nVideo lectures\n\nHealthcare\n\n\n\nLecture series on artificial intelligence in healthcare.\n\n\n\n\n\n\n\n\n\n\nAn Introduction to Statistical Learning\n\n\nby Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nR\n\nPython\n\nEnglish\n\n\n\nAn introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.\n\n\n\n\n\n\n\n\n\n\nBest advanced machine learning courses (list)\n\n\n\n\n\n\nResource list\n\nMachine learning\n\nEnglish\n\nAdvanced\n\n\n\nA list of resources and courses on machine learning.\n\n\n\n\n\n\n\n\n\n\nComputer science courses with video lectures\n\n\n\n\n\n\nResource list\n\nProgramming\n\nMachine learning\n\nMathematics\n\nEnglish\n\nVideo lectures\n\n\n\nA curated list of hundreds of university computer science courses with video lectures.\n\n\n\n\n\n\n\n\n\n\nDeep Learning\n\n\nby Ian Goodfellow, Yoshua Bengio, Aaron Courville\n\n\n\nBook\n\nMachine learning\n\nEnglish\n\nAdvanced\n\nDeep learning\n\n\n\nA more advanced textbook on deep learning.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Causal Inference (course)\n\n\nby Brady Neal\n\n\n\nOnline course\n\nCausal inference\n\nMachine learning\n\nEnglish\n\nVideo lectures\n\n\n\nA free course on causal inference from a machine learning perspective, with lecture videos and a book draft.\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning\n\n\nby Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nCalculus\n\nProbability\n\n\n\nLinear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning (lecture notes)\n\n\nby Garrett Thomas (UC Berkeley)\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nProbability\n\n\n\nCompact notes on the mathematics needed for machine learning.\n\n\n\n\n\n\n\n\n\n\nNeuromatch Academy course content\n\n\n\n\n\n\nOnline course\n\nNeuroscience & EEG\n\nMachine learning\n\nPython\n\nEnglish\n\nComputational neuroscience\n\n\n\nMaterials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.\n\n\n\n\n\n\n\n\n\n\nStatQuest\n\n\nby Josh Starmer\n\n\n\nVideo series\n\nStatistics\n\nMachine learning\n\nEnglish\n\nBeginner\n\nVisual explanations\n\n\n\nA YouTube channel on statistics, from basic concepts to more advanced analyses.\n\n\n\n\n\n\n\n\n\n\nThe Elements of Statistical Learning\n\n\nby Trevor Hastie, Robert Tibshirani, Jerome Friedman\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nEnglish\n\nAdvanced\n\n\n\nThe advanced companion to ISL on statistical learning (i.e., machine learning as seen by statisticians).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Machine learning (11)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/neuroscience-and-eeg.html",
+    "href": "browse/topic/neuroscience-and-eeg.html",
+    "title": "Neuroscience & EEG",
+    "section": "",
+    "text": "10 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAnalyzing EEG data course (code)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nProgramming\n\nEnglish\n\nBeginner\n\nMATLAB\n\nSignal processing\n\n\n\nCode accompanying the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (slides)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nSlides\n\nSignal processing\n\n\n\nSlides of the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (video lectures)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nVideos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.\n\n\n\n\n\n\n\n\n\n\nEEG data analysis lecturelets\n\n\nby Mike X Cohen\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nFree, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.\n\n\n\n\n\n\n\n\n\n\nIntroduction to EEG/MEG analysis\n\n\nby Olaf Hauk\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMEG\n\n\n\nA lecture series on EEG and MEG analysis.\n\n\n\n\n\n\n\n\n\n\nMathematical Tools for Neural and Cognitive Science\n\n\nby Eero Simoncelli (NYU)\n\n\n\nOnline course\n\nMathematics\n\nNeuroscience & EEG\n\nCognitive science\n\nEnglish\n\nBeginner\n\nLinear algebra\n\n\n\nA course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.\n\n\n\n\n\n\n\n\n\n\nNeurohackademy lectures\n\n\n\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nData science\n\nPython\n\nEnglish\n\nVideo lectures\n\nNeuroimaging\n\n\n\nRecorded lectures from the Neurohackademy summer school on neuroimaging and data science.\n\n\n\n\n\n\n\n\n\n\nNeuromatch Academy course content\n\n\n\n\n\n\nOnline course\n\nNeuroscience & EEG\n\nMachine learning\n\nPython\n\nEnglish\n\nComputational neuroscience\n\n\n\nMaterials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.\n\n\n\n\n\n\n\n\n\n\nSPM course for M/EEG (UCL)\n\n\n\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nSPM\n\nMATLAB\n\nMEG\n\n\n\nUCL provides free materials (slides and videos) of the SPM course.\n\n\n\n\n\n\n\n\n\n\nWeb apps for EEG source estimation courses\n\n\n\n\n\n\nWebsite / tool\n\nNeuroscience & EEG\n\nEnglish\n\nSource estimation\n\nInteractive\n\n\n\nFree interactive course materials on EEG source estimation from the University of Geneva.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Neuroscience & EEG (10)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/programming.html",
+    "href": "browse/topic/programming.html",
+    "title": "Programming",
+    "section": "",
+    "text": "14 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAdvanced R\n\n\nby Hadley Wickham\n\n\n\nBook\n\nProgramming\n\nR\n\nEnglish\n\nAdvanced\n\n\n\nA free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (code)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nProgramming\n\nEnglish\n\nBeginner\n\nMATLAB\n\nSignal processing\n\n\n\nCode accompanying the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnother Book on Data Science\n\n\nby Nailong Zhang\n\n\n\nBook\n\nData science\n\nR\n\nPython\n\nProgramming\n\nEnglish\n\n\n\nLearning data science with R and Python side by side.\n\n\n\n\n\n\n\n\n\n\nCSS-Tricks\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nCSS\n\n\n\nArticles and guides on CSS.\n\n\n\n\n\n\n\n\n\n\nCodecademy\n\n\n\n\n\n\nWebsite / tool\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\nInteractive\n\nPlatform\n\nPartly paid\n\n\n\nInteractive online lessons for learning to code in several languages, Python included.\n\n\n\n\n\n\n\n\n\n\nComputer science courses with video lectures\n\n\n\n\n\n\nResource list\n\nProgramming\n\nMachine learning\n\nMathematics\n\nEnglish\n\nVideo lectures\n\n\n\nA curated list of hundreds of university computer science courses with video lectures.\n\n\n\n\n\n\n\n\n\n\nGit tutorials (Atlassian)\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nOpen science & reproducibility\n\nEnglish\n\nGit\n\n\n\nTutorials on Git, from the basics to advanced workflows.\n\n\n\n\n\n\n\n\n\n\nLearn JavaScript\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nJavaScript\n\nInteractive\n\nPartly paid\n\n\n\nAn interactive JavaScript course.\n\n\n\n\n\n\n\n\n\n\nProbabilistic Language of Thought (course)\n\n\n\n\n\n\nOnline course\n\nCognitive science\n\nProgramming\n\nEnglish\n\nBayesian\n\n\n\nA course on probabilistic language-of-thought models of cognition.\n\n\n\n\n\n\n\n\n\n\nPython Tutorial\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\n\n\nA step-by-step Python tutorial.\n\n\n\n\n\n\n\n\n\n\nPython for Data Analysis (3e)\n\n\nby Wes McKinney\n\n\n\nBook\n\nPython\n\nData science\n\nProgramming\n\nEnglish\n\nPandas\n\n\n\nThe open-access edition of the book on data analysis with Python and pandas.\n\n\n\n\n\n\n\n\n\n\nR for Data Science (2e)\n\n\nby Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund\n\n\n\nBook\n\nData science\n\nR\n\nProgramming\n\nEnglish\n\nBeginner\n\nTidyverse\n\n\n\nA free online book on doing data science with R and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nSQLBolt\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nSQL\n\nInteractive\n\nExercises\n\n\n\nInteractive lessons and exercises to learn SQL.\n\n\n\n\n\n\n\n\n\n\nW3Schools\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nHTML\n\nCSS\n\nInteractive\n\n\n\nTutorials and references on HTML and other web technologies.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Programming (14)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/python.html",
+    "href": "browse/topic/python.html",
+    "title": "Python",
+    "section": "",
+    "text": "8 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAn Introduction to Statistical Learning\n\n\nby Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nR\n\nPython\n\nEnglish\n\n\n\nAn introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.\n\n\n\n\n\n\n\n\n\n\nAnother Book on Data Science\n\n\nby Nailong Zhang\n\n\n\nBook\n\nData science\n\nR\n\nPython\n\nProgramming\n\nEnglish\n\n\n\nLearning data science with R and Python side by side.\n\n\n\n\n\n\n\n\n\n\nCodecademy\n\n\n\n\n\n\nWebsite / tool\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\nInteractive\n\nPlatform\n\nPartly paid\n\n\n\nInteractive online lessons for learning to code in several languages, Python included.\n\n\n\n\n\n\n\n\n\n\nMathematical Methods in Data Science\n\n\nby Sébastien Roch\n\n\n\nBook\n\nMathematics\n\nData science\n\nPython\n\nEnglish\n\nLinear algebra\n\n\n\nA textbook on the mathematical methods behind data science, with Python code.\n\n\n\n\n\n\n\n\n\n\nNeurohackademy lectures\n\n\n\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nData science\n\nPython\n\nEnglish\n\nVideo lectures\n\nNeuroimaging\n\n\n\nRecorded lectures from the Neurohackademy summer school on neuroimaging and data science.\n\n\n\n\n\n\n\n\n\n\nNeuromatch Academy course content\n\n\n\n\n\n\nOnline course\n\nNeuroscience & EEG\n\nMachine learning\n\nPython\n\nEnglish\n\nComputational neuroscience\n\n\n\nMaterials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.\n\n\n\n\n\n\n\n\n\n\nPython Tutorial\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\n\n\nA step-by-step Python tutorial.\n\n\n\n\n\n\n\n\n\n\nPython for Data Analysis (3e)\n\n\nby Wes McKinney\n\n\n\nBook\n\nPython\n\nData science\n\nProgramming\n\nEnglish\n\nPandas\n\n\n\nThe open-access edition of the book on data analysis with Python and pandas.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Python (8)"
+    ]
+  },
+  {
+    "objectID": "browse/topic/scientific-writing.html",
+    "href": "browse/topic/scientific-writing.html",
+    "title": "Scientific writing",
+    "section": "",
+    "text": "5 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nResearch Methodology and Scientific Writing\n\n\nby C. George Thomas\n\n\n\nBook\n\nScientific writing\n\nEnglish\n\n\n\nA free e-book (Springer) on research methodology and scientific writing.\n\n\n\n\n\n\n\n\n\n\nScientific writing advice (Dumoulin group wiki)\n\n\n\n\n\n\nWebsite / tool\n\nScientific writing\n\nEnglish\n\n\n\nSuggestions and resources for scientific writing and publishing.\n\n\n\n\n\n\n\n\n\n\nStanford course on Scientific Writing\n\n\nby Kristin Sainani (Stanford)\n\n\n\nVideo series\n\nScientific writing\n\nEnglish\n\nVideo lectures\n\n\n\nVideo lectures of a course on scientific writing.\n\n\n\n\n\n\n\n\n\n\nTen simple (empirical) rules for writing science\n\n\nby Cody J. Weinberger, James A. Evans, Stefano Allesina\n\n\n\nArticle\n\nScientific writing\n\nEnglish\n\n\n\nTen simple rules for writing easy-to-read papers, with an empirical analysis relating writing habits to citations. The analysis has been criticized; see the comment on PubPeer.\n\n\n\n\n\n\n\n\n\n\nTen simple rules for structuring papers\n\n\nby Brett Mensh, Konrad Kording\n\n\n\nArticle\n\nScientific writing\n\nEnglish\n\n\n\nA nice article on how a scientific paper should be structured.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By topic",
+      "Scientific writing (5)"
+    ]
+  },
+  {
+    "objectID": "browse/type/article.html",
+    "href": "browse/type/article.html",
+    "title": "Article",
+    "section": "",
+    "text": "4 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCausal inference — boost your power with baseline covariates\n\n\nby A. Solomon Kurz\n\n\n\nArticle\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nExperimental design\n\n\n\nA blog post on using baseline covariates to increase power in causal inference for experiments.\n\n\n\n\n\n\n\n\n\n\nCommon statistical tests are linear models (cheat sheet)\n\n\nby Jonas Kristoffer Lindeløv\n\n\n\nArticle\n\nStatistics\n\nR\n\nEnglish\n\nCheat sheet\n\nRegression\n\n\n\nA cheat sheet showing how common statistical tests correspond to linear models.\n\n\n\n\n\n\n\n\n\n\nTen simple (empirical) rules for writing science\n\n\nby Cody J. Weinberger, James A. Evans, Stefano Allesina\n\n\n\nArticle\n\nScientific writing\n\nEnglish\n\n\n\nTen simple rules for writing easy-to-read papers, with an empirical analysis relating writing habits to citations. The analysis has been criticized; see the comment on PubPeer.\n\n\n\n\n\n\n\n\n\n\nTen simple rules for structuring papers\n\n\nby Brett Mensh, Konrad Kording\n\n\n\nArticle\n\nScientific writing\n\nEnglish\n\n\n\nA nice article on how a scientific paper should be structured.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By type",
+      "Article (4)"
+    ]
+  },
+  {
+    "objectID": "browse/type/course-materials.html",
+    "href": "browse/type/course-materials.html",
+    "title": "Course materials",
+    "section": "",
+    "text": "6 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nAn introduction to Item Response Theory models with R\n\n\nby Ottavia M. Epifania\n\n\n\nCourse materials\n\nPsychometrics\n\nR\n\nEnglish\n\nIRT\n\n\n\nA course on Item Response Theory.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (code)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nProgramming\n\nEnglish\n\nBeginner\n\nMATLAB\n\nSignal processing\n\n\n\nCode accompanying the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (slides)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nSlides\n\nSignal processing\n\n\n\nSlides of the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (video lectures)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nVideos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.\n\n\n\n\n\n\n\n\n\n\nPsychology and Human Factors in R II (PSY5220)\n\n\nby Shane Mueller (Michigan Tech)\n\n\n\nCourse materials\n\nStatistics\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nAn online course on statistics and psychometrics in R.\n\n\n\n\n\n\n\n\n\n\nSPM course for M/EEG (UCL)\n\n\n\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nSPM\n\nMATLAB\n\nMEG\n\n\n\nUCL provides free materials (slides and videos) of the SPM course.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By type",
+      "Course materials (6)"
+    ]
+  },
+  {
+    "objectID": "browse/type/presentation.html",
+    "href": "browse/type/presentation.html",
+    "title": "Presentation",
+    "section": "",
+    "text": "1 resource. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nData Management Plan — resources (in Italian)\n\n\nby Luca Visentin, Filippo Vasone\n\n\n\nPresentation\n\nOpen science & reproducibility\n\nItalian\n\nData management\n\nSlides\n\n\n\nA presentation (May 2026) collecting many links and resources on writing a Data Management Plan.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By type",
+      "Presentation (1)"
+    ]
+  },
+  {
+    "objectID": "browse/type/tutorial.html",
+    "href": "browse/type/tutorial.html",
+    "title": "Tutorial",
+    "section": "",
+    "text": "11 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCSS-Tricks\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nCSS\n\n\n\nArticles and guides on CSS.\n\n\n\n\n\n\n\n\n\n\nGit tutorials (Atlassian)\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nOpen science & reproducibility\n\nEnglish\n\nGit\n\n\n\nTutorials on Git, from the basics to advanced workflows.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Structural Equation Modeling\n\n\n\n\n\n\nTutorial\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nSEM\n\n\n\nAn introductory tutorial on structural equation modeling in R.\n\n\n\n\n\n\n\n\n\n\nLearn JavaScript\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nJavaScript\n\nInteractive\n\nPartly paid\n\n\n\nAn interactive JavaScript course.\n\n\n\n\n\n\n\n\n\n\nMatching and propensity score matching: the practical playbook\n\n\nby Daniel Jordan Viray\n\n\n\nTutorial\n\nCausal inference\n\nStatistics\n\nEnglish\n\nPropensity scores\n\n\n\nA practical guide to matching and propensity score methods.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 1 (linear models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\nRegression\n\n\n\nThe first of two plain-language guides to (mixed effects) models in R.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 2 (mixed effects models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\n\n\nThe second of two plain-language guides to mixed effects models in R.\n\n\n\n\n\n\n\n\n\n\nPython Tutorial\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\n\n\nA step-by-step Python tutorial.\n\n\n\n\n\n\n\n\n\n\nR code for Cohen’s ‘Linear Algebra: Theory, Intuition, Code’\n\n\nby Alexander Pastukhov\n\n\n\nTutorial\n\nMathematics\n\nR\n\nEnglish\n\nLinear algebra\n\n\n\nAn R version of the code associated with Mike X Cohen’s book on linear algebra (the book itself is commercial).\n\n\n\n\n\n\n\n\n\n\nSQLBolt\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nSQL\n\nInteractive\n\nExercises\n\n\n\nInteractive lessons and exercises to learn SQL.\n\n\n\n\n\n\n\n\n\n\nW3Schools\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nHTML\n\nCSS\n\nInteractive\n\n\n\nTutorials and references on HTML and other web technologies.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By type",
+      "Tutorial (11)"
+    ]
+  },
+  {
+    "objectID": "browse/type/website-tool.html",
+    "href": "browse/type/website-tool.html",
+    "title": "Website / tool",
+    "section": "",
+    "text": "7 resources. Click a title to open the resource, or click a tag to see related ones.\n\n\n    \n      \n      \n    \n\n\n\n\n\nCodecademy\n\n\n\n\n\n\nWebsite / tool\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\nInteractive\n\nPlatform\n\nPartly paid\n\n\n\nInteractive online lessons for learning to code in several languages, Python included.\n\n\n\n\n\n\n\n\n\n\nFreepik\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\nPartly paid\n\n\n\nImages for slides and papers. Remember to filter for free images and check the license.\n\n\n\n\n\n\n\n\n\n\nPNGWing\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\n\n\nFree PNG images with transparent background. Remember to select free images and check the license.\n\n\n\n\n\n\n\n\n\n\nR Psychologist — interactive visualizations\n\n\nby Kristoffer Magnusson\n\n\n\nWebsite / tool\n\nStatistics\n\nEnglish\n\nInteractive\n\nVisual explanations\n\nBeginner\n\n\n\nInteractive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).\n\n\n\n\n\n\n\n\n\n\nScientific writing advice (Dumoulin group wiki)\n\n\n\n\n\n\nWebsite / tool\n\nScientific writing\n\nEnglish\n\n\n\nSuggestions and resources for scientific writing and publishing.\n\n\n\n\n\n\n\n\n\n\nWeb apps for EEG source estimation courses\n\n\n\n\n\n\nWebsite / tool\n\nNeuroscience & EEG\n\nEnglish\n\nSource estimation\n\nInteractive\n\n\n\nFree interactive course materials on EEG source estimation from the University of Geneva.\n\n\n\n\n\n\n\n\n\n\nWrite a data management plan (MIT Libraries)\n\n\nby MIT Libraries\n\n\n\nWebsite / tool\n\nOpen science & reproducibility\n\nEnglish\n\nData management\n\n\n\nA guide to writing a data management plan.\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "By type",
+      "Website / tool (7)"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Free Resources",
+    "section": "",
+    "text": "A curated, alphabetical list of free learning resources for research in neuroscience, psychology and neurorehabilitation: statistics, psychometrics, mathematics, machine learning, programming, EEG and scientific writing.\n\nHow to use it: type in the filter box to search. Click a tag (on an entry or in the list on the right) to show only matching resources, or use the sidebar to browse by type, topic, language or tag. Titles open the resource in a new tab.\nEvery resource keeps its own license; see License. Spotted a broken link or want to suggest something? Open an issue or see how to add a resource.\n\n\n    \n      \n      \n    \n\n\n\n\n\n3Blue1Brown\n\n\nby Grant Sanderson\n\n\n\nVideo series\n\nMathematics\n\nEnglish\n\nVisual explanations\n\nLinear algebra\n\nCalculus\n\n\n\nA YouTube channel with visual explanations of mathematical concepts.\n\n\n\n\n\n\n\n\n\n\nA Little Book of R for Biomedical Statistics\n\n\nby Avril Coghlan\n\n\n\nBook\n\nBiostatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.\n\n\n\n\n\n\n\n\n\n\nA guide to abstract mathematics (CMU course book)\n\n\n\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\n\n\nA book introducing abstract mathematics and proofs.\n\n\n\n\n\n\n\n\n\n\nAI in Healthcare (Stanford)\n\n\n\n\n\n\nVideo series\n\nMachine learning\n\nBiostatistics\n\nEnglish\n\nVideo lectures\n\nHealthcare\n\n\n\nLecture series on artificial intelligence in healthcare.\n\n\n\n\n\n\n\n\n\n\nAdvanced R\n\n\nby Hadley Wickham\n\n\n\nBook\n\nProgramming\n\nR\n\nEnglish\n\nAdvanced\n\n\n\nA free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nAn Introduction to Graph Theory\n\n\n\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nGraph theory\n\n\n\nA free book on graph theory.\n\n\n\n\n\n\n\n\n\n\nAn Introduction to Statistical Learning\n\n\nby Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nR\n\nPython\n\nEnglish\n\n\n\nAn introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.\n\n\n\n\n\n\n\n\n\n\nAn introduction to Item Response Theory models with R\n\n\nby Ottavia M. Epifania\n\n\n\nCourse materials\n\nPsychometrics\n\nR\n\nEnglish\n\nIRT\n\n\n\nA course on Item Response Theory.\n\n\n\n\n\n\n\n\n\n\nAn introduction to psychometric theory with applications in R\n\n\nby William Revelle\n\n\n\nBook\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nA free book on psychometrics.\n\n\n\n\n\n\n\n\n\n\nAnalisi fattoriale per psicologi (Factor analysis for psychologists)\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nItalian\n\nFactor analysis\n\nSEM\n\n\n\nA book on factor analysis for psychologists (and others).\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (code)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nProgramming\n\nEnglish\n\nBeginner\n\nMATLAB\n\nSignal processing\n\n\n\nCode accompanying the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (slides)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nSlides\n\nSignal processing\n\n\n\nSlides of the undergraduate course on human electrophysiology and EEG analysis.\n\n\n\n\n\n\n\n\n\n\nAnalyzing EEG data course (video lectures)\n\n\nby Giorgio Arcara\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nBeginner\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nVideos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.\n\n\n\n\n\n\n\n\n\n\nAnother Book on Data Science\n\n\nby Nailong Zhang\n\n\n\nBook\n\nData science\n\nR\n\nPython\n\nProgramming\n\nEnglish\n\n\n\nLearning data science with R and Python side by side.\n\n\n\n\n\n\n\n\n\n\nBest advanced machine learning courses (list)\n\n\n\n\n\n\nResource list\n\nMachine learning\n\nEnglish\n\nAdvanced\n\n\n\nA list of resources and courses on machine learning.\n\n\n\n\n\n\n\n\n\n\nBest courses on statistics for data science (list)\n\n\n\n\n\n\nResource list\n\nStatistics\n\nData science\n\nEnglish\n\n\n\nA list of statistics courses.\n\n\n\n\n\n\n\n\n\n\nBiostatistics for Biomedical Research\n\n\nby Frank E. Harrell Jr.\n\n\n\nBook\n\nBiostatistics\n\nStatistics\n\nR\n\nEnglish\n\n\n\nA free book on biostatistics.\n\n\n\n\n\n\n\n\n\n\nCSS-Tricks\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nCSS\n\n\n\nArticles and guides on CSS.\n\n\n\n\n\n\n\n\n\n\nCalculus (Strang)\n\n\nby Gilbert Strang\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\n\n\nThe calculus textbook by Gilbert Strang, free on MIT OpenCourseWare.\n\n\n\n\n\n\n\n\n\n\nCausal Inference: What If\n\n\nby Miguel A. Hernán, James M. Robins\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nBiostatistics\n\nEnglish\n\nEpidemiology\n\n\n\nA free book on causal inference.\n\n\n\n\n\n\n\n\n\n\nCausal inference — boost your power with baseline covariates\n\n\nby A. Solomon Kurz\n\n\n\nArticle\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nExperimental design\n\n\n\nA blog post on using baseline covariates to increase power in causal inference for experiments.\n\n\n\n\n\n\n\n\n\n\nCodecademy\n\n\n\n\n\n\nWebsite / tool\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\nInteractive\n\nPlatform\n\nPartly paid\n\n\n\nInteractive online lessons for learning to code in several languages, Python included.\n\n\n\n\n\n\n\n\n\n\nCommon statistical tests are linear models (cheat sheet)\n\n\nby Jonas Kristoffer Lindeløv\n\n\n\nArticle\n\nStatistics\n\nR\n\nEnglish\n\nCheat sheet\n\nRegression\n\n\n\nA cheat sheet showing how common statistical tests correspond to linear models.\n\n\n\n\n\n\n\n\n\n\nComputer science courses with video lectures\n\n\n\n\n\n\nResource list\n\nProgramming\n\nMachine learning\n\nMathematics\n\nEnglish\n\nVideo lectures\n\n\n\nA curated list of hundreds of university computer science courses with video lectures.\n\n\n\n\n\n\n\n\n\n\nCoursera\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\n\n\nData Management Plan — resources (in Italian)\n\n\nby Luca Visentin, Filippo Vasone\n\n\n\nPresentation\n\nOpen science & reproducibility\n\nItalian\n\nData management\n\nSlides\n\n\n\nA presentation (May 2026) collecting many links and resources on writing a Data Management Plan.\n\n\n\n\n\n\n\n\n\n\nDeep Learning\n\n\nby Ian Goodfellow, Yoshua Bengio, Aaron Courville\n\n\n\nBook\n\nMachine learning\n\nEnglish\n\nAdvanced\n\nDeep learning\n\n\n\nA more advanced textbook on deep learning.\n\n\n\n\n\n\n\n\n\n\nDifferential Equations for Engineers (Diffy Qs)\n\n\nby Jiří Lebl\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nAdvanced\n\nDifferential equations\n\n\n\nA free book on differential equations.\n\n\n\n\n\n\n\n\n\n\nDiscrete Mathematics: An Open Introduction\n\n\nby Oscar Levin\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nDiscrete mathematics\n\nExercises\n\n\n\nA free, openly licensed textbook on discrete mathematics for computer science.\n\n\n\n\n\n\n\n\n\n\nEEG data analysis lecturelets\n\n\nby Mike X Cohen\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMATLAB\n\nSignal processing\n\n\n\nFree, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.\n\n\n\n\n\n\n\n\n\n\nExperimentology: An Open Science Approach to Experimental Psychology Methods\n\n\nby Michael C. Frank et al.\n\n\n\nBook\n\nOpen science & reproducibility\n\nStatistics\n\nEnglish\n\nExperimental design\n\n\n\nA free online book on open science and experimental design.\n\n\n\n\n\n\n\n\n\n\nFreepik\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\nPartly paid\n\n\n\nImages for slides and papers. Remember to filter for free images and check the license.\n\n\n\n\n\n\n\n\n\n\nGit tutorials (Atlassian)\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nOpen science & reproducibility\n\nEnglish\n\nGit\n\n\n\nTutorials on Git, from the basics to advanced workflows.\n\n\n\n\n\n\n\n\n\n\nGrinstead and Snell’s Introduction to Probability\n\n\nby Charles M. Grinstead, J. Laurie Snell\n\n\n\nBook\n\nMathematics\n\nStatistics\n\nEnglish\n\nProbability\n\n\n\nA free book on probability (GNU Free Documentation License).\n\n\n\n\n\n\n\n\n\n\nHandbook of Regression Modeling in People Analytics (causal inference chapter)\n\n\nby Keith McNulty\n\n\n\nBook\n\nCausal inference\n\nStatistics\n\nR\n\nEnglish\n\nRegression\n\n\n\nThe chapter on causal inference of a free book on regression modeling.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Causal Inference (course)\n\n\nby Brady Neal\n\n\n\nOnline course\n\nCausal inference\n\nMachine learning\n\nEnglish\n\nVideo lectures\n\n\n\nA free course on causal inference from a machine learning perspective, with lecture videos and a book draft.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Data Science\n\n\nby Rafael A. Irizarry\n\n\n\nBook\n\nData science\n\nR\n\nStatistics\n\nEnglish\n\n\n\nA free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms (part 2).\n\n\n\n\n\n\n\n\n\n\nIntroduction to EEG/MEG analysis\n\n\nby Olaf Hauk\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nEnglish\n\nVideo lectures\n\nMEG\n\n\n\nA lecture series on EEG and MEG analysis.\n\n\n\n\n\n\n\n\n\n\nIntroduction to Structural Equation Modeling\n\n\n\n\n\n\nTutorial\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nSEM\n\n\n\nAn introductory tutorial on structural equation modeling in R.\n\n\n\n\n\n\n\n\n\n\nIntroductory Statistics (OpenStax)\n\n\nby OpenStax\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\nExercises\n\n\n\nA detailed, openly licensed introductory statistics textbook.\n\n\n\n\n\n\n\n\n\n\nKhan Academy\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nGeneral\n\nEnglish\n\nBeginner\n\nPlatform\n\nCalculus\n\nLinear algebra\n\n\n\nFree online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.\n\n\n\n\n\n\n\n\n\n\nLearn JavaScript\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nJavaScript\n\nInteractive\n\nPartly paid\n\n\n\nAn interactive JavaScript course.\n\n\n\n\n\n\n\n\n\n\nLearning Statistical Models Through Simulation in R\n\n\nby Dale J. Barr\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nSimulation\n\nMixed models\n\nRegression\n\n\n\nLearning statistics through simulations in R, from regression to linear mixed-effects models.\n\n\n\n\n\n\n\n\n\n\nLearning statistics with R\n\n\nby Danielle Navarro\n\n\n\nBook\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\n\n\nA free downloadable book to learn statistics with R, designed for psychology students.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra (Hefferon)\n\n\nby Jim Hefferon\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nLinear algebra\n\nExercises\n\n\n\nA free, openly licensed textbook on linear algebra, with exercises and answers.\n\n\n\n\n\n\n\n\n\n\nLinear Algebra: Foundations to Frontiers (LAFF)\n\n\nby The University of Texas at Austin\n\n\n\nOnline course\n\nMathematics\n\nEnglish\n\nLinear algebra\n\n\n\nA free online course on linear algebra.\n\n\n\n\n\n\n\n\n\n\nMIT OpenCourseWare\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\n\n\nFree course materials from the Massachusetts Institute of Technology.\n\n\n\n\n\n\n\n\n\n\nMatching and propensity score matching: the practical playbook\n\n\nby Daniel Jordan Viray\n\n\n\nTutorial\n\nCausal inference\n\nStatistics\n\nEnglish\n\nPropensity scores\n\n\n\nA practical guide to matching and propensity score methods.\n\n\n\n\n\n\n\n\n\n\nMathematical Foundations of Data Sciences\n\n\nby Gabriel Peyré\n\n\n\nBook\n\nMathematics\n\nData science\n\nEnglish\n\nAdvanced\n\n\n\nA book on the mathematics of data science. See also the other Mathematical Tours resources.\n\n\n\n\n\n\n\n\n\n\nMathematical Methods in Data Science\n\n\nby Sébastien Roch\n\n\n\nBook\n\nMathematics\n\nData science\n\nPython\n\nEnglish\n\nLinear algebra\n\n\n\nA textbook on the mathematical methods behind data science, with Python code.\n\n\n\n\n\n\n\n\n\n\nMathematical Tools for Neural and Cognitive Science\n\n\nby Eero Simoncelli (NYU)\n\n\n\nOnline course\n\nMathematics\n\nNeuroscience & EEG\n\nCognitive science\n\nEnglish\n\nBeginner\n\nLinear algebra\n\n\n\nA course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.\n\n\n\n\n\n\n\n\n\n\nMathematics for Computer Science\n\n\nby Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nProofs\n\nDiscrete mathematics\n\n\n\nA free book on mathematics for computer science, with interesting parts on proofs and demonstrations.\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning\n\n\nby Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nCalculus\n\nProbability\n\n\n\nLinear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).\n\n\n\n\n\n\n\n\n\n\nMathematics for Machine Learning (lecture notes)\n\n\nby Garrett Thomas (UC Berkeley)\n\n\n\nBook\n\nMathematics\n\nMachine learning\n\nEnglish\n\nLinear algebra\n\nProbability\n\n\n\nCompact notes on the mathematics needed for machine learning.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 1 (linear models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\nRegression\n\n\n\nThe first of two plain-language guides to (mixed effects) models in R.\n\n\n\n\n\n\n\n\n\n\nMixed models in R — tutorial 2 (mixed effects models)\n\n\nby Bodo Winter\n\n\n\nTutorial\n\nStatistics\n\nR\n\nEnglish\n\nBeginner\n\nMixed models\n\n\n\nThe second of two plain-language guides to mixed effects models in R.\n\n\n\n\n\n\n\n\n\n\nMooculus\n\n\nby The Ohio State University\n\n\n\nOnline course\n\nMathematics\n\nEnglish\n\nCalculus\n\n\n\nA free course on calculus with a free accompanying book.\n\n\n\n\n\n\n\n\n\n\nMooculus — Calculus One (book)\n\n\nby The Ohio State University\n\n\n\nBook\n\nMathematics\n\nEnglish\n\nCalculus\n\nBeginner\n\n\n\nThe book associated with the Mooculus course.\n\n\n\n\n\n\n\n\n\n\nNetwork Science (course)\n\n\n\n\n\n\nOnline course\n\nMathematics\n\nData science\n\nEnglish\n\nNetwork science\n\nGraph theory\n\n\n\nA course on network science.\n\n\n\n\n\n\n\n\n\n\nNeurohackademy lectures\n\n\n\n\n\n\nVideo series\n\nNeuroscience & EEG\n\nData science\n\nPython\n\nEnglish\n\nVideo lectures\n\nNeuroimaging\n\n\n\nRecorded lectures from the Neurohackademy summer school on neuroimaging and data science.\n\n\n\n\n\n\n\n\n\n\nNeuromatch Academy course content\n\n\n\n\n\n\nOnline course\n\nNeuroscience & EEG\n\nMachine learning\n\nPython\n\nEnglish\n\nComputational neuroscience\n\n\n\nMaterials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.\n\n\n\n\n\n\n\n\n\n\nPNGWing\n\n\n\n\n\n\nWebsite / tool\n\nGeneral\n\nEnglish\n\nImages\n\n\n\nFree PNG images with transparent background. Remember to select free images and check the license.\n\n\n\n\n\n\n\n\n\n\nPractical Statistics in Medicine with R\n\n\nby Konstantinos I. Bougioukas\n\n\n\nBook\n\nBiostatistics\n\nR\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nAn introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.\n\n\n\n\n\n\n\n\n\n\nProbabilistic Language of Thought (course)\n\n\n\n\n\n\nOnline course\n\nCognitive science\n\nProgramming\n\nEnglish\n\nBayesian\n\n\n\nA course on probabilistic language-of-thought models of cognition.\n\n\n\n\n\n\n\n\n\n\nProbability and Statistics for Data Science\n\n\nby Carlos Fernandez-Granda (NYU)\n\n\n\nBook\n\nStatistics\n\nData science\n\nMathematics\n\nEnglish\n\nProbability\n\n\n\nLecture notes on probability and statistics for data science.\n\n\n\n\n\n\n\n\n\n\nPsychology and Human Factors in R II (PSY5220)\n\n\nby Shane Mueller (Michigan Tech)\n\n\n\nCourse materials\n\nStatistics\n\nPsychometrics\n\nR\n\nEnglish\n\n\n\nAn online course on statistics and psychometrics in R.\n\n\n\n\n\n\n\n\n\n\nPython Tutorial\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nPython\n\nEnglish\n\nBeginner\n\n\n\nA step-by-step Python tutorial.\n\n\n\n\n\n\n\n\n\n\nPython for Data Analysis (3e)\n\n\nby Wes McKinney\n\n\n\nBook\n\nPython\n\nData science\n\nProgramming\n\nEnglish\n\nPandas\n\n\n\nThe open-access edition of the book on data analysis with Python and pandas.\n\n\n\n\n\n\n\n\n\n\nR Psychologist — interactive visualizations\n\n\nby Kristoffer Magnusson\n\n\n\nWebsite / tool\n\nStatistics\n\nEnglish\n\nInteractive\n\nVisual explanations\n\nBeginner\n\n\n\nInteractive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).\n\n\n\n\n\n\n\n\n\n\nR code for Cohen’s ‘Linear Algebra: Theory, Intuition, Code’\n\n\nby Alexander Pastukhov\n\n\n\nTutorial\n\nMathematics\n\nR\n\nEnglish\n\nLinear algebra\n\n\n\nAn R version of the code associated with Mike X Cohen’s book on linear algebra (the book itself is commercial).\n\n\n\n\n\n\n\n\n\n\nR for Data Science (2e)\n\n\nby Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund\n\n\n\nBook\n\nData science\n\nR\n\nProgramming\n\nEnglish\n\nBeginner\n\nTidyverse\n\n\n\nA free online book on doing data science with R and the tidyverse.\n\n\n\n\n\n\n\n\n\n\nReproducible Research II: practices and tools for managing computations and data (MOOC)\n\n\nby Inria\n\n\n\nOnline course\n\nOpen science & reproducibility\n\nEnglish\n\n\n\nThe second MOOC of the series, on practices and tools for managing computations and data.\n\n\n\n\n\n\n\n\n\n\nReproducible research: methodological principles for transparent science (MOOC)\n\n\nby Inria\n\n\n\nOnline course\n\nOpen science & reproducibility\n\nEnglish\n\n\n\nA continuously open MOOC on methodological principles for open and transparent science. It deals in a practical way with note-taking, computational documentation and replicability of analyses.\n\n\n\n\n\n\n\n\n\n\nResearch Methodology and Scientific Writing\n\n\nby C. George Thomas\n\n\n\nBook\n\nScientific writing\n\nEnglish\n\n\n\nA free e-book (Springer) on research methodology and scientific writing.\n\n\n\n\n\n\n\n\n\n\nSPM course for M/EEG (UCL)\n\n\n\n\n\n\nCourse materials\n\nNeuroscience & EEG\n\nEnglish\n\nSPM\n\nMATLAB\n\nMEG\n\n\n\nUCL provides free materials (slides and videos) of the SPM course.\n\n\n\n\n\n\n\n\n\n\nSQLBolt\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nSQL\n\nInteractive\n\nExercises\n\n\n\nInteractive lessons and exercises to learn SQL.\n\n\n\n\n\n\n\n\n\n\nScientific writing advice (Dumoulin group wiki)\n\n\n\n\n\n\nWebsite / tool\n\nScientific writing\n\nEnglish\n\n\n\nSuggestions and resources for scientific writing and publishing.\n\n\n\n\n\n\n\n\n\n\nStanford course on Scientific Writing\n\n\nby Kristin Sainani (Stanford)\n\n\n\nVideo series\n\nScientific writing\n\nEnglish\n\nVideo lectures\n\n\n\nVideo lectures of a course on scientific writing.\n\n\n\n\n\n\n\n\n\n\nStatQuest\n\n\nby Josh Starmer\n\n\n\nVideo series\n\nStatistics\n\nMachine learning\n\nEnglish\n\nBeginner\n\nVisual explanations\n\n\n\nA YouTube channel on statistics, from basic concepts to more advanced analyses.\n\n\n\n\n\n\n\n\n\n\nStatistical Thinking for the 21st Century\n\n\nby Russell A. Poldrack\n\n\n\nBook\n\nStatistics\n\nEnglish\n\nBeginner\n\n\n\nA free introductory statistics book.\n\n\n\n\n\n\n\n\n\n\nTen simple (empirical) rules for writing science\n\n\nby Cody J. Weinberger, James A. Evans, Stefano Allesina\n\n\n\nArticle\n\nScientific writing\n\nEnglish\n\n\n\nTen simple rules for writing easy-to-read papers, with an empirical analysis relating writing habits to citations. The analysis has been criticized; see the comment on PubPeer.\n\n\n\n\n\n\n\n\n\n\nTen simple rules for structuring papers\n\n\nby Brett Mensh, Konrad Kording\n\n\n\nArticle\n\nScientific writing\n\nEnglish\n\n\n\nA nice article on how a scientific paper should be structured.\n\n\n\n\n\n\n\n\n\n\nTesting psicologico\n\n\nby Corrado Caudek\n\n\n\nBook\n\nPsychometrics\n\nR\n\nItalian\n\nCTT\n\nIRT\n\n\n\nPsychometrics, classical test theory (CTT) and item response theory (IRT).\n\n\n\n\n\n\n\n\n\n\nThe Elements of Statistical Learning\n\n\nby Trevor Hastie, Robert Tibshirani, Jerome Friedman\n\n\n\nBook\n\nMachine learning\n\nStatistics\n\nEnglish\n\nAdvanced\n\n\n\nThe advanced companion to ISL on statistical learning (i.e., machine learning as seen by statisticians).\n\n\n\n\n\n\n\n\n\n\nThe Turing Way\n\n\nby The Turing Way Community\n\n\n\nBook\n\nOpen science & reproducibility\n\nData science\n\nEnglish\n\nGit\n\n\n\nA community handbook on reproducible, ethical and collaborative data science.\n\n\n\n\n\n\n\n\n\n\nThe lavaan book\n\n\nby Yves Rosseel\n\n\n\nBook\n\nPsychometrics\n\nStatistics\n\nR\n\nEnglish\n\nSEM\n\n\n\nA book on structural equation modeling with the lavaan R package.\n\n\n\n\n\n\n\n\n\n\nW3Schools\n\n\n\n\n\n\nTutorial\n\nProgramming\n\nEnglish\n\nBeginner\n\nHTML\n\nCSS\n\nInteractive\n\n\n\nTutorials and references on HTML and other web technologies.\n\n\n\n\n\n\n\n\n\n\nWeb apps for EEG source estimation courses\n\n\n\n\n\n\nWebsite / tool\n\nNeuroscience & EEG\n\nEnglish\n\nSource estimation\n\nInteractive\n\n\n\nFree interactive course materials on EEG source estimation from the University of Geneva.\n\n\n\n\n\n\n\n\n\n\nWrite a data management plan (MIT Libraries)\n\n\nby MIT Libraries\n\n\n\nWebsite / tool\n\nOpen science & reproducibility\n\nEnglish\n\nData management\n\n\n\nA guide to writing a data management plan.\n\n\n\n\n\n\n\n\n\n\nedX\n\n\n\n\n\n\nOnline course\n\nGeneral\n\nEnglish\n\nPlatform\n\nPartly paid\n\n\n\nA platform with many free online courses (some must be paid for).\n\n\n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "All resources (90)"
+    ]
+  }
+]
