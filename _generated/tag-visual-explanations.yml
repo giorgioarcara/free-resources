@@ -1,0 +1,42 @@
+- title: 3Blue1Brown
+  path: https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw
+  description: A YouTube channel with visual explanations of mathematical concepts.
+  author: Grant Sanderson
+  subtitle: by Grant Sanderson
+  categories:
+  - Video series
+  - Mathematics
+  - English
+  - Visual explanations
+  - Linear algebra
+  - Calculus
+  type: Video series
+  language: English
+- title: StatQuest
+  path: https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw
+  description: A YouTube channel on statistics, from basic concepts to more advanced analyses.
+  author: Josh Starmer
+  subtitle: by Josh Starmer
+  categories:
+  - Video series
+  - Statistics
+  - Machine learning
+  - English
+  - Beginner
+  - Visual explanations
+  type: Video series
+  language: English
+- title: R Psychologist — interactive visualizations
+  path: https://rpsychologist.com/viz
+  description: Interactive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).
+  author: Kristoffer Magnusson
+  subtitle: by Kristoffer Magnusson
+  categories:
+  - Website / tool
+  - Statistics
+  - English
+  - Interactive
+  - Visual explanations
+  - Beginner
+  type: Website / tool
+  language: English

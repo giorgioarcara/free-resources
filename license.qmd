@@ -1,0 +1,28 @@
+---
+title: "License"
+---
+
+## This site
+
+- **Content** (the list of resources, the descriptions and the text of the site) is released under the
+  [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+  You may share and adapt it for any purpose, as long as you give appropriate credit and link to this site.
+- **Code** (the scripts in the `scripts/` folder and the site configuration) is released under the
+  [MIT License](https://github.com/giorgioarcara/free-resources/blob/main/LICENSE-CODE).
+
+Suggested attribution: *Giorgio Arcara, "Free Resources", https://giorgioarcara.github.io/free-resources/, CC BY 4.0.*
+
+## The linked resources
+
+This site only **links** to resources. It does not host or redistribute them. Every linked resource is
+the work of its authors and keeps **its own license and copyright**: check the terms on the resource's
+own site before reusing it.
+
+Only links to official or author-provided free versions are listed. If you think a link should not be
+here, or a resource is no longer free, please
+[open an issue](https://github.com/giorgioarcara/free-resources/issues).
+
+## No warranty
+
+The list is provided as is, for reference. Links are checked periodically, but they can change or
+disappear.

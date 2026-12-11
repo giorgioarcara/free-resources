@@ -1,0 +1,94 @@
+- title: Psychology and Human Factors in R II (PSY5220)
+  path: https://pages.mtu.edu/~shanem/psy5220/index.html
+  description: An online course on statistics and psychometrics in R.
+  author: Shane Mueller (Michigan Tech)
+  subtitle: by Shane Mueller (Michigan Tech)
+  categories:
+  - Course materials
+  - Statistics
+  - Psychometrics
+  - R
+  - English
+  type: Course materials
+  language: English
+- title: Introduction to Structural Equation Modeling
+  path: https://rpubs.com/Agrele/SEM
+  description: An introductory tutorial on structural equation modeling in R.
+  categories:
+  - Tutorial
+  - Psychometrics
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - SEM
+  type: Tutorial
+  language: English
+- title: An introduction to Item Response Theory models with R
+  path: https://ottaviae.github.io/IRTintro/
+  description: A course on Item Response Theory.
+  author: Ottavia M. Epifania
+  subtitle: by Ottavia M. Epifania
+  categories:
+  - Course materials
+  - Psychometrics
+  - R
+  - English
+  - IRT
+  type: Course materials
+  language: English
+- title: An introduction to psychometric theory with applications in R
+  path: https://personality-project.org/r/book/
+  description: A free book on psychometrics.
+  author: William Revelle
+  subtitle: by William Revelle
+  categories:
+  - Book
+  - Psychometrics
+  - R
+  - English
+  type: Book
+  language: English
+- title: The lavaan book
+  path: https://book.lavaan.org/
+  description: A book on structural equation modeling with the lavaan R package.
+  author: Yves Rosseel
+  subtitle: by Yves Rosseel
+  categories:
+  - Book
+  - Psychometrics
+  - Statistics
+  - R
+  - English
+  - SEM
+  type: Book
+  language: English
+- title: Analisi fattoriale per psicologi (Factor analysis for psychologists)
+  path: https://ccaudek.github.io/cfa_book/
+  description: A book on factor analysis for psychologists (and others).
+  author: Corrado Caudek
+  subtitle: by Corrado Caudek
+  categories:
+  - Book
+  - Psychometrics
+  - Statistics
+  - R
+  - Italian
+  - Factor analysis
+  - SEM
+  type: Book
+  language: Italian
+- title: Testing psicologico
+  path: https://ccaudek.github.io/testing_psicologico/
+  description: Psychometrics, classical test theory (CTT) and item response theory (IRT).
+  author: Corrado Caudek
+  subtitle: by Corrado Caudek
+  categories:
+  - Book
+  - Psychometrics
+  - R
+  - Italian
+  - CTT
+  - IRT
+  type: Book
+  language: Italian

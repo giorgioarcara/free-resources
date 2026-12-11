@@ -1,0 +1,83 @@
+---
+title: "Add a resource"
+---
+
+All the content of the site comes from a single file,
+[`resources.yml`](https://github.com/giorgioarcara/free-resources/blob/main/resources.yml).
+The pages, the tag lists and the sidebar are generated from it automatically.
+
+## Add a resource in three steps
+
+1. Open `resources.yml`. You can do it on GitHub too: open the file and click the pencil icon.
+2. Copy an existing block under `resources:` and fill it in:
+
+   ```yaml
+     - title: Learning statistics with R
+       url: https://learningstatisticswithr.com/
+       description: A free book to learn statistics with R, for psychology students.
+       author: Danielle Navarro          # optional
+       type: Book                        # exactly one, from vocabulary.type
+       topics: [Statistics, R]           # one or more, from vocabulary.topic
+       language: English                 # from vocabulary.language
+       tags: [Beginner, Exercises]       # optional, free-form
+   ```
+
+3. Save (commit) and push. The site rebuilds by itself in a couple of minutes.
+
+Indentation matters in YAML: keep the `-` aligned with the other entries and the fields aligned under `title`.
+
+## Tags
+
+There are two kinds of tags:
+
+- **Controlled tags** (`type`, `topics`, `language`) must use one of the values listed under
+  `vocabulary:` at the top of the file. This catches typos. To introduce a new topic, add it to
+  `vocabulary.topic` first.
+- **Free tags** (`tags:`) can be anything, for example `Beginner`, `MATLAB` or `Video lectures`. A new
+  tag gets its own page automatically. The build warns you if two tags differ only in spelling, like
+  `Cheat sheet` and `cheat-sheet`.
+
+**New groupings.** To add a whole new controlled grouping, for example a level of difficulty, add it to
+the vocabulary:
+
+```yaml
+vocabulary:
+  level: [Beginner, Intermediate, Advanced]
+```
+
+Then use `level: Beginner` in the resources. A "By level" section appears in the sidebar automatically.
+You can set its label under `labels:`.
+
+## Preview the site locally (optional)
+
+You need [Quarto](https://quarto.org/) and Python 3. Set it up once:
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+```
+
+Then preview the site:
+
+```bash
+quarto preview
+```
+
+If `resources.yml` contains a mistake, the build stops and tells you which entry and which field to fix.
+After editing `resources.yml`, restart `quarto preview` (or run `quarto render`) to regenerate the pages.
+
+## Check that all links still work
+
+```bash
+.venv/bin/python scripts/check_links.py
+```
+
+The checker tests every URL and writes a dated report to `link-check/`: a readable `.md` table of the
+problem links and a `.csv` with every result. Links are grouped as:
+
+- **Broken**: not found, server error, unknown domain, timeout. Fix or remove them.
+- **Check manually**: the site refused an automated request (401/403/429). These links are often fine
+  in a browser.
+- **Moved**: the link redirects to a different domain. Consider updating it.
+
+On GitHub the same check runs automatically once a month and opens an issue if something is broken.

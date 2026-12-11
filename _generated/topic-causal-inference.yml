@@ -1,0 +1,68 @@
+- title: Introduction to Causal Inference (course)
+  path: https://www.bradyneal.com/causal-inference-course
+  description: A free course on causal inference from a machine learning perspective, with lecture videos and a book draft.
+  author: Brady Neal
+  subtitle: by Brady Neal
+  categories:
+  - Online course
+  - Causal inference
+  - Machine learning
+  - English
+  - Video lectures
+  type: Online course
+  language: English
+- title: 'Causal Inference: What If'
+  path: https://miguelhernan.org/whatifbook
+  description: A free book on causal inference.
+  author: Miguel A. Hernán, James M. Robins
+  subtitle: by Miguel A. Hernán, James M. Robins
+  categories:
+  - Book
+  - Causal inference
+  - Statistics
+  - Biostatistics
+  - English
+  - Epidemiology
+  type: Book
+  language: English
+- title: Handbook of Regression Modeling in People Analytics (causal inference chapter)
+  path: https://peopleanalytics-regression-book.org/causal_inference.html
+  description: The chapter on causal inference of a free book on regression modeling.
+  author: Keith McNulty
+  subtitle: by Keith McNulty
+  categories:
+  - Book
+  - Causal inference
+  - Statistics
+  - R
+  - English
+  - Regression
+  type: Book
+  language: English
+- title: Causal inference — boost your power with baseline covariates
+  path: https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/
+  description: A blog post on using baseline covariates to increase power in causal inference for experiments.
+  author: A. Solomon Kurz
+  subtitle: by A. Solomon Kurz
+  categories:
+  - Article
+  - Causal inference
+  - Statistics
+  - R
+  - English
+  - Experimental design
+  type: Article
+  language: English
+- title: 'Matching and propensity score matching: the practical playbook'
+  path: https://danieljordanviray.github.io/applied-data-science-lab/causal-inference/matching-and-propensity-scores/matching-and-propensity-scores.html
+  description: A practical guide to matching and propensity score methods.
+  author: Daniel Jordan Viray
+  subtitle: by Daniel Jordan Viray
+  categories:
+  - Tutorial
+  - Causal inference
+  - Statistics
+  - English
+  - Propensity scores
+  type: Tutorial
+  language: English

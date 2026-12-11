@@ -1,0 +1,60 @@
+- title: Codecademy
+  path: https://www.codecademy.com/
+  description: Interactive online lessons for learning to code in several languages, Python included.
+  categories:
+  - Website / tool
+  - Programming
+  - Python
+  - English
+  - Beginner
+  - Interactive
+  - Platform
+  - Partly paid
+  type: Website / tool
+  language: English
+- title: edX
+  path: https://www.edx.org/
+  description: A platform with many free online courses (some must be paid for).
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  - Partly paid
+  type: Online course
+  language: English
+- title: Coursera
+  path: https://www.coursera.org/
+  description: A platform with many free online courses (some must be paid for).
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  - Partly paid
+  type: Online course
+  language: English
+- title: Learn JavaScript
+  path: https://learnjavascript.online/
+  description: An interactive JavaScript course.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - JavaScript
+  - Interactive
+  - Partly paid
+  type: Tutorial
+  language: English
+- title: Freepik
+  path: https://www.freepik.com/
+  description: Images for slides and papers. Remember to filter for free images and check the license.
+  categories:
+  - Website / tool
+  - General
+  - English
+  - Images
+  - Partly paid
+  type: Website / tool
+  language: English

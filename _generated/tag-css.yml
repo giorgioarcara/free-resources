@@ -1,0 +1,23 @@
+- title: W3Schools
+  path: https://www.w3schools.com/
+  description: Tutorials and references on HTML and other web technologies.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - HTML
+  - CSS
+  - Interactive
+  type: Tutorial
+  language: English
+- title: CSS-Tricks
+  path: https://css-tricks.com/
+  description: Articles and guides on CSS.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - CSS
+  type: Tutorial
+  language: English

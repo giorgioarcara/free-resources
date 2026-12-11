@@ -1,0 +1,42 @@
+- title: Analisi fattoriale per psicologi (Factor analysis for psychologists)
+  path: https://ccaudek.github.io/cfa_book/
+  description: A book on factor analysis for psychologists (and others).
+  author: Corrado Caudek
+  subtitle: by Corrado Caudek
+  categories:
+  - Book
+  - Psychometrics
+  - Statistics
+  - R
+  - Italian
+  - Factor analysis
+  - SEM
+  type: Book
+  language: Italian
+- title: Testing psicologico
+  path: https://ccaudek.github.io/testing_psicologico/
+  description: Psychometrics, classical test theory (CTT) and item response theory (IRT).
+  author: Corrado Caudek
+  subtitle: by Corrado Caudek
+  categories:
+  - Book
+  - Psychometrics
+  - R
+  - Italian
+  - CTT
+  - IRT
+  type: Book
+  language: Italian
+- title: Data Management Plan — resources (in Italian)
+  path: https://zenodo.org/records/20345771
+  description: A presentation (May 2026) collecting many links and resources on writing a Data Management Plan.
+  author: Luca Visentin, Filippo Vasone
+  subtitle: by Luca Visentin, Filippo Vasone
+  categories:
+  - Presentation
+  - Open science & reproducibility
+  - Italian
+  - Data management
+  - Slides
+  type: Presentation
+  language: Italian

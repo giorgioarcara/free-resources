@@ -1,0 +1,145 @@
+- title: Neurohackademy lectures
+  path: https://neurohackademy.org/archive/
+  description: Recorded lectures from the Neurohackademy summer school on neuroimaging and data science.
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - Data science
+  - Python
+  - English
+  - Video lectures
+  - Neuroimaging
+  type: Video series
+  language: English
+- title: Best courses on statistics for data science (list)
+  path: https://www.mltut.com/best-course-on-statistics-for-data-science/
+  description: A list of statistics courses.
+  categories:
+  - Resource list
+  - Statistics
+  - Data science
+  - English
+  type: Resource list
+  language: English
+- title: Network Science (course)
+  path: https://net-science.github.io/
+  description: A course on network science.
+  categories:
+  - Online course
+  - Mathematics
+  - Data science
+  - English
+  - Network science
+  - Graph theory
+  type: Online course
+  language: English
+- title: R for Data Science (2e)
+  path: https://r4ds.hadley.nz/
+  description: A free online book on doing data science with R and the tidyverse.
+  author: Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  subtitle: by Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  categories:
+  - Book
+  - Data science
+  - R
+  - Programming
+  - English
+  - Beginner
+  - Tidyverse
+  type: Book
+  language: English
+- title: Mathematical Foundations of Data Sciences
+  path: https://mathematical-tours.github.io/book/
+  description: A book on the mathematics of data science. See also the other [Mathematical Tours](https://github.com/mathematical-tours) resources.
+  author: Gabriel Peyré
+  subtitle: by Gabriel Peyré
+  categories:
+  - Book
+  - Mathematics
+  - Data science
+  - English
+  - Advanced
+  type: Book
+  language: English
+- title: Introduction to Data Science
+  path: https://rafalab.dfci.harvard.edu/dsbook-part-1/
+  description: A free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms ([part 2](https://rafalab.dfci.harvard.edu/dsbook-part-2/)).
+  author: Rafael A. Irizarry
+  subtitle: by Rafael A. Irizarry
+  categories:
+  - Book
+  - Data science
+  - R
+  - Statistics
+  - English
+  type: Book
+  language: English
+- title: Probability and Statistics for Data Science
+  path: https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf
+  description: Lecture notes on probability and statistics for data science.
+  author: Carlos Fernandez-Granda (NYU)
+  subtitle: by Carlos Fernandez-Granda (NYU)
+  categories:
+  - Book
+  - Statistics
+  - Data science
+  - Mathematics
+  - English
+  - Probability
+  type: Book
+  language: English
+- title: Python for Data Analysis (3e)
+  path: https://wesmckinney.com/book/
+  description: The open-access edition of the book on data analysis with Python and pandas.
+  author: Wes McKinney
+  subtitle: by Wes McKinney
+  categories:
+  - Book
+  - Python
+  - Data science
+  - Programming
+  - English
+  - Pandas
+  type: Book
+  language: English
+- title: Mathematical Methods in Data Science
+  path: https://mmids-textbook.github.io/
+  description: A textbook on the mathematical methods behind data science, with Python code.
+  author: Sébastien Roch
+  subtitle: by Sébastien Roch
+  categories:
+  - Book
+  - Mathematics
+  - Data science
+  - Python
+  - English
+  - Linear algebra
+  type: Book
+  language: English
+- title: Another Book on Data Science
+  path: https://www.anotherbookondatascience.com/chapter1.html
+  description: Learning data science with R and Python side by side.
+  author: Nailong Zhang
+  subtitle: by Nailong Zhang
+  categories:
+  - Book
+  - Data science
+  - R
+  - Python
+  - Programming
+  - English
+  type: Book
+  language: English
+- title: The Turing Way
+  path: https://book.the-turing-way.org/
+  description: A community handbook on reproducible, ethical and collaborative data science.
+  author: The Turing Way Community
+  subtitle: by The Turing Way Community
+  categories:
+  - Book
+  - Open science & reproducibility
+  - Data science
+  - English
+  - Git
+  type: Book
+  language: English

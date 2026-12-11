@@ -1,0 +1,6 @@
+/.quarto/
+/_site/
+/.venv/
+/link-check/
+__pycache__/
+.DS_Store

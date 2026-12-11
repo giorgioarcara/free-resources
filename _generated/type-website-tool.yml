@@ -1,0 +1,81 @@
+- title: Web apps for EEG source estimation courses
+  path: https://roehrin.github.io/webapps_for_EEG_courses/
+  description: Free interactive course materials on EEG source estimation from the University of Geneva.
+  categories:
+  - Website / tool
+  - Neuroscience & EEG
+  - English
+  - Source estimation
+  - Interactive
+  type: Website / tool
+  language: English
+- title: Codecademy
+  path: https://www.codecademy.com/
+  description: Interactive online lessons for learning to code in several languages, Python included.
+  categories:
+  - Website / tool
+  - Programming
+  - Python
+  - English
+  - Beginner
+  - Interactive
+  - Platform
+  - Partly paid
+  type: Website / tool
+  language: English
+- title: R Psychologist — interactive visualizations
+  path: https://rpsychologist.com/viz
+  description: Interactive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).
+  author: Kristoffer Magnusson
+  subtitle: by Kristoffer Magnusson
+  categories:
+  - Website / tool
+  - Statistics
+  - English
+  - Interactive
+  - Visual explanations
+  - Beginner
+  type: Website / tool
+  language: English
+- title: Scientific writing advice (Dumoulin group wiki)
+  path: https://dlwiki.spinozacentre.nl/Writing_and_publishing
+  description: Suggestions and resources for scientific writing and publishing.
+  categories:
+  - Website / tool
+  - Scientific writing
+  - English
+  type: Website / tool
+  language: English
+- title: Freepik
+  path: https://www.freepik.com/
+  description: Images for slides and papers. Remember to filter for free images and check the license.
+  categories:
+  - Website / tool
+  - General
+  - English
+  - Images
+  - Partly paid
+  type: Website / tool
+  language: English
+- title: PNGWing
+  path: https://www.pngwing.com/
+  description: Free PNG images with transparent background. Remember to select free images and check the license.
+  categories:
+  - Website / tool
+  - General
+  - English
+  - Images
+  type: Website / tool
+  language: English
+- title: Write a data management plan (MIT Libraries)
+  path: https://libraries.mit.edu/data-management/plan/write/
+  description: A guide to writing a data management plan.
+  author: MIT Libraries
+  subtitle: by MIT Libraries
+  categories:
+  - Website / tool
+  - Open science & reproducibility
+  - English
+  - Data management
+  type: Website / tool
+  language: English

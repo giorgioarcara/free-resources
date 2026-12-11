@@ -1,0 +1,134 @@
+- title: Mathematical Tools for Neural and Cognitive Science
+  path: https://www.cns.nyu.edu/~eero/math-tools/
+  description: A course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.
+  author: Eero Simoncelli (NYU)
+  subtitle: by Eero Simoncelli (NYU)
+  categories:
+  - Online course
+  - Mathematics
+  - Neuroscience & EEG
+  - Cognitive science
+  - English
+  - Beginner
+  - Linear algebra
+  type: Online course
+  language: English
+- title: Neurohackademy lectures
+  path: https://neurohackademy.org/archive/
+  description: Recorded lectures from the Neurohackademy summer school on neuroimaging and data science.
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - Data science
+  - Python
+  - English
+  - Video lectures
+  - Neuroimaging
+  type: Video series
+  language: English
+- title: Neuromatch Academy course content
+  path: https://github.com/NeuromatchAcademy/course-content
+  description: Materials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.
+  categories:
+  - Online course
+  - Neuroscience & EEG
+  - Machine learning
+  - Python
+  - English
+  - Computational neuroscience
+  type: Online course
+  language: English
+- title: EEG data analysis lecturelets
+  path: https://www.youtube.com/watch?v=QQ5NIIqEMNk
+  description: Free, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.
+  author: Mike X Cohen
+  subtitle: by Mike X Cohen
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - English
+  - Video lectures
+  - MATLAB
+  - Signal processing
+  type: Video series
+  language: English
+- title: Analyzing EEG data course (video lectures)
+  path: https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ
+  description: Videos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - Beginner
+  - Video lectures
+  - MATLAB
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Analyzing EEG data course (slides)
+  path: https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B
+  description: Slides of the undergraduate course on human electrophysiology and EEG analysis.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - Beginner
+  - Slides
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Analyzing EEG data course (code)
+  path: https://github.com/giorgioarcara/EEG_signal_Processing
+  description: Code accompanying the undergraduate course on human electrophysiology and EEG analysis.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - Programming
+  - English
+  - Beginner
+  - MATLAB
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Web apps for EEG source estimation courses
+  path: https://roehrin.github.io/webapps_for_EEG_courses/
+  description: Free interactive course materials on EEG source estimation from the University of Geneva.
+  categories:
+  - Website / tool
+  - Neuroscience & EEG
+  - English
+  - Source estimation
+  - Interactive
+  type: Website / tool
+  language: English
+- title: Introduction to EEG/MEG analysis
+  path: https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5
+  description: A lecture series on EEG and MEG analysis.
+  author: Olaf Hauk
+  subtitle: by Olaf Hauk
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - English
+  - Video lectures
+  - MEG
+  type: Video series
+  language: English
+- title: SPM course for M/EEG (UCL)
+  path: https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/
+  description: UCL provides free materials (slides and videos) of the SPM course.
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - SPM
+  - MATLAB
+  - MEG
+  type: Course materials
+  language: English

@@ -1,0 +1,67 @@
+- title: Khan Academy
+  path: https://www.khanacademy.org/
+  description: Free online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.
+  categories:
+  - Online course
+  - Mathematics
+  - General
+  - English
+  - Beginner
+  - Platform
+  - Calculus
+  - Linear algebra
+  type: Online course
+  language: English
+- title: edX
+  path: https://www.edx.org/
+  description: A platform with many free online courses (some must be paid for).
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  - Partly paid
+  type: Online course
+  language: English
+- title: Coursera
+  path: https://www.coursera.org/
+  description: A platform with many free online courses (some must be paid for).
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  - Partly paid
+  type: Online course
+  language: English
+- title: MIT OpenCourseWare
+  path: https://ocw.mit.edu/
+  description: Free course materials from the Massachusetts Institute of Technology.
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  type: Online course
+  language: English
+- title: Freepik
+  path: https://www.freepik.com/
+  description: Images for slides and papers. Remember to filter for free images and check the license.
+  categories:
+  - Website / tool
+  - General
+  - English
+  - Images
+  - Partly paid
+  type: Website / tool
+  language: English
+- title: PNGWing
+  path: https://www.pngwing.com/
+  description: Free PNG images with transparent background. Remember to select free images and check the license.
+  categories:
+  - Website / tool
+  - General
+  - English
+  - Images
+  type: Website / tool
+  language: English

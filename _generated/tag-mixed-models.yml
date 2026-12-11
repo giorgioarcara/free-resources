@@ -1,0 +1,44 @@
+- title: Learning Statistical Models Through Simulation in R
+  path: https://psyteachr.github.io/stat-models-v1/
+  description: Learning statistics through simulations in R, from regression to linear mixed-effects models.
+  author: Dale J. Barr
+  subtitle: by Dale J. Barr
+  categories:
+  - Book
+  - Statistics
+  - R
+  - English
+  - Simulation
+  - Mixed models
+  - Regression
+  type: Book
+  language: English
+- title: Mixed models in R — tutorial 1 (linear models)
+  path: https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf
+  description: The first of two plain-language guides to (mixed effects) models in R.
+  author: Bodo Winter
+  subtitle: by Bodo Winter
+  categories:
+  - Tutorial
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - Mixed models
+  - Regression
+  type: Tutorial
+  language: English
+- title: Mixed models in R — tutorial 2 (mixed effects models)
+  path: https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf
+  description: The second of two plain-language guides to mixed effects models in R.
+  author: Bodo Winter
+  subtitle: by Bodo Winter
+  categories:
+  - Tutorial
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - Mixed models
+  type: Tutorial
+  language: English

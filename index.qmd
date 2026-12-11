@@ -1,0 +1,31 @@
+---
+title: "Free Resources"
+subtitle: "Free courses, books, tutorials and tools I have found useful over the years"
+listing:
+  id: all-resources
+  contents: ./_generated/all.yml
+  type: default
+  fields: [title, subtitle, description, categories]
+  sort: "title"
+  sort-ui: false
+  filter-ui: true
+  page-size: 200
+  categories: true
+---
+
+::: {.intro-lead}
+A curated, alphabetical list of **free** learning resources for research in neuroscience,
+psychology and neurorehabilitation: statistics, psychometrics, mathematics, machine learning,
+programming, EEG and scientific writing.
+:::
+
+**How to use it:** type in the filter box to search. Click a tag (on an entry or in the list on the
+right) to show only matching resources, or use the sidebar to browse by type, topic, language or tag.
+Titles open the resource in a new tab.
+
+Every resource keeps its own license; see [License](license.qmd). Spotted a broken link or want to
+suggest something? [Open an issue](https://github.com/giorgioarcara/free-resources/issues) or see
+[how to add a resource](contribute.qmd).
+
+::: {#all-resources}
+:::

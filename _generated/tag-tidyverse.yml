@@ -1,0 +1,15 @@
+- title: R for Data Science (2e)
+  path: https://r4ds.hadley.nz/
+  description: A free online book on doing data science with R and the tidyverse.
+  author: Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  subtitle: by Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  categories:
+  - Book
+  - Data science
+  - R
+  - Programming
+  - English
+  - Beginner
+  - Tidyverse
+  type: Book
+  language: English

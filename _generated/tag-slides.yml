@@ -1,0 +1,27 @@
+- title: Analyzing EEG data course (slides)
+  path: https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B
+  description: Slides of the undergraduate course on human electrophysiology and EEG analysis.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - Beginner
+  - Slides
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Data Management Plan — resources (in Italian)
+  path: https://zenodo.org/records/20345771
+  description: A presentation (May 2026) collecting many links and resources on writing a Data Management Plan.
+  author: Luca Visentin, Filippo Vasone
+  subtitle: by Luca Visentin, Filippo Vasone
+  categories:
+  - Presentation
+  - Open science & reproducibility
+  - Italian
+  - Data management
+  - Slides
+  type: Presentation
+  language: Italian

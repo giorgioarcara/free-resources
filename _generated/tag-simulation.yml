@@ -1,0 +1,15 @@
+- title: Learning Statistical Models Through Simulation in R
+  path: https://psyteachr.github.io/stat-models-v1/
+  description: Learning statistics through simulations in R, from regression to linear mixed-effects models.
+  author: Dale J. Barr
+  subtitle: by Dale J. Barr
+  categories:
+  - Book
+  - Statistics
+  - R
+  - English
+  - Simulation
+  - Mixed models
+  - Regression
+  type: Book
+  language: English

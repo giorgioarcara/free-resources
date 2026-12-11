@@ -1,0 +1,82 @@
+- title: Analyzing EEG data course (video lectures)
+  path: https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ
+  description: Videos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - Beginner
+  - Video lectures
+  - MATLAB
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Analyzing EEG data course (slides)
+  path: https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B
+  description: Slides of the undergraduate course on human electrophysiology and EEG analysis.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - Beginner
+  - Slides
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Analyzing EEG data course (code)
+  path: https://github.com/giorgioarcara/EEG_signal_Processing
+  description: Code accompanying the undergraduate course on human electrophysiology and EEG analysis.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - Programming
+  - English
+  - Beginner
+  - MATLAB
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Psychology and Human Factors in R II (PSY5220)
+  path: https://pages.mtu.edu/~shanem/psy5220/index.html
+  description: An online course on statistics and psychometrics in R.
+  author: Shane Mueller (Michigan Tech)
+  subtitle: by Shane Mueller (Michigan Tech)
+  categories:
+  - Course materials
+  - Statistics
+  - Psychometrics
+  - R
+  - English
+  type: Course materials
+  language: English
+- title: An introduction to Item Response Theory models with R
+  path: https://ottaviae.github.io/IRTintro/
+  description: A course on Item Response Theory.
+  author: Ottavia M. Epifania
+  subtitle: by Ottavia M. Epifania
+  categories:
+  - Course materials
+  - Psychometrics
+  - R
+  - English
+  - IRT
+  type: Course materials
+  language: English
+- title: SPM course for M/EEG (UCL)
+  path: https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/
+  description: UCL provides free materials (slides and videos) of the SPM course.
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - SPM
+  - MATLAB
+  - MEG
+  type: Course materials
+  language: English

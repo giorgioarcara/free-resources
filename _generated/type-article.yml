@@ -1,0 +1,50 @@
+- title: Causal inference — boost your power with baseline covariates
+  path: https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/
+  description: A blog post on using baseline covariates to increase power in causal inference for experiments.
+  author: A. Solomon Kurz
+  subtitle: by A. Solomon Kurz
+  categories:
+  - Article
+  - Causal inference
+  - Statistics
+  - R
+  - English
+  - Experimental design
+  type: Article
+  language: English
+- title: Common statistical tests are linear models (cheat sheet)
+  path: https://lindeloev.github.io/tests-as-linear/
+  description: A cheat sheet showing how common statistical tests correspond to linear models.
+  author: Jonas Kristoffer Lindeløv
+  subtitle: by Jonas Kristoffer Lindeløv
+  categories:
+  - Article
+  - Statistics
+  - R
+  - English
+  - Cheat sheet
+  - Regression
+  type: Article
+  language: English
+- title: Ten simple rules for structuring papers
+  path: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619
+  description: A nice article on how a scientific paper should be structured.
+  author: Brett Mensh, Konrad Kording
+  subtitle: by Brett Mensh, Konrad Kording
+  categories:
+  - Article
+  - Scientific writing
+  - English
+  type: Article
+  language: English
+- title: Ten simple (empirical) rules for writing science
+  path: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205
+  description: Ten simple rules for writing easy-to-read papers, with an empirical analysis relating writing habits to citations. The analysis has been criticized; see the [comment on PubPeer](https://pubpeer.com/publications/C5312469FEDC07DD49CA4EFACFFA77).
+  author: Cody J. Weinberger, James A. Evans, Stefano Allesina
+  subtitle: by Cody J. Weinberger, James A. Evans, Stefano Allesina
+  categories:
+  - Article
+  - Scientific writing
+  - English
+  type: Article
+  language: English

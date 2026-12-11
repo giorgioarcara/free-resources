@@ -1,0 +1,27 @@
+- title: 'Experimentology: An Open Science Approach to Experimental Psychology Methods'
+  path: https://experimentology.io/
+  description: A free online book on open science and experimental design.
+  author: Michael C. Frank et al.
+  subtitle: by Michael C. Frank et al.
+  categories:
+  - Book
+  - Open science & reproducibility
+  - Statistics
+  - English
+  - Experimental design
+  type: Book
+  language: English
+- title: Causal inference — boost your power with baseline covariates
+  path: https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/
+  description: A blog post on using baseline covariates to increase power in causal inference for experiments.
+  author: A. Solomon Kurz
+  subtitle: by A. Solomon Kurz
+  categories:
+  - Article
+  - Causal inference
+  - Statistics
+  - R
+  - English
+  - Experimental design
+  type: Article
+  language: English

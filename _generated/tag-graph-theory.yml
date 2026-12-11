@@ -1,0 +1,22 @@
+- title: Network Science (course)
+  path: https://net-science.github.io/
+  description: A course on network science.
+  categories:
+  - Online course
+  - Mathematics
+  - Data science
+  - English
+  - Network science
+  - Graph theory
+  type: Online course
+  language: English
+- title: An Introduction to Graph Theory
+  path: https://arxiv.org/abs/2308.04512
+  description: A free book on graph theory.
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Graph theory
+  type: Book
+  language: English

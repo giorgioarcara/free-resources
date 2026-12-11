@@ -1,0 +1,284 @@
+- title: Mathematical Tools for Neural and Cognitive Science
+  path: https://www.cns.nyu.edu/~eero/math-tools/
+  description: A course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.
+  author: Eero Simoncelli (NYU)
+  subtitle: by Eero Simoncelli (NYU)
+  categories:
+  - Online course
+  - Mathematics
+  - Neuroscience & EEG
+  - Cognitive science
+  - English
+  - Beginner
+  - Linear algebra
+  type: Online course
+  language: English
+- title: 'Linear Algebra: Foundations to Frontiers (LAFF)'
+  path: https://www.edx.org/learn/linear-algebra/the-university-of-texas-at-austin-linear-algebra-foundations-to-frontiers
+  description: A free online course on linear algebra.
+  author: The University of Texas at Austin
+  subtitle: by The University of Texas at Austin
+  categories:
+  - Online course
+  - Mathematics
+  - English
+  - Linear algebra
+  type: Online course
+  language: English
+- title: Khan Academy
+  path: https://www.khanacademy.org/
+  description: Free online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.
+  categories:
+  - Online course
+  - Mathematics
+  - General
+  - English
+  - Beginner
+  - Platform
+  - Calculus
+  - Linear algebra
+  type: Online course
+  language: English
+- title: Mooculus
+  path: https://ximera.osu.edu/mooculus
+  description: A free course on calculus with a free accompanying book.
+  author: The Ohio State University
+  subtitle: by The Ohio State University
+  categories:
+  - Online course
+  - Mathematics
+  - English
+  - Calculus
+  type: Online course
+  language: English
+- title: 3Blue1Brown
+  path: https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw
+  description: A YouTube channel with visual explanations of mathematical concepts.
+  author: Grant Sanderson
+  subtitle: by Grant Sanderson
+  categories:
+  - Video series
+  - Mathematics
+  - English
+  - Visual explanations
+  - Linear algebra
+  - Calculus
+  type: Video series
+  language: English
+- title: Computer science courses with video lectures
+  path: https://github.com/Developer-Y/cs-video-courses
+  description: A curated list of hundreds of university computer science courses with video lectures.
+  categories:
+  - Resource list
+  - Programming
+  - Machine learning
+  - Mathematics
+  - English
+  - Video lectures
+  type: Resource list
+  language: English
+- title: Network Science (course)
+  path: https://net-science.github.io/
+  description: A course on network science.
+  categories:
+  - Online course
+  - Mathematics
+  - Data science
+  - English
+  - Network science
+  - Graph theory
+  type: Online course
+  language: English
+- title: 'R code for Cohen''s ''Linear Algebra: Theory, Intuition, Code'''
+  path: https://alexander-pastukhov.github.io/cohen-linear-algebra/
+  description: An R version of the code associated with Mike X Cohen's book on linear algebra (the book itself is commercial).
+  author: Alexander Pastukhov
+  subtitle: by Alexander Pastukhov
+  categories:
+  - Tutorial
+  - Mathematics
+  - R
+  - English
+  - Linear algebra
+  type: Tutorial
+  language: English
+- title: Linear Algebra (Hefferon)
+  path: https://hefferon.net/linearalgebra/
+  description: A free, openly licensed textbook on linear algebra, with exercises and answers.
+  author: Jim Hefferon
+  subtitle: by Jim Hefferon
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Linear algebra
+  - Exercises
+  type: Book
+  language: English
+- title: Grinstead and Snell's Introduction to Probability
+  path: https://math.dartmouth.edu/~prob/prob/prob.pdf
+  description: A free book on probability (GNU Free Documentation License).
+  author: Charles M. Grinstead, J. Laurie Snell
+  subtitle: by Charles M. Grinstead, J. Laurie Snell
+  categories:
+  - Book
+  - Mathematics
+  - Statistics
+  - English
+  - Probability
+  type: Book
+  language: English
+- title: Mathematics for Machine Learning
+  path: https://mml-book.github.io/
+  description: Linear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).
+  author: Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong
+  subtitle: by Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong
+  categories:
+  - Book
+  - Mathematics
+  - Machine learning
+  - English
+  - Linear algebra
+  - Calculus
+  - Probability
+  type: Book
+  language: English
+- title: Mathematics for Machine Learning (lecture notes)
+  path: https://gwthomas.github.io/docs/math4ml.pdf
+  description: Compact notes on the mathematics needed for machine learning.
+  author: Garrett Thomas (UC Berkeley)
+  subtitle: by Garrett Thomas (UC Berkeley)
+  categories:
+  - Book
+  - Mathematics
+  - Machine learning
+  - English
+  - Linear algebra
+  - Probability
+  type: Book
+  language: English
+- title: Calculus (Strang)
+  path: https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/
+  description: The calculus textbook by Gilbert Strang, free on MIT OpenCourseWare.
+  author: Gilbert Strang
+  subtitle: by Gilbert Strang
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Calculus
+  type: Book
+  language: English
+- title: A guide to abstract mathematics (CMU course book)
+  path: https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf
+  description: A book introducing abstract mathematics and proofs.
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Proofs
+  type: Book
+  language: English
+- title: Mooculus — Calculus One (book)
+  path: https://ia800506.us.archive.org/35/items/mooculus-calc1-book/mooculus.pdf
+  description: The book associated with the Mooculus course.
+  author: The Ohio State University
+  subtitle: by The Ohio State University
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Calculus
+  - Beginner
+  type: Book
+  language: English
+- title: Differential Equations for Engineers (Diffy Qs)
+  path: https://www.jirka.org/diffyqs/
+  description: A free book on differential equations.
+  author: Jiří Lebl
+  subtitle: by Jiří Lebl
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Advanced
+  - Differential equations
+  type: Book
+  language: English
+- title: An Introduction to Graph Theory
+  path: https://arxiv.org/abs/2308.04512
+  description: A free book on graph theory.
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Graph theory
+  type: Book
+  language: English
+- title: Mathematical Foundations of Data Sciences
+  path: https://mathematical-tours.github.io/book/
+  description: A book on the mathematics of data science. See also the other [Mathematical Tours](https://github.com/mathematical-tours) resources.
+  author: Gabriel Peyré
+  subtitle: by Gabriel Peyré
+  categories:
+  - Book
+  - Mathematics
+  - Data science
+  - English
+  - Advanced
+  type: Book
+  language: English
+- title: Probability and Statistics for Data Science
+  path: https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf
+  description: Lecture notes on probability and statistics for data science.
+  author: Carlos Fernandez-Granda (NYU)
+  subtitle: by Carlos Fernandez-Granda (NYU)
+  categories:
+  - Book
+  - Statistics
+  - Data science
+  - Mathematics
+  - English
+  - Probability
+  type: Book
+  language: English
+- title: 'Discrete Mathematics: An Open Introduction'
+  path: https://discrete.openmathbooks.org/
+  description: A free, openly licensed textbook on discrete mathematics for computer science.
+  author: Oscar Levin
+  subtitle: by Oscar Levin
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Discrete mathematics
+  - Exercises
+  type: Book
+  language: English
+- title: Mathematics for Computer Science
+  path: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+  description: A free book on mathematics for computer science, with interesting parts on proofs and demonstrations.
+  author: Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)
+  subtitle: by Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Proofs
+  - Discrete mathematics
+  type: Book
+  language: English
+- title: Mathematical Methods in Data Science
+  path: https://mmids-textbook.github.io/
+  description: A textbook on the mathematical methods behind data science, with Python code.
+  author: Sébastien Roch
+  subtitle: by Sébastien Roch
+  categories:
+  - Book
+  - Mathematics
+  - Data science
+  - Python
+  - English
+  - Linear algebra
+  type: Book
+  language: English

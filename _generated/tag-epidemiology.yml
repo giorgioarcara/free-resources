@@ -1,0 +1,14 @@
+- title: 'Causal Inference: What If'
+  path: https://miguelhernan.org/whatifbook
+  description: A free book on causal inference.
+  author: Miguel A. Hernán, James M. Robins
+  subtitle: by Miguel A. Hernán, James M. Robins
+  categories:
+  - Book
+  - Causal inference
+  - Statistics
+  - Biostatistics
+  - English
+  - Epidemiology
+  type: Book
+  language: English

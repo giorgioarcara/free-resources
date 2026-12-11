@@ -1,0 +1,54 @@
+- title: Stanford course on Scientific Writing
+  path: https://www.youtube.com/playlist?list=PLGNyy-rO8GoM7uUxVfYJbccEO8eNFfr1M
+  description: Video lectures of a course on scientific writing.
+  author: Kristin Sainani (Stanford)
+  subtitle: by Kristin Sainani (Stanford)
+  categories:
+  - Video series
+  - Scientific writing
+  - English
+  - Video lectures
+  type: Video series
+  language: English
+- title: Research Methodology and Scientific Writing
+  path: https://link.springer.com/book/10.1007/978-3-030-64865-7
+  description: A free e-book (Springer) on research methodology and scientific writing.
+  author: C. George Thomas
+  subtitle: by C. George Thomas
+  categories:
+  - Book
+  - Scientific writing
+  - English
+  type: Book
+  language: English
+- title: Ten simple rules for structuring papers
+  path: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619
+  description: A nice article on how a scientific paper should be structured.
+  author: Brett Mensh, Konrad Kording
+  subtitle: by Brett Mensh, Konrad Kording
+  categories:
+  - Article
+  - Scientific writing
+  - English
+  type: Article
+  language: English
+- title: Ten simple (empirical) rules for writing science
+  path: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205
+  description: Ten simple rules for writing easy-to-read papers, with an empirical analysis relating writing habits to citations. The analysis has been criticized; see the [comment on PubPeer](https://pubpeer.com/publications/C5312469FEDC07DD49CA4EFACFFA77).
+  author: Cody J. Weinberger, James A. Evans, Stefano Allesina
+  subtitle: by Cody J. Weinberger, James A. Evans, Stefano Allesina
+  categories:
+  - Article
+  - Scientific writing
+  - English
+  type: Article
+  language: English
+- title: Scientific writing advice (Dumoulin group wiki)
+  path: https://dlwiki.spinozacentre.nl/Writing_and_publishing
+  description: Suggestions and resources for scientific writing and publishing.
+  categories:
+  - Website / tool
+  - Scientific writing
+  - English
+  type: Website / tool
+  language: English

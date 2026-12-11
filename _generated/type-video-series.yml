@@ -1,0 +1,92 @@
+- title: Neurohackademy lectures
+  path: https://neurohackademy.org/archive/
+  description: Recorded lectures from the Neurohackademy summer school on neuroimaging and data science.
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - Data science
+  - Python
+  - English
+  - Video lectures
+  - Neuroimaging
+  type: Video series
+  language: English
+- title: Stanford course on Scientific Writing
+  path: https://www.youtube.com/playlist?list=PLGNyy-rO8GoM7uUxVfYJbccEO8eNFfr1M
+  description: Video lectures of a course on scientific writing.
+  author: Kristin Sainani (Stanford)
+  subtitle: by Kristin Sainani (Stanford)
+  categories:
+  - Video series
+  - Scientific writing
+  - English
+  - Video lectures
+  type: Video series
+  language: English
+- title: EEG data analysis lecturelets
+  path: https://www.youtube.com/watch?v=QQ5NIIqEMNk
+  description: Free, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.
+  author: Mike X Cohen
+  subtitle: by Mike X Cohen
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - English
+  - Video lectures
+  - MATLAB
+  - Signal processing
+  type: Video series
+  language: English
+- title: Introduction to EEG/MEG analysis
+  path: https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5
+  description: A lecture series on EEG and MEG analysis.
+  author: Olaf Hauk
+  subtitle: by Olaf Hauk
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - English
+  - Video lectures
+  - MEG
+  type: Video series
+  language: English
+- title: 3Blue1Brown
+  path: https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw
+  description: A YouTube channel with visual explanations of mathematical concepts.
+  author: Grant Sanderson
+  subtitle: by Grant Sanderson
+  categories:
+  - Video series
+  - Mathematics
+  - English
+  - Visual explanations
+  - Linear algebra
+  - Calculus
+  type: Video series
+  language: English
+- title: StatQuest
+  path: https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw
+  description: A YouTube channel on statistics, from basic concepts to more advanced analyses.
+  author: Josh Starmer
+  subtitle: by Josh Starmer
+  categories:
+  - Video series
+  - Statistics
+  - Machine learning
+  - English
+  - Beginner
+  - Visual explanations
+  type: Video series
+  language: English
+- title: AI in Healthcare (Stanford)
+  path: https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf
+  description: Lecture series on artificial intelligence in healthcare.
+  categories:
+  - Video series
+  - Machine learning
+  - Biostatistics
+  - English
+  - Video lectures
+  - Healthcare
+  type: Video series
+  language: English

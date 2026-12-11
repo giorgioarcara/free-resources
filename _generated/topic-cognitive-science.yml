@@ -1,0 +1,26 @@
+- title: Mathematical Tools for Neural and Cognitive Science
+  path: https://www.cns.nyu.edu/~eero/math-tools/
+  description: A course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.
+  author: Eero Simoncelli (NYU)
+  subtitle: by Eero Simoncelli (NYU)
+  categories:
+  - Online course
+  - Mathematics
+  - Neuroscience & EEG
+  - Cognitive science
+  - English
+  - Beginner
+  - Linear algebra
+  type: Online course
+  language: English
+- title: Probabilistic Language of Thought (course)
+  path: https://faustocarcassi.com/pLoT_course/intro.html
+  description: A course on probabilistic language-of-thought models of cognition.
+  categories:
+  - Online course
+  - Cognitive science
+  - Programming
+  - English
+  - Bayesian
+  type: Online course
+  language: English

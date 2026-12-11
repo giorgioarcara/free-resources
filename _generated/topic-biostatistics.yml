@@ -1,0 +1,66 @@
+- title: AI in Healthcare (Stanford)
+  path: https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf
+  description: Lecture series on artificial intelligence in healthcare.
+  categories:
+  - Video series
+  - Machine learning
+  - Biostatistics
+  - English
+  - Video lectures
+  - Healthcare
+  type: Video series
+  language: English
+- title: 'Causal Inference: What If'
+  path: https://miguelhernan.org/whatifbook
+  description: A free book on causal inference.
+  author: Miguel A. Hernán, James M. Robins
+  subtitle: by Miguel A. Hernán, James M. Robins
+  categories:
+  - Book
+  - Causal inference
+  - Statistics
+  - Biostatistics
+  - English
+  - Epidemiology
+  type: Book
+  language: English
+- title: Biostatistics for Biomedical Research
+  path: https://hbiostat.org/bbr/
+  description: A free book on biostatistics.
+  author: Frank E. Harrell Jr.
+  subtitle: by Frank E. Harrell Jr.
+  categories:
+  - Book
+  - Biostatistics
+  - Statistics
+  - R
+  - English
+  type: Book
+  language: English
+- title: A Little Book of R for Biomedical Statistics
+  path: https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/
+  description: A concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.
+  author: Avril Coghlan
+  subtitle: by Avril Coghlan
+  categories:
+  - Book
+  - Biostatistics
+  - R
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Practical Statistics in Medicine with R
+  path: https://practical-stats-med-r.netlify.app/
+  description: An introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.
+  author: Konstantinos I. Bougioukas
+  subtitle: by Konstantinos I. Bougioukas
+  categories:
+  - Book
+  - Biostatistics
+  - R
+  - Statistics
+  - English
+  - Beginner
+  type: Book
+  language: English

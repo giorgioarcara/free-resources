@@ -1,0 +1,179 @@
+- title: Analyzing EEG data course (code)
+  path: https://github.com/giorgioarcara/EEG_signal_Processing
+  description: Code accompanying the undergraduate course on human electrophysiology and EEG analysis.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - Programming
+  - English
+  - Beginner
+  - MATLAB
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Codecademy
+  path: https://www.codecademy.com/
+  description: Interactive online lessons for learning to code in several languages, Python included.
+  categories:
+  - Website / tool
+  - Programming
+  - Python
+  - English
+  - Beginner
+  - Interactive
+  - Platform
+  - Partly paid
+  type: Website / tool
+  language: English
+- title: Python Tutorial
+  path: https://www.pythontutorial.net/
+  description: A step-by-step Python tutorial.
+  categories:
+  - Tutorial
+  - Programming
+  - Python
+  - English
+  - Beginner
+  type: Tutorial
+  language: English
+- title: Learn JavaScript
+  path: https://learnjavascript.online/
+  description: An interactive JavaScript course.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - JavaScript
+  - Interactive
+  - Partly paid
+  type: Tutorial
+  language: English
+- title: SQLBolt
+  path: https://sqlbolt.com/
+  description: Interactive lessons and exercises to learn SQL.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - SQL
+  - Interactive
+  - Exercises
+  type: Tutorial
+  language: English
+- title: Git tutorials (Atlassian)
+  path: https://www.atlassian.com/git/tutorials
+  description: Tutorials on Git, from the basics to advanced workflows.
+  categories:
+  - Tutorial
+  - Programming
+  - Open science & reproducibility
+  - English
+  - Git
+  type: Tutorial
+  language: English
+- title: W3Schools
+  path: https://www.w3schools.com/
+  description: Tutorials and references on HTML and other web technologies.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - HTML
+  - CSS
+  - Interactive
+  type: Tutorial
+  language: English
+- title: CSS-Tricks
+  path: https://css-tricks.com/
+  description: Articles and guides on CSS.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - CSS
+  type: Tutorial
+  language: English
+- title: Computer science courses with video lectures
+  path: https://github.com/Developer-Y/cs-video-courses
+  description: A curated list of hundreds of university computer science courses with video lectures.
+  categories:
+  - Resource list
+  - Programming
+  - Machine learning
+  - Mathematics
+  - English
+  - Video lectures
+  type: Resource list
+  language: English
+- title: Probabilistic Language of Thought (course)
+  path: https://faustocarcassi.com/pLoT_course/intro.html
+  description: A course on probabilistic language-of-thought models of cognition.
+  categories:
+  - Online course
+  - Cognitive science
+  - Programming
+  - English
+  - Bayesian
+  type: Online course
+  language: English
+- title: R for Data Science (2e)
+  path: https://r4ds.hadley.nz/
+  description: A free online book on doing data science with R and the tidyverse.
+  author: Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  subtitle: by Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  categories:
+  - Book
+  - Data science
+  - R
+  - Programming
+  - English
+  - Beginner
+  - Tidyverse
+  type: Book
+  language: English
+- title: Advanced R
+  path: https://adv-r.hadley.nz/
+  description: A free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.
+  author: Hadley Wickham
+  subtitle: by Hadley Wickham
+  categories:
+  - Book
+  - Programming
+  - R
+  - English
+  - Advanced
+  type: Book
+  language: English
+- title: Python for Data Analysis (3e)
+  path: https://wesmckinney.com/book/
+  description: The open-access edition of the book on data analysis with Python and pandas.
+  author: Wes McKinney
+  subtitle: by Wes McKinney
+  categories:
+  - Book
+  - Python
+  - Data science
+  - Programming
+  - English
+  - Pandas
+  type: Book
+  language: English
+- title: Another Book on Data Science
+  path: https://www.anotherbookondatascience.com/chapter1.html
+  description: Learning data science with R and Python side by side.
+  author: Nailong Zhang
+  subtitle: by Nailong Zhang
+  categories:
+  - Book
+  - Data science
+  - R
+  - Python
+  - Programming
+  - English
+  type: Book
+  language: English

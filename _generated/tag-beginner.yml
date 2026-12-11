@@ -1,0 +1,300 @@
+- title: Mathematical Tools for Neural and Cognitive Science
+  path: https://www.cns.nyu.edu/~eero/math-tools/
+  description: A course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.
+  author: Eero Simoncelli (NYU)
+  subtitle: by Eero Simoncelli (NYU)
+  categories:
+  - Online course
+  - Mathematics
+  - Neuroscience & EEG
+  - Cognitive science
+  - English
+  - Beginner
+  - Linear algebra
+  type: Online course
+  language: English
+- title: Khan Academy
+  path: https://www.khanacademy.org/
+  description: Free online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.
+  categories:
+  - Online course
+  - Mathematics
+  - General
+  - English
+  - Beginner
+  - Platform
+  - Calculus
+  - Linear algebra
+  type: Online course
+  language: English
+- title: Analyzing EEG data course (video lectures)
+  path: https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ
+  description: Videos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - Beginner
+  - Video lectures
+  - MATLAB
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Analyzing EEG data course (slides)
+  path: https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B
+  description: Slides of the undergraduate course on human electrophysiology and EEG analysis.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - Beginner
+  - Slides
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Analyzing EEG data course (code)
+  path: https://github.com/giorgioarcara/EEG_signal_Processing
+  description: Code accompanying the undergraduate course on human electrophysiology and EEG analysis.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - Programming
+  - English
+  - Beginner
+  - MATLAB
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Codecademy
+  path: https://www.codecademy.com/
+  description: Interactive online lessons for learning to code in several languages, Python included.
+  categories:
+  - Website / tool
+  - Programming
+  - Python
+  - English
+  - Beginner
+  - Interactive
+  - Platform
+  - Partly paid
+  type: Website / tool
+  language: English
+- title: StatQuest
+  path: https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw
+  description: A YouTube channel on statistics, from basic concepts to more advanced analyses.
+  author: Josh Starmer
+  subtitle: by Josh Starmer
+  categories:
+  - Video series
+  - Statistics
+  - Machine learning
+  - English
+  - Beginner
+  - Visual explanations
+  type: Video series
+  language: English
+- title: Python Tutorial
+  path: https://www.pythontutorial.net/
+  description: A step-by-step Python tutorial.
+  categories:
+  - Tutorial
+  - Programming
+  - Python
+  - English
+  - Beginner
+  type: Tutorial
+  language: English
+- title: Learn JavaScript
+  path: https://learnjavascript.online/
+  description: An interactive JavaScript course.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - JavaScript
+  - Interactive
+  - Partly paid
+  type: Tutorial
+  language: English
+- title: SQLBolt
+  path: https://sqlbolt.com/
+  description: Interactive lessons and exercises to learn SQL.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - SQL
+  - Interactive
+  - Exercises
+  type: Tutorial
+  language: English
+- title: W3Schools
+  path: https://www.w3schools.com/
+  description: Tutorials and references on HTML and other web technologies.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - HTML
+  - CSS
+  - Interactive
+  type: Tutorial
+  language: English
+- title: Introduction to Structural Equation Modeling
+  path: https://rpubs.com/Agrele/SEM
+  description: An introductory tutorial on structural equation modeling in R.
+  categories:
+  - Tutorial
+  - Psychometrics
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - SEM
+  type: Tutorial
+  language: English
+- title: Learning statistics with R
+  path: https://learningstatisticswithr.com/
+  description: A free downloadable book to learn statistics with R, designed for psychology students.
+  author: Danielle Navarro
+  subtitle: by Danielle Navarro
+  categories:
+  - Book
+  - Statistics
+  - R
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Introductory Statistics (OpenStax)
+  path: https://openstax.org/details/books/introductory-statistics-2e
+  description: A detailed, openly licensed introductory statistics textbook.
+  author: OpenStax
+  subtitle: by OpenStax
+  categories:
+  - Book
+  - Statistics
+  - English
+  - Beginner
+  - Exercises
+  type: Book
+  language: English
+- title: R for Data Science (2e)
+  path: https://r4ds.hadley.nz/
+  description: A free online book on doing data science with R and the tidyverse.
+  author: Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  subtitle: by Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  categories:
+  - Book
+  - Data science
+  - R
+  - Programming
+  - English
+  - Beginner
+  - Tidyverse
+  type: Book
+  language: English
+- title: Mixed models in R — tutorial 1 (linear models)
+  path: https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf
+  description: The first of two plain-language guides to (mixed effects) models in R.
+  author: Bodo Winter
+  subtitle: by Bodo Winter
+  categories:
+  - Tutorial
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - Mixed models
+  - Regression
+  type: Tutorial
+  language: English
+- title: Mixed models in R — tutorial 2 (mixed effects models)
+  path: https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf
+  description: The second of two plain-language guides to mixed effects models in R.
+  author: Bodo Winter
+  subtitle: by Bodo Winter
+  categories:
+  - Tutorial
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - Mixed models
+  type: Tutorial
+  language: English
+- title: Statistical Thinking for the 21st Century
+  path: https://statsthinking21.github.io/statsthinking21-core-site/
+  description: A free introductory statistics book.
+  author: Russell A. Poldrack
+  subtitle: by Russell A. Poldrack
+  categories:
+  - Book
+  - Statistics
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Mooculus — Calculus One (book)
+  path: https://ia800506.us.archive.org/35/items/mooculus-calc1-book/mooculus.pdf
+  description: The book associated with the Mooculus course.
+  author: The Ohio State University
+  subtitle: by The Ohio State University
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Calculus
+  - Beginner
+  type: Book
+  language: English
+- title: A Little Book of R for Biomedical Statistics
+  path: https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/
+  description: A concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.
+  author: Avril Coghlan
+  subtitle: by Avril Coghlan
+  categories:
+  - Book
+  - Biostatistics
+  - R
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Practical Statistics in Medicine with R
+  path: https://practical-stats-med-r.netlify.app/
+  description: An introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.
+  author: Konstantinos I. Bougioukas
+  subtitle: by Konstantinos I. Bougioukas
+  categories:
+  - Book
+  - Biostatistics
+  - R
+  - Statistics
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: R Psychologist — interactive visualizations
+  path: https://rpsychologist.com/viz
+  description: Interactive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).
+  author: Kristoffer Magnusson
+  subtitle: by Kristoffer Magnusson
+  categories:
+  - Website / tool
+  - Statistics
+  - English
+  - Interactive
+  - Visual explanations
+  - Beginner
+  type: Website / tool
+  language: English

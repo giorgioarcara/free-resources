@@ -1,0 +1,32 @@
+- title: Computer science courses with video lectures
+  path: https://github.com/Developer-Y/cs-video-courses
+  description: A curated list of hundreds of university computer science courses with video lectures.
+  categories:
+  - Resource list
+  - Programming
+  - Machine learning
+  - Mathematics
+  - English
+  - Video lectures
+  type: Resource list
+  language: English
+- title: Best courses on statistics for data science (list)
+  path: https://www.mltut.com/best-course-on-statistics-for-data-science/
+  description: A list of statistics courses.
+  categories:
+  - Resource list
+  - Statistics
+  - Data science
+  - English
+  type: Resource list
+  language: English
+- title: Best advanced machine learning courses (list)
+  path: https://www.mltut.com/best-advanced-machine-learning-courses/
+  description: A list of resources and courses on machine learning.
+  categories:
+  - Resource list
+  - Machine learning
+  - English
+  - Advanced
+  type: Resource list
+  language: English

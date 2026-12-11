@@ -1,0 +1,14 @@
+- title: Python for Data Analysis (3e)
+  path: https://wesmckinney.com/book/
+  description: The open-access edition of the book on data analysis with Python and pandas.
+  author: Wes McKinney
+  subtitle: by Wes McKinney
+  categories:
+  - Book
+  - Python
+  - Data science
+  - Programming
+  - English
+  - Pandas
+  type: Book
+  language: English

@@ -1,0 +1,25 @@
+- title: Introduction to EEG/MEG analysis
+  path: https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5
+  description: A lecture series on EEG and MEG analysis.
+  author: Olaf Hauk
+  subtitle: by Olaf Hauk
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - English
+  - Video lectures
+  - MEG
+  type: Video series
+  language: English
+- title: SPM course for M/EEG (UCL)
+  path: https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/
+  description: UCL provides free materials (slides and videos) of the SPM course.
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - SPM
+  - MATLAB
+  - MEG
+  type: Course materials
+  language: English

@@ -1,0 +1,23 @@
+- title: A guide to abstract mathematics (CMU course book)
+  path: https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf
+  description: A book introducing abstract mathematics and proofs.
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Proofs
+  type: Book
+  language: English
+- title: Mathematics for Computer Science
+  path: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+  description: A free book on mathematics for computer science, with interesting parts on proofs and demonstrations.
+  author: Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)
+  subtitle: by Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Proofs
+  - Discrete mathematics
+  type: Book
+  language: English

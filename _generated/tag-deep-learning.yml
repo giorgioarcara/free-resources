@@ -1,0 +1,13 @@
+- title: Deep Learning
+  path: https://www.deeplearningbook.org/
+  description: A more advanced textbook on deep learning.
+  author: Ian Goodfellow, Yoshua Bengio, Aaron Courville
+  subtitle: by Ian Goodfellow, Yoshua Bengio, Aaron Courville
+  categories:
+  - Book
+  - Machine learning
+  - English
+  - Advanced
+  - Deep learning
+  type: Book
+  language: English

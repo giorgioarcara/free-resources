@@ -1,0 +1,14 @@
+- title: Common statistical tests are linear models (cheat sheet)
+  path: https://lindeloev.github.io/tests-as-linear/
+  description: A cheat sheet showing how common statistical tests correspond to linear models.
+  author: Jonas Kristoffer Lindeløv
+  subtitle: by Jonas Kristoffer Lindeløv
+  categories:
+  - Article
+  - Statistics
+  - R
+  - English
+  - Cheat sheet
+  - Regression
+  type: Article
+  language: English

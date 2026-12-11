@@ -1,0 +1,51 @@
+project:
+  type: website
+  pre-render: scripts/build_pages.py
+  render:
+    - "*.qmd"
+    - "browse/**/*.qmd"
+  resources:
+    - LICENSE
+    - LICENSE-CODE
+
+# The sidebar (all the "By type / topic / language / tag" sections) is
+# generated from resources.yml by scripts/build_pages.py.
+metadata-files:
+  - _generated/sidebar.yml
+
+website:
+  title: "Free Resources"
+  description: "A curated collection of free resources on statistics, psychometrics, mathematics, machine learning, neuroscience and scientific writing."
+  site-url: https://giorgioarcara.github.io/free-resources/
+  repo-url: https://github.com/giorgioarcara/free-resources
+  repo-actions: [source, issue]
+  page-navigation: true
+  bread-crumbs: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: browse/index.qmd
+        text: Browse
+      - href: contribute.qmd
+        text: Add a resource
+      - href: license.qmd
+        text: License
+    right:
+      - icon: github
+        href: https://github.com/giorgioarcara/free-resources
+        aria-label: GitHub repository
+  page-footer:
+    left: "Curated by Giorgio Arcara"
+    center: "Content [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Code [MIT](https://github.com/giorgioarcara/free-resources/blob/main/LICENSE-CODE)"
+    right: "Built with [Quarto](https://quarto.org/)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true
+    link-external-icon: false
+    smooth-scroll: true
+    include-after-body: _includes/external-links.html

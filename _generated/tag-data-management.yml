@@ -1,0 +1,25 @@
+- title: Data Management Plan — resources (in Italian)
+  path: https://zenodo.org/records/20345771
+  description: A presentation (May 2026) collecting many links and resources on writing a Data Management Plan.
+  author: Luca Visentin, Filippo Vasone
+  subtitle: by Luca Visentin, Filippo Vasone
+  categories:
+  - Presentation
+  - Open science & reproducibility
+  - Italian
+  - Data management
+  - Slides
+  type: Presentation
+  language: Italian
+- title: Write a data management plan (MIT Libraries)
+  path: https://libraries.mit.edu/data-management/plan/write/
+  description: A guide to writing a data management plan.
+  author: MIT Libraries
+  subtitle: by MIT Libraries
+  categories:
+  - Website / tool
+  - Open science & reproducibility
+  - English
+  - Data management
+  type: Website / tool
+  language: English

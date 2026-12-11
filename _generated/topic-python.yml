@@ -1,0 +1,106 @@
+- title: Neurohackademy lectures
+  path: https://neurohackademy.org/archive/
+  description: Recorded lectures from the Neurohackademy summer school on neuroimaging and data science.
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - Data science
+  - Python
+  - English
+  - Video lectures
+  - Neuroimaging
+  type: Video series
+  language: English
+- title: Neuromatch Academy course content
+  path: https://github.com/NeuromatchAcademy/course-content
+  description: Materials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.
+  categories:
+  - Online course
+  - Neuroscience & EEG
+  - Machine learning
+  - Python
+  - English
+  - Computational neuroscience
+  type: Online course
+  language: English
+- title: Codecademy
+  path: https://www.codecademy.com/
+  description: Interactive online lessons for learning to code in several languages, Python included.
+  categories:
+  - Website / tool
+  - Programming
+  - Python
+  - English
+  - Beginner
+  - Interactive
+  - Platform
+  - Partly paid
+  type: Website / tool
+  language: English
+- title: Python Tutorial
+  path: https://www.pythontutorial.net/
+  description: A step-by-step Python tutorial.
+  categories:
+  - Tutorial
+  - Programming
+  - Python
+  - English
+  - Beginner
+  type: Tutorial
+  language: English
+- title: An Introduction to Statistical Learning
+  path: https://www.statlearning.com/
+  description: An introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.
+  author: Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani
+  subtitle: by Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani
+  categories:
+  - Book
+  - Machine learning
+  - Statistics
+  - R
+  - Python
+  - English
+  type: Book
+  language: English
+- title: Python for Data Analysis (3e)
+  path: https://wesmckinney.com/book/
+  description: The open-access edition of the book on data analysis with Python and pandas.
+  author: Wes McKinney
+  subtitle: by Wes McKinney
+  categories:
+  - Book
+  - Python
+  - Data science
+  - Programming
+  - English
+  - Pandas
+  type: Book
+  language: English
+- title: Mathematical Methods in Data Science
+  path: https://mmids-textbook.github.io/
+  description: A textbook on the mathematical methods behind data science, with Python code.
+  author: Sébastien Roch
+  subtitle: by Sébastien Roch
+  categories:
+  - Book
+  - Mathematics
+  - Data science
+  - Python
+  - English
+  - Linear algebra
+  type: Book
+  language: English
+- title: Another Book on Data Science
+  path: https://www.anotherbookondatascience.com/chapter1.html
+  description: Learning data science with R and Python side by side.
+  author: Nailong Zhang
+  subtitle: by Nailong Zhang
+  categories:
+  - Book
+  - Data science
+  - R
+  - Python
+  - Programming
+  - English
+  type: Book
+  language: English

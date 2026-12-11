@@ -1,0 +1,155 @@
+- title: Mathematical Tools for Neural and Cognitive Science
+  path: https://www.cns.nyu.edu/~eero/math-tools/
+  description: A course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.
+  author: Eero Simoncelli (NYU)
+  subtitle: by Eero Simoncelli (NYU)
+  categories:
+  - Online course
+  - Mathematics
+  - Neuroscience & EEG
+  - Cognitive science
+  - English
+  - Beginner
+  - Linear algebra
+  type: Online course
+  language: English
+- title: 'Linear Algebra: Foundations to Frontiers (LAFF)'
+  path: https://www.edx.org/learn/linear-algebra/the-university-of-texas-at-austin-linear-algebra-foundations-to-frontiers
+  description: A free online course on linear algebra.
+  author: The University of Texas at Austin
+  subtitle: by The University of Texas at Austin
+  categories:
+  - Online course
+  - Mathematics
+  - English
+  - Linear algebra
+  type: Online course
+  language: English
+- title: Neuromatch Academy course content
+  path: https://github.com/NeuromatchAcademy/course-content
+  description: Materials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.
+  categories:
+  - Online course
+  - Neuroscience & EEG
+  - Machine learning
+  - Python
+  - English
+  - Computational neuroscience
+  type: Online course
+  language: English
+- title: Khan Academy
+  path: https://www.khanacademy.org/
+  description: Free online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.
+  categories:
+  - Online course
+  - Mathematics
+  - General
+  - English
+  - Beginner
+  - Platform
+  - Calculus
+  - Linear algebra
+  type: Online course
+  language: English
+- title: Mooculus
+  path: https://ximera.osu.edu/mooculus
+  description: A free course on calculus with a free accompanying book.
+  author: The Ohio State University
+  subtitle: by The Ohio State University
+  categories:
+  - Online course
+  - Mathematics
+  - English
+  - Calculus
+  type: Online course
+  language: English
+- title: edX
+  path: https://www.edx.org/
+  description: A platform with many free online courses (some must be paid for).
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  - Partly paid
+  type: Online course
+  language: English
+- title: Coursera
+  path: https://www.coursera.org/
+  description: A platform with many free online courses (some must be paid for).
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  - Partly paid
+  type: Online course
+  language: English
+- title: MIT OpenCourseWare
+  path: https://ocw.mit.edu/
+  description: Free course materials from the Massachusetts Institute of Technology.
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  type: Online course
+  language: English
+- title: 'Reproducible research: methodological principles for transparent science (MOOC)'
+  path: https://www.fun-mooc.fr/en/courses/reproducible-research-methodological-principles-transparent-scie/
+  description: A continuously open MOOC on methodological principles for open and transparent science. It deals in a practical way with note-taking, computational documentation and replicability of analyses.
+  author: Inria
+  subtitle: by Inria
+  categories:
+  - Online course
+  - Open science & reproducibility
+  - English
+  type: Online course
+  language: English
+- title: 'Reproducible Research II: practices and tools for managing computations and data (MOOC)'
+  path: https://www.fun-mooc.fr/en/courses/reproducible-research-ii-practices-and-tools-for-managing-comput/
+  description: The second MOOC of the series, on practices and tools for managing computations and data.
+  author: Inria
+  subtitle: by Inria
+  categories:
+  - Online course
+  - Open science & reproducibility
+  - English
+  type: Online course
+  language: English
+- title: Introduction to Causal Inference (course)
+  path: https://www.bradyneal.com/causal-inference-course
+  description: A free course on causal inference from a machine learning perspective, with lecture videos and a book draft.
+  author: Brady Neal
+  subtitle: by Brady Neal
+  categories:
+  - Online course
+  - Causal inference
+  - Machine learning
+  - English
+  - Video lectures
+  type: Online course
+  language: English
+- title: Network Science (course)
+  path: https://net-science.github.io/
+  description: A course on network science.
+  categories:
+  - Online course
+  - Mathematics
+  - Data science
+  - English
+  - Network science
+  - Graph theory
+  type: Online course
+  language: English
+- title: Probabilistic Language of Thought (course)
+  path: https://faustocarcassi.com/pLoT_course/intro.html
+  description: A course on probabilistic language-of-thought models of cognition.
+  categories:
+  - Online course
+  - Cognitive science
+  - Programming
+  - English
+  - Bayesian
+  type: Online course
+  language: English

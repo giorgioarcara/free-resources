@@ -1,0 +1,52 @@
+- title: SQLBolt
+  path: https://sqlbolt.com/
+  description: Interactive lessons and exercises to learn SQL.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - SQL
+  - Interactive
+  - Exercises
+  type: Tutorial
+  language: English
+- title: Introductory Statistics (OpenStax)
+  path: https://openstax.org/details/books/introductory-statistics-2e
+  description: A detailed, openly licensed introductory statistics textbook.
+  author: OpenStax
+  subtitle: by OpenStax
+  categories:
+  - Book
+  - Statistics
+  - English
+  - Beginner
+  - Exercises
+  type: Book
+  language: English
+- title: Linear Algebra (Hefferon)
+  path: https://hefferon.net/linearalgebra/
+  description: A free, openly licensed textbook on linear algebra, with exercises and answers.
+  author: Jim Hefferon
+  subtitle: by Jim Hefferon
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Linear algebra
+  - Exercises
+  type: Book
+  language: English
+- title: 'Discrete Mathematics: An Open Introduction'
+  path: https://discrete.openmathbooks.org/
+  description: A free, openly licensed textbook on discrete mathematics for computer science.
+  author: Oscar Levin
+  subtitle: by Oscar Levin
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Discrete mathematics
+  - Exercises
+  type: Book
+  language: English

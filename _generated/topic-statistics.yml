@@ -1,0 +1,351 @@
+- title: StatQuest
+  path: https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw
+  description: A YouTube channel on statistics, from basic concepts to more advanced analyses.
+  author: Josh Starmer
+  subtitle: by Josh Starmer
+  categories:
+  - Video series
+  - Statistics
+  - Machine learning
+  - English
+  - Beginner
+  - Visual explanations
+  type: Video series
+  language: English
+- title: Best courses on statistics for data science (list)
+  path: https://www.mltut.com/best-course-on-statistics-for-data-science/
+  description: A list of statistics courses.
+  categories:
+  - Resource list
+  - Statistics
+  - Data science
+  - English
+  type: Resource list
+  language: English
+- title: Psychology and Human Factors in R II (PSY5220)
+  path: https://pages.mtu.edu/~shanem/psy5220/index.html
+  description: An online course on statistics and psychometrics in R.
+  author: Shane Mueller (Michigan Tech)
+  subtitle: by Shane Mueller (Michigan Tech)
+  categories:
+  - Course materials
+  - Statistics
+  - Psychometrics
+  - R
+  - English
+  type: Course materials
+  language: English
+- title: Introduction to Structural Equation Modeling
+  path: https://rpubs.com/Agrele/SEM
+  description: An introductory tutorial on structural equation modeling in R.
+  categories:
+  - Tutorial
+  - Psychometrics
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - SEM
+  type: Tutorial
+  language: English
+- title: 'Experimentology: An Open Science Approach to Experimental Psychology Methods'
+  path: https://experimentology.io/
+  description: A free online book on open science and experimental design.
+  author: Michael C. Frank et al.
+  subtitle: by Michael C. Frank et al.
+  categories:
+  - Book
+  - Open science & reproducibility
+  - Statistics
+  - English
+  - Experimental design
+  type: Book
+  language: English
+- title: 'Causal Inference: What If'
+  path: https://miguelhernan.org/whatifbook
+  description: A free book on causal inference.
+  author: Miguel A. Hernán, James M. Robins
+  subtitle: by Miguel A. Hernán, James M. Robins
+  categories:
+  - Book
+  - Causal inference
+  - Statistics
+  - Biostatistics
+  - English
+  - Epidemiology
+  type: Book
+  language: English
+- title: Handbook of Regression Modeling in People Analytics (causal inference chapter)
+  path: https://peopleanalytics-regression-book.org/causal_inference.html
+  description: The chapter on causal inference of a free book on regression modeling.
+  author: Keith McNulty
+  subtitle: by Keith McNulty
+  categories:
+  - Book
+  - Causal inference
+  - Statistics
+  - R
+  - English
+  - Regression
+  type: Book
+  language: English
+- title: Learning statistics with R
+  path: https://learningstatisticswithr.com/
+  description: A free downloadable book to learn statistics with R, designed for psychology students.
+  author: Danielle Navarro
+  subtitle: by Danielle Navarro
+  categories:
+  - Book
+  - Statistics
+  - R
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Learning Statistical Models Through Simulation in R
+  path: https://psyteachr.github.io/stat-models-v1/
+  description: Learning statistics through simulations in R, from regression to linear mixed-effects models.
+  author: Dale J. Barr
+  subtitle: by Dale J. Barr
+  categories:
+  - Book
+  - Statistics
+  - R
+  - English
+  - Simulation
+  - Mixed models
+  - Regression
+  type: Book
+  language: English
+- title: Introductory Statistics (OpenStax)
+  path: https://openstax.org/details/books/introductory-statistics-2e
+  description: A detailed, openly licensed introductory statistics textbook.
+  author: OpenStax
+  subtitle: by OpenStax
+  categories:
+  - Book
+  - Statistics
+  - English
+  - Beginner
+  - Exercises
+  type: Book
+  language: English
+- title: Biostatistics for Biomedical Research
+  path: https://hbiostat.org/bbr/
+  description: A free book on biostatistics.
+  author: Frank E. Harrell Jr.
+  subtitle: by Frank E. Harrell Jr.
+  categories:
+  - Book
+  - Biostatistics
+  - Statistics
+  - R
+  - English
+  type: Book
+  language: English
+- title: Grinstead and Snell's Introduction to Probability
+  path: https://math.dartmouth.edu/~prob/prob/prob.pdf
+  description: A free book on probability (GNU Free Documentation License).
+  author: Charles M. Grinstead, J. Laurie Snell
+  subtitle: by Charles M. Grinstead, J. Laurie Snell
+  categories:
+  - Book
+  - Mathematics
+  - Statistics
+  - English
+  - Probability
+  type: Book
+  language: English
+- title: An Introduction to Statistical Learning
+  path: https://www.statlearning.com/
+  description: An introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.
+  author: Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani
+  subtitle: by Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani
+  categories:
+  - Book
+  - Machine learning
+  - Statistics
+  - R
+  - Python
+  - English
+  type: Book
+  language: English
+- title: The Elements of Statistical Learning
+  path: https://hastie.su.domains/ElemStatLearn/
+  description: The advanced companion to ISL on statistical learning (i.e., machine learning as seen by statisticians).
+  author: Trevor Hastie, Robert Tibshirani, Jerome Friedman
+  subtitle: by Trevor Hastie, Robert Tibshirani, Jerome Friedman
+  categories:
+  - Book
+  - Machine learning
+  - Statistics
+  - English
+  - Advanced
+  type: Book
+  language: English
+- title: Mixed models in R — tutorial 1 (linear models)
+  path: https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf
+  description: The first of two plain-language guides to (mixed effects) models in R.
+  author: Bodo Winter
+  subtitle: by Bodo Winter
+  categories:
+  - Tutorial
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - Mixed models
+  - Regression
+  type: Tutorial
+  language: English
+- title: Mixed models in R — tutorial 2 (mixed effects models)
+  path: https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf
+  description: The second of two plain-language guides to mixed effects models in R.
+  author: Bodo Winter
+  subtitle: by Bodo Winter
+  categories:
+  - Tutorial
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - Mixed models
+  type: Tutorial
+  language: English
+- title: Statistical Thinking for the 21st Century
+  path: https://statsthinking21.github.io/statsthinking21-core-site/
+  description: A free introductory statistics book.
+  author: Russell A. Poldrack
+  subtitle: by Russell A. Poldrack
+  categories:
+  - Book
+  - Statistics
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Introduction to Data Science
+  path: https://rafalab.dfci.harvard.edu/dsbook-part-1/
+  description: A free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms ([part 2](https://rafalab.dfci.harvard.edu/dsbook-part-2/)).
+  author: Rafael A. Irizarry
+  subtitle: by Rafael A. Irizarry
+  categories:
+  - Book
+  - Data science
+  - R
+  - Statistics
+  - English
+  type: Book
+  language: English
+- title: Probability and Statistics for Data Science
+  path: https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf
+  description: Lecture notes on probability and statistics for data science.
+  author: Carlos Fernandez-Granda (NYU)
+  subtitle: by Carlos Fernandez-Granda (NYU)
+  categories:
+  - Book
+  - Statistics
+  - Data science
+  - Mathematics
+  - English
+  - Probability
+  type: Book
+  language: English
+- title: Practical Statistics in Medicine with R
+  path: https://practical-stats-med-r.netlify.app/
+  description: An introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.
+  author: Konstantinos I. Bougioukas
+  subtitle: by Konstantinos I. Bougioukas
+  categories:
+  - Book
+  - Biostatistics
+  - R
+  - Statistics
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: The lavaan book
+  path: https://book.lavaan.org/
+  description: A book on structural equation modeling with the lavaan R package.
+  author: Yves Rosseel
+  subtitle: by Yves Rosseel
+  categories:
+  - Book
+  - Psychometrics
+  - Statistics
+  - R
+  - English
+  - SEM
+  type: Book
+  language: English
+- title: Analisi fattoriale per psicologi (Factor analysis for psychologists)
+  path: https://ccaudek.github.io/cfa_book/
+  description: A book on factor analysis for psychologists (and others).
+  author: Corrado Caudek
+  subtitle: by Corrado Caudek
+  categories:
+  - Book
+  - Psychometrics
+  - Statistics
+  - R
+  - Italian
+  - Factor analysis
+  - SEM
+  type: Book
+  language: Italian
+- title: Causal inference — boost your power with baseline covariates
+  path: https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/
+  description: A blog post on using baseline covariates to increase power in causal inference for experiments.
+  author: A. Solomon Kurz
+  subtitle: by A. Solomon Kurz
+  categories:
+  - Article
+  - Causal inference
+  - Statistics
+  - R
+  - English
+  - Experimental design
+  type: Article
+  language: English
+- title: 'Matching and propensity score matching: the practical playbook'
+  path: https://danieljordanviray.github.io/applied-data-science-lab/causal-inference/matching-and-propensity-scores/matching-and-propensity-scores.html
+  description: A practical guide to matching and propensity score methods.
+  author: Daniel Jordan Viray
+  subtitle: by Daniel Jordan Viray
+  categories:
+  - Tutorial
+  - Causal inference
+  - Statistics
+  - English
+  - Propensity scores
+  type: Tutorial
+  language: English
+- title: R Psychologist — interactive visualizations
+  path: https://rpsychologist.com/viz
+  description: Interactive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).
+  author: Kristoffer Magnusson
+  subtitle: by Kristoffer Magnusson
+  categories:
+  - Website / tool
+  - Statistics
+  - English
+  - Interactive
+  - Visual explanations
+  - Beginner
+  type: Website / tool
+  language: English
+- title: Common statistical tests are linear models (cheat sheet)
+  path: https://lindeloev.github.io/tests-as-linear/
+  description: A cheat sheet showing how common statistical tests correspond to linear models.
+  author: Jonas Kristoffer Lindeløv
+  subtitle: by Jonas Kristoffer Lindeløv
+  categories:
+  - Article
+  - Statistics
+  - R
+  - English
+  - Cheat sheet
+  - Regression
+  type: Article
+  language: English

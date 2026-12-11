@@ -1,0 +1,315 @@
+- title: Psychology and Human Factors in R II (PSY5220)
+  path: https://pages.mtu.edu/~shanem/psy5220/index.html
+  description: An online course on statistics and psychometrics in R.
+  author: Shane Mueller (Michigan Tech)
+  subtitle: by Shane Mueller (Michigan Tech)
+  categories:
+  - Course materials
+  - Statistics
+  - Psychometrics
+  - R
+  - English
+  type: Course materials
+  language: English
+- title: Introduction to Structural Equation Modeling
+  path: https://rpubs.com/Agrele/SEM
+  description: An introductory tutorial on structural equation modeling in R.
+  categories:
+  - Tutorial
+  - Psychometrics
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - SEM
+  type: Tutorial
+  language: English
+- title: An introduction to Item Response Theory models with R
+  path: https://ottaviae.github.io/IRTintro/
+  description: A course on Item Response Theory.
+  author: Ottavia M. Epifania
+  subtitle: by Ottavia M. Epifania
+  categories:
+  - Course materials
+  - Psychometrics
+  - R
+  - English
+  - IRT
+  type: Course materials
+  language: English
+- title: An introduction to psychometric theory with applications in R
+  path: https://personality-project.org/r/book/
+  description: A free book on psychometrics.
+  author: William Revelle
+  subtitle: by William Revelle
+  categories:
+  - Book
+  - Psychometrics
+  - R
+  - English
+  type: Book
+  language: English
+- title: Handbook of Regression Modeling in People Analytics (causal inference chapter)
+  path: https://peopleanalytics-regression-book.org/causal_inference.html
+  description: The chapter on causal inference of a free book on regression modeling.
+  author: Keith McNulty
+  subtitle: by Keith McNulty
+  categories:
+  - Book
+  - Causal inference
+  - Statistics
+  - R
+  - English
+  - Regression
+  type: Book
+  language: English
+- title: Learning statistics with R
+  path: https://learningstatisticswithr.com/
+  description: A free downloadable book to learn statistics with R, designed for psychology students.
+  author: Danielle Navarro
+  subtitle: by Danielle Navarro
+  categories:
+  - Book
+  - Statistics
+  - R
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Learning Statistical Models Through Simulation in R
+  path: https://psyteachr.github.io/stat-models-v1/
+  description: Learning statistics through simulations in R, from regression to linear mixed-effects models.
+  author: Dale J. Barr
+  subtitle: by Dale J. Barr
+  categories:
+  - Book
+  - Statistics
+  - R
+  - English
+  - Simulation
+  - Mixed models
+  - Regression
+  type: Book
+  language: English
+- title: 'R code for Cohen''s ''Linear Algebra: Theory, Intuition, Code'''
+  path: https://alexander-pastukhov.github.io/cohen-linear-algebra/
+  description: An R version of the code associated with Mike X Cohen's book on linear algebra (the book itself is commercial).
+  author: Alexander Pastukhov
+  subtitle: by Alexander Pastukhov
+  categories:
+  - Tutorial
+  - Mathematics
+  - R
+  - English
+  - Linear algebra
+  type: Tutorial
+  language: English
+- title: Biostatistics for Biomedical Research
+  path: https://hbiostat.org/bbr/
+  description: A free book on biostatistics.
+  author: Frank E. Harrell Jr.
+  subtitle: by Frank E. Harrell Jr.
+  categories:
+  - Book
+  - Biostatistics
+  - Statistics
+  - R
+  - English
+  type: Book
+  language: English
+- title: R for Data Science (2e)
+  path: https://r4ds.hadley.nz/
+  description: A free online book on doing data science with R and the tidyverse.
+  author: Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  subtitle: by Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  categories:
+  - Book
+  - Data science
+  - R
+  - Programming
+  - English
+  - Beginner
+  - Tidyverse
+  type: Book
+  language: English
+- title: Advanced R
+  path: https://adv-r.hadley.nz/
+  description: A free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.
+  author: Hadley Wickham
+  subtitle: by Hadley Wickham
+  categories:
+  - Book
+  - Programming
+  - R
+  - English
+  - Advanced
+  type: Book
+  language: English
+- title: An Introduction to Statistical Learning
+  path: https://www.statlearning.com/
+  description: An introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.
+  author: Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani
+  subtitle: by Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani
+  categories:
+  - Book
+  - Machine learning
+  - Statistics
+  - R
+  - Python
+  - English
+  type: Book
+  language: English
+- title: Mixed models in R — tutorial 1 (linear models)
+  path: https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf
+  description: The first of two plain-language guides to (mixed effects) models in R.
+  author: Bodo Winter
+  subtitle: by Bodo Winter
+  categories:
+  - Tutorial
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - Mixed models
+  - Regression
+  type: Tutorial
+  language: English
+- title: Mixed models in R — tutorial 2 (mixed effects models)
+  path: https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf
+  description: The second of two plain-language guides to mixed effects models in R.
+  author: Bodo Winter
+  subtitle: by Bodo Winter
+  categories:
+  - Tutorial
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - Mixed models
+  type: Tutorial
+  language: English
+- title: Introduction to Data Science
+  path: https://rafalab.dfci.harvard.edu/dsbook-part-1/
+  description: A free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms ([part 2](https://rafalab.dfci.harvard.edu/dsbook-part-2/)).
+  author: Rafael A. Irizarry
+  subtitle: by Rafael A. Irizarry
+  categories:
+  - Book
+  - Data science
+  - R
+  - Statistics
+  - English
+  type: Book
+  language: English
+- title: A Little Book of R for Biomedical Statistics
+  path: https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/
+  description: A concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.
+  author: Avril Coghlan
+  subtitle: by Avril Coghlan
+  categories:
+  - Book
+  - Biostatistics
+  - R
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Practical Statistics in Medicine with R
+  path: https://practical-stats-med-r.netlify.app/
+  description: An introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.
+  author: Konstantinos I. Bougioukas
+  subtitle: by Konstantinos I. Bougioukas
+  categories:
+  - Book
+  - Biostatistics
+  - R
+  - Statistics
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: The lavaan book
+  path: https://book.lavaan.org/
+  description: A book on structural equation modeling with the lavaan R package.
+  author: Yves Rosseel
+  subtitle: by Yves Rosseel
+  categories:
+  - Book
+  - Psychometrics
+  - Statistics
+  - R
+  - English
+  - SEM
+  type: Book
+  language: English
+- title: Analisi fattoriale per psicologi (Factor analysis for psychologists)
+  path: https://ccaudek.github.io/cfa_book/
+  description: A book on factor analysis for psychologists (and others).
+  author: Corrado Caudek
+  subtitle: by Corrado Caudek
+  categories:
+  - Book
+  - Psychometrics
+  - Statistics
+  - R
+  - Italian
+  - Factor analysis
+  - SEM
+  type: Book
+  language: Italian
+- title: Testing psicologico
+  path: https://ccaudek.github.io/testing_psicologico/
+  description: Psychometrics, classical test theory (CTT) and item response theory (IRT).
+  author: Corrado Caudek
+  subtitle: by Corrado Caudek
+  categories:
+  - Book
+  - Psychometrics
+  - R
+  - Italian
+  - CTT
+  - IRT
+  type: Book
+  language: Italian
+- title: Another Book on Data Science
+  path: https://www.anotherbookondatascience.com/chapter1.html
+  description: Learning data science with R and Python side by side.
+  author: Nailong Zhang
+  subtitle: by Nailong Zhang
+  categories:
+  - Book
+  - Data science
+  - R
+  - Python
+  - Programming
+  - English
+  type: Book
+  language: English
+- title: Causal inference — boost your power with baseline covariates
+  path: https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/
+  description: A blog post on using baseline covariates to increase power in causal inference for experiments.
+  author: A. Solomon Kurz
+  subtitle: by A. Solomon Kurz
+  categories:
+  - Article
+  - Causal inference
+  - Statistics
+  - R
+  - English
+  - Experimental design
+  type: Article
+  language: English
+- title: Common statistical tests are linear models (cheat sheet)
+  path: https://lindeloev.github.io/tests-as-linear/
+  description: A cheat sheet showing how common statistical tests correspond to linear models.
+  author: Jonas Kristoffer Lindeløv
+  subtitle: by Jonas Kristoffer Lindeløv
+  categories:
+  - Article
+  - Statistics
+  - R
+  - English
+  - Cheat sheet
+  - Regression
+  type: Article
+  language: English

@@ -1,0 +1,75 @@
+- title: Best advanced machine learning courses (list)
+  path: https://www.mltut.com/best-advanced-machine-learning-courses/
+  description: A list of resources and courses on machine learning.
+  categories:
+  - Resource list
+  - Machine learning
+  - English
+  - Advanced
+  type: Resource list
+  language: English
+- title: Advanced R
+  path: https://adv-r.hadley.nz/
+  description: A free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.
+  author: Hadley Wickham
+  subtitle: by Hadley Wickham
+  categories:
+  - Book
+  - Programming
+  - R
+  - English
+  - Advanced
+  type: Book
+  language: English
+- title: The Elements of Statistical Learning
+  path: https://hastie.su.domains/ElemStatLearn/
+  description: The advanced companion to ISL on statistical learning (i.e., machine learning as seen by statisticians).
+  author: Trevor Hastie, Robert Tibshirani, Jerome Friedman
+  subtitle: by Trevor Hastie, Robert Tibshirani, Jerome Friedman
+  categories:
+  - Book
+  - Machine learning
+  - Statistics
+  - English
+  - Advanced
+  type: Book
+  language: English
+- title: Deep Learning
+  path: https://www.deeplearningbook.org/
+  description: A more advanced textbook on deep learning.
+  author: Ian Goodfellow, Yoshua Bengio, Aaron Courville
+  subtitle: by Ian Goodfellow, Yoshua Bengio, Aaron Courville
+  categories:
+  - Book
+  - Machine learning
+  - English
+  - Advanced
+  - Deep learning
+  type: Book
+  language: English
+- title: Differential Equations for Engineers (Diffy Qs)
+  path: https://www.jirka.org/diffyqs/
+  description: A free book on differential equations.
+  author: Jiří Lebl
+  subtitle: by Jiří Lebl
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Advanced
+  - Differential equations
+  type: Book
+  language: English
+- title: Mathematical Foundations of Data Sciences
+  path: https://mathematical-tours.github.io/book/
+  description: A book on the mathematics of data science. See also the other [Mathematical Tours](https://github.com/mathematical-tours) resources.
+  author: Gabriel Peyré
+  subtitle: by Gabriel Peyré
+  categories:
+  - Book
+  - Mathematics
+  - Data science
+  - English
+  - Advanced
+  type: Book
+  language: English

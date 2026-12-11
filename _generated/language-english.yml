@@ -1,0 +1,1104 @@
+- title: Mathematical Tools for Neural and Cognitive Science
+  path: https://www.cns.nyu.edu/~eero/math-tools/
+  description: A course on the mathematics used in cognitive neuroscience, for people without a strong computational background who want to learn the basics.
+  author: Eero Simoncelli (NYU)
+  subtitle: by Eero Simoncelli (NYU)
+  categories:
+  - Online course
+  - Mathematics
+  - Neuroscience & EEG
+  - Cognitive science
+  - English
+  - Beginner
+  - Linear algebra
+  type: Online course
+  language: English
+- title: 'Linear Algebra: Foundations to Frontiers (LAFF)'
+  path: https://www.edx.org/learn/linear-algebra/the-university-of-texas-at-austin-linear-algebra-foundations-to-frontiers
+  description: A free online course on linear algebra.
+  author: The University of Texas at Austin
+  subtitle: by The University of Texas at Austin
+  categories:
+  - Online course
+  - Mathematics
+  - English
+  - Linear algebra
+  type: Online course
+  language: English
+- title: Neurohackademy lectures
+  path: https://neurohackademy.org/archive/
+  description: Recorded lectures from the Neurohackademy summer school on neuroimaging and data science.
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - Data science
+  - Python
+  - English
+  - Video lectures
+  - Neuroimaging
+  type: Video series
+  language: English
+- title: Neuromatch Academy course content
+  path: https://github.com/NeuromatchAcademy/course-content
+  description: Materials (notebooks, slides, videos) of the Neuromatch Academy courses on computational neuroscience.
+  categories:
+  - Online course
+  - Neuroscience & EEG
+  - Machine learning
+  - Python
+  - English
+  - Computational neuroscience
+  type: Online course
+  language: English
+- title: Khan Academy
+  path: https://www.khanacademy.org/
+  description: Free online courses of several kinds. A gentle introduction to trigonometry, calculus and linear algebra, among many other things.
+  categories:
+  - Online course
+  - Mathematics
+  - General
+  - English
+  - Beginner
+  - Platform
+  - Calculus
+  - Linear algebra
+  type: Online course
+  language: English
+- title: Mooculus
+  path: https://ximera.osu.edu/mooculus
+  description: A free course on calculus with a free accompanying book.
+  author: The Ohio State University
+  subtitle: by The Ohio State University
+  categories:
+  - Online course
+  - Mathematics
+  - English
+  - Calculus
+  type: Online course
+  language: English
+- title: Stanford course on Scientific Writing
+  path: https://www.youtube.com/playlist?list=PLGNyy-rO8GoM7uUxVfYJbccEO8eNFfr1M
+  description: Video lectures of a course on scientific writing.
+  author: Kristin Sainani (Stanford)
+  subtitle: by Kristin Sainani (Stanford)
+  categories:
+  - Video series
+  - Scientific writing
+  - English
+  - Video lectures
+  type: Video series
+  language: English
+- title: EEG data analysis lecturelets
+  path: https://www.youtube.com/watch?v=QQ5NIIqEMNk
+  description: Free, very detailed lectures on EEG data analysis. Includes an introduction to MATLAB and to some concepts of linear algebra.
+  author: Mike X Cohen
+  subtitle: by Mike X Cohen
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - English
+  - Video lectures
+  - MATLAB
+  - Signal processing
+  type: Video series
+  language: English
+- title: Analyzing EEG data course (video lectures)
+  path: https://drive.google.com/open?id=1CvtG6w-T3CO94-Iu_Dp0lzC91gkSIkRZ
+  description: Videos of an undergraduate course on human electrophysiology and EEG analysis. Many parts are based on the materials by Mike X Cohen, but at a more basic level.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - Beginner
+  - Video lectures
+  - MATLAB
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Analyzing EEG data course (slides)
+  path: https://drive.google.com/open?id=1DaWSZOFCPsbKHtQVnJeNfAXik8pNHl6B
+  description: Slides of the undergraduate course on human electrophysiology and EEG analysis.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - Beginner
+  - Slides
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Analyzing EEG data course (code)
+  path: https://github.com/giorgioarcara/EEG_signal_Processing
+  description: Code accompanying the undergraduate course on human electrophysiology and EEG analysis.
+  author: Giorgio Arcara
+  subtitle: by Giorgio Arcara
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - Programming
+  - English
+  - Beginner
+  - MATLAB
+  - Signal processing
+  type: Course materials
+  language: English
+- title: Web apps for EEG source estimation courses
+  path: https://roehrin.github.io/webapps_for_EEG_courses/
+  description: Free interactive course materials on EEG source estimation from the University of Geneva.
+  categories:
+  - Website / tool
+  - Neuroscience & EEG
+  - English
+  - Source estimation
+  - Interactive
+  type: Website / tool
+  language: English
+- title: Introduction to EEG/MEG analysis
+  path: https://www.youtube.com/playlist?list=PLp67eqWCj2f_DBsCMkIOBpBbLWGAUKtu5
+  description: A lecture series on EEG and MEG analysis.
+  author: Olaf Hauk
+  subtitle: by Olaf Hauk
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - English
+  - Video lectures
+  - MEG
+  type: Video series
+  language: English
+- title: Codecademy
+  path: https://www.codecademy.com/
+  description: Interactive online lessons for learning to code in several languages, Python included.
+  categories:
+  - Website / tool
+  - Programming
+  - Python
+  - English
+  - Beginner
+  - Interactive
+  - Platform
+  - Partly paid
+  type: Website / tool
+  language: English
+- title: edX
+  path: https://www.edx.org/
+  description: A platform with many free online courses (some must be paid for).
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  - Partly paid
+  type: Online course
+  language: English
+- title: Coursera
+  path: https://www.coursera.org/
+  description: A platform with many free online courses (some must be paid for).
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  - Partly paid
+  type: Online course
+  language: English
+- title: MIT OpenCourseWare
+  path: https://ocw.mit.edu/
+  description: Free course materials from the Massachusetts Institute of Technology.
+  categories:
+  - Online course
+  - General
+  - English
+  - Platform
+  type: Online course
+  language: English
+- title: 3Blue1Brown
+  path: https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw
+  description: A YouTube channel with visual explanations of mathematical concepts.
+  author: Grant Sanderson
+  subtitle: by Grant Sanderson
+  categories:
+  - Video series
+  - Mathematics
+  - English
+  - Visual explanations
+  - Linear algebra
+  - Calculus
+  type: Video series
+  language: English
+- title: StatQuest
+  path: https://www.youtube.com/channel/UCtYLUTtgS3k1Fg4y5tAhLbw
+  description: A YouTube channel on statistics, from basic concepts to more advanced analyses.
+  author: Josh Starmer
+  subtitle: by Josh Starmer
+  categories:
+  - Video series
+  - Statistics
+  - Machine learning
+  - English
+  - Beginner
+  - Visual explanations
+  type: Video series
+  language: English
+- title: Python Tutorial
+  path: https://www.pythontutorial.net/
+  description: A step-by-step Python tutorial.
+  categories:
+  - Tutorial
+  - Programming
+  - Python
+  - English
+  - Beginner
+  type: Tutorial
+  language: English
+- title: Learn JavaScript
+  path: https://learnjavascript.online/
+  description: An interactive JavaScript course.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - JavaScript
+  - Interactive
+  - Partly paid
+  type: Tutorial
+  language: English
+- title: SQLBolt
+  path: https://sqlbolt.com/
+  description: Interactive lessons and exercises to learn SQL.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - SQL
+  - Interactive
+  - Exercises
+  type: Tutorial
+  language: English
+- title: Git tutorials (Atlassian)
+  path: https://www.atlassian.com/git/tutorials
+  description: Tutorials on Git, from the basics to advanced workflows.
+  categories:
+  - Tutorial
+  - Programming
+  - Open science & reproducibility
+  - English
+  - Git
+  type: Tutorial
+  language: English
+- title: W3Schools
+  path: https://www.w3schools.com/
+  description: Tutorials and references on HTML and other web technologies.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - HTML
+  - CSS
+  - Interactive
+  type: Tutorial
+  language: English
+- title: CSS-Tricks
+  path: https://css-tricks.com/
+  description: Articles and guides on CSS.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - CSS
+  type: Tutorial
+  language: English
+- title: Computer science courses with video lectures
+  path: https://github.com/Developer-Y/cs-video-courses
+  description: A curated list of hundreds of university computer science courses with video lectures.
+  categories:
+  - Resource list
+  - Programming
+  - Machine learning
+  - Mathematics
+  - English
+  - Video lectures
+  type: Resource list
+  language: English
+- title: Best courses on statistics for data science (list)
+  path: https://www.mltut.com/best-course-on-statistics-for-data-science/
+  description: A list of statistics courses.
+  categories:
+  - Resource list
+  - Statistics
+  - Data science
+  - English
+  type: Resource list
+  language: English
+- title: Best advanced machine learning courses (list)
+  path: https://www.mltut.com/best-advanced-machine-learning-courses/
+  description: A list of resources and courses on machine learning.
+  categories:
+  - Resource list
+  - Machine learning
+  - English
+  - Advanced
+  type: Resource list
+  language: English
+- title: 'Reproducible research: methodological principles for transparent science (MOOC)'
+  path: https://www.fun-mooc.fr/en/courses/reproducible-research-methodological-principles-transparent-scie/
+  description: A continuously open MOOC on methodological principles for open and transparent science. It deals in a practical way with note-taking, computational documentation and replicability of analyses.
+  author: Inria
+  subtitle: by Inria
+  categories:
+  - Online course
+  - Open science & reproducibility
+  - English
+  type: Online course
+  language: English
+- title: 'Reproducible Research II: practices and tools for managing computations and data (MOOC)'
+  path: https://www.fun-mooc.fr/en/courses/reproducible-research-ii-practices-and-tools-for-managing-comput/
+  description: The second MOOC of the series, on practices and tools for managing computations and data.
+  author: Inria
+  subtitle: by Inria
+  categories:
+  - Online course
+  - Open science & reproducibility
+  - English
+  type: Online course
+  language: English
+- title: Psychology and Human Factors in R II (PSY5220)
+  path: https://pages.mtu.edu/~shanem/psy5220/index.html
+  description: An online course on statistics and psychometrics in R.
+  author: Shane Mueller (Michigan Tech)
+  subtitle: by Shane Mueller (Michigan Tech)
+  categories:
+  - Course materials
+  - Statistics
+  - Psychometrics
+  - R
+  - English
+  type: Course materials
+  language: English
+- title: Introduction to Structural Equation Modeling
+  path: https://rpubs.com/Agrele/SEM
+  description: An introductory tutorial on structural equation modeling in R.
+  categories:
+  - Tutorial
+  - Psychometrics
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - SEM
+  type: Tutorial
+  language: English
+- title: Introduction to Causal Inference (course)
+  path: https://www.bradyneal.com/causal-inference-course
+  description: A free course on causal inference from a machine learning perspective, with lecture videos and a book draft.
+  author: Brady Neal
+  subtitle: by Brady Neal
+  categories:
+  - Online course
+  - Causal inference
+  - Machine learning
+  - English
+  - Video lectures
+  type: Online course
+  language: English
+- title: Network Science (course)
+  path: https://net-science.github.io/
+  description: A course on network science.
+  categories:
+  - Online course
+  - Mathematics
+  - Data science
+  - English
+  - Network science
+  - Graph theory
+  type: Online course
+  language: English
+- title: Probabilistic Language of Thought (course)
+  path: https://faustocarcassi.com/pLoT_course/intro.html
+  description: A course on probabilistic language-of-thought models of cognition.
+  categories:
+  - Online course
+  - Cognitive science
+  - Programming
+  - English
+  - Bayesian
+  type: Online course
+  language: English
+- title: AI in Healthcare (Stanford)
+  path: https://www.youtube.com/playlist?list=PLoROMvodv4rPXCVjB8Xy1eiWGIAOBwNEf
+  description: Lecture series on artificial intelligence in healthcare.
+  categories:
+  - Video series
+  - Machine learning
+  - Biostatistics
+  - English
+  - Video lectures
+  - Healthcare
+  type: Video series
+  language: English
+- title: An introduction to Item Response Theory models with R
+  path: https://ottaviae.github.io/IRTintro/
+  description: A course on Item Response Theory.
+  author: Ottavia M. Epifania
+  subtitle: by Ottavia M. Epifania
+  categories:
+  - Course materials
+  - Psychometrics
+  - R
+  - English
+  - IRT
+  type: Course materials
+  language: English
+- title: SPM course for M/EEG (UCL)
+  path: https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/
+  description: UCL provides free materials (slides and videos) of the SPM course.
+  categories:
+  - Course materials
+  - Neuroscience & EEG
+  - English
+  - SPM
+  - MATLAB
+  - MEG
+  type: Course materials
+  language: English
+- title: An introduction to psychometric theory with applications in R
+  path: https://personality-project.org/r/book/
+  description: A free book on psychometrics.
+  author: William Revelle
+  subtitle: by William Revelle
+  categories:
+  - Book
+  - Psychometrics
+  - R
+  - English
+  type: Book
+  language: English
+- title: 'Experimentology: An Open Science Approach to Experimental Psychology Methods'
+  path: https://experimentology.io/
+  description: A free online book on open science and experimental design.
+  author: Michael C. Frank et al.
+  subtitle: by Michael C. Frank et al.
+  categories:
+  - Book
+  - Open science & reproducibility
+  - Statistics
+  - English
+  - Experimental design
+  type: Book
+  language: English
+- title: 'Causal Inference: What If'
+  path: https://miguelhernan.org/whatifbook
+  description: A free book on causal inference.
+  author: Miguel A. Hernán, James M. Robins
+  subtitle: by Miguel A. Hernán, James M. Robins
+  categories:
+  - Book
+  - Causal inference
+  - Statistics
+  - Biostatistics
+  - English
+  - Epidemiology
+  type: Book
+  language: English
+- title: Handbook of Regression Modeling in People Analytics (causal inference chapter)
+  path: https://peopleanalytics-regression-book.org/causal_inference.html
+  description: The chapter on causal inference of a free book on regression modeling.
+  author: Keith McNulty
+  subtitle: by Keith McNulty
+  categories:
+  - Book
+  - Causal inference
+  - Statistics
+  - R
+  - English
+  - Regression
+  type: Book
+  language: English
+- title: Learning statistics with R
+  path: https://learningstatisticswithr.com/
+  description: A free downloadable book to learn statistics with R, designed for psychology students.
+  author: Danielle Navarro
+  subtitle: by Danielle Navarro
+  categories:
+  - Book
+  - Statistics
+  - R
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Learning Statistical Models Through Simulation in R
+  path: https://psyteachr.github.io/stat-models-v1/
+  description: Learning statistics through simulations in R, from regression to linear mixed-effects models.
+  author: Dale J. Barr
+  subtitle: by Dale J. Barr
+  categories:
+  - Book
+  - Statistics
+  - R
+  - English
+  - Simulation
+  - Mixed models
+  - Regression
+  type: Book
+  language: English
+- title: 'R code for Cohen''s ''Linear Algebra: Theory, Intuition, Code'''
+  path: https://alexander-pastukhov.github.io/cohen-linear-algebra/
+  description: An R version of the code associated with Mike X Cohen's book on linear algebra (the book itself is commercial).
+  author: Alexander Pastukhov
+  subtitle: by Alexander Pastukhov
+  categories:
+  - Tutorial
+  - Mathematics
+  - R
+  - English
+  - Linear algebra
+  type: Tutorial
+  language: English
+- title: Introductory Statistics (OpenStax)
+  path: https://openstax.org/details/books/introductory-statistics-2e
+  description: A detailed, openly licensed introductory statistics textbook.
+  author: OpenStax
+  subtitle: by OpenStax
+  categories:
+  - Book
+  - Statistics
+  - English
+  - Beginner
+  - Exercises
+  type: Book
+  language: English
+- title: Linear Algebra (Hefferon)
+  path: https://hefferon.net/linearalgebra/
+  description: A free, openly licensed textbook on linear algebra, with exercises and answers.
+  author: Jim Hefferon
+  subtitle: by Jim Hefferon
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Linear algebra
+  - Exercises
+  type: Book
+  language: English
+- title: Biostatistics for Biomedical Research
+  path: https://hbiostat.org/bbr/
+  description: A free book on biostatistics.
+  author: Frank E. Harrell Jr.
+  subtitle: by Frank E. Harrell Jr.
+  categories:
+  - Book
+  - Biostatistics
+  - Statistics
+  - R
+  - English
+  type: Book
+  language: English
+- title: Grinstead and Snell's Introduction to Probability
+  path: https://math.dartmouth.edu/~prob/prob/prob.pdf
+  description: A free book on probability (GNU Free Documentation License).
+  author: Charles M. Grinstead, J. Laurie Snell
+  subtitle: by Charles M. Grinstead, J. Laurie Snell
+  categories:
+  - Book
+  - Mathematics
+  - Statistics
+  - English
+  - Probability
+  type: Book
+  language: English
+- title: R for Data Science (2e)
+  path: https://r4ds.hadley.nz/
+  description: A free online book on doing data science with R and the tidyverse.
+  author: Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  subtitle: by Hadley Wickham, Mine Çetinkaya-Rundel, Garrett Grolemund
+  categories:
+  - Book
+  - Data science
+  - R
+  - Programming
+  - English
+  - Beginner
+  - Tidyverse
+  type: Book
+  language: English
+- title: Advanced R
+  path: https://adv-r.hadley.nz/
+  description: A free online book on how R works as a programming language. Hadley Wickham also created ggplot2 and the tidyverse.
+  author: Hadley Wickham
+  subtitle: by Hadley Wickham
+  categories:
+  - Book
+  - Programming
+  - R
+  - English
+  - Advanced
+  type: Book
+  language: English
+- title: An Introduction to Statistical Learning
+  path: https://www.statlearning.com/
+  description: An introduction to statistical learning (i.e., machine learning as seen by statisticians), with R and Python editions.
+  author: Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani
+  subtitle: by Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani
+  categories:
+  - Book
+  - Machine learning
+  - Statistics
+  - R
+  - Python
+  - English
+  type: Book
+  language: English
+- title: The Elements of Statistical Learning
+  path: https://hastie.su.domains/ElemStatLearn/
+  description: The advanced companion to ISL on statistical learning (i.e., machine learning as seen by statisticians).
+  author: Trevor Hastie, Robert Tibshirani, Jerome Friedman
+  subtitle: by Trevor Hastie, Robert Tibshirani, Jerome Friedman
+  categories:
+  - Book
+  - Machine learning
+  - Statistics
+  - English
+  - Advanced
+  type: Book
+  language: English
+- title: Mathematics for Machine Learning
+  path: https://mml-book.github.io/
+  description: Linear algebra, multivariable calculus, probability theory and elements of optimization, pure and applied to machine learning. Comes with Jupyter notebooks and a series of lectures on Coursera (Mathematics for Machine Learning Specialization, Imperial College London).
+  author: Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong
+  subtitle: by Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong
+  categories:
+  - Book
+  - Mathematics
+  - Machine learning
+  - English
+  - Linear algebra
+  - Calculus
+  - Probability
+  type: Book
+  language: English
+- title: Mathematics for Machine Learning (lecture notes)
+  path: https://gwthomas.github.io/docs/math4ml.pdf
+  description: Compact notes on the mathematics needed for machine learning.
+  author: Garrett Thomas (UC Berkeley)
+  subtitle: by Garrett Thomas (UC Berkeley)
+  categories:
+  - Book
+  - Mathematics
+  - Machine learning
+  - English
+  - Linear algebra
+  - Probability
+  type: Book
+  language: English
+- title: Deep Learning
+  path: https://www.deeplearningbook.org/
+  description: A more advanced textbook on deep learning.
+  author: Ian Goodfellow, Yoshua Bengio, Aaron Courville
+  subtitle: by Ian Goodfellow, Yoshua Bengio, Aaron Courville
+  categories:
+  - Book
+  - Machine learning
+  - English
+  - Advanced
+  - Deep learning
+  type: Book
+  language: English
+- title: Mixed models in R — tutorial 1 (linear models)
+  path: https://bodowinter.com/tutorial/bw_LME_tutorial1.pdf
+  description: The first of two plain-language guides to (mixed effects) models in R.
+  author: Bodo Winter
+  subtitle: by Bodo Winter
+  categories:
+  - Tutorial
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - Mixed models
+  - Regression
+  type: Tutorial
+  language: English
+- title: Mixed models in R — tutorial 2 (mixed effects models)
+  path: https://bodowinter.com/tutorial/bw_LME_tutorial2.pdf
+  description: The second of two plain-language guides to mixed effects models in R.
+  author: Bodo Winter
+  subtitle: by Bodo Winter
+  categories:
+  - Tutorial
+  - Statistics
+  - R
+  - English
+  - Beginner
+  - Mixed models
+  type: Tutorial
+  language: English
+- title: Statistical Thinking for the 21st Century
+  path: https://statsthinking21.github.io/statsthinking21-core-site/
+  description: A free introductory statistics book.
+  author: Russell A. Poldrack
+  subtitle: by Russell A. Poldrack
+  categories:
+  - Book
+  - Statistics
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Calculus (Strang)
+  path: https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/
+  description: The calculus textbook by Gilbert Strang, free on MIT OpenCourseWare.
+  author: Gilbert Strang
+  subtitle: by Gilbert Strang
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Calculus
+  type: Book
+  language: English
+- title: A guide to abstract mathematics (CMU course book)
+  path: https://www.math.cmu.edu/~jmackey/151_128/bws_book.pdf
+  description: A book introducing abstract mathematics and proofs.
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Proofs
+  type: Book
+  language: English
+- title: Mooculus — Calculus One (book)
+  path: https://ia800506.us.archive.org/35/items/mooculus-calc1-book/mooculus.pdf
+  description: The book associated with the Mooculus course.
+  author: The Ohio State University
+  subtitle: by The Ohio State University
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Calculus
+  - Beginner
+  type: Book
+  language: English
+- title: Differential Equations for Engineers (Diffy Qs)
+  path: https://www.jirka.org/diffyqs/
+  description: A free book on differential equations.
+  author: Jiří Lebl
+  subtitle: by Jiří Lebl
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Advanced
+  - Differential equations
+  type: Book
+  language: English
+- title: An Introduction to Graph Theory
+  path: https://arxiv.org/abs/2308.04512
+  description: A free book on graph theory.
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Graph theory
+  type: Book
+  language: English
+- title: Mathematical Foundations of Data Sciences
+  path: https://mathematical-tours.github.io/book/
+  description: A book on the mathematics of data science. See also the other [Mathematical Tours](https://github.com/mathematical-tours) resources.
+  author: Gabriel Peyré
+  subtitle: by Gabriel Peyré
+  categories:
+  - Book
+  - Mathematics
+  - Data science
+  - English
+  - Advanced
+  type: Book
+  language: English
+- title: Introduction to Data Science
+  path: https://rafalab.dfci.harvard.edu/dsbook-part-1/
+  description: A free book on data wrangling and visualization with R. The second volume covers statistics and prediction algorithms ([part 2](https://rafalab.dfci.harvard.edu/dsbook-part-2/)).
+  author: Rafael A. Irizarry
+  subtitle: by Rafael A. Irizarry
+  categories:
+  - Book
+  - Data science
+  - R
+  - Statistics
+  - English
+  type: Book
+  language: English
+- title: Probability and Statistics for Data Science
+  path: https://courant.nyu.edu/~cfgranda/pages/stuff/probability_stats_for_DS.pdf
+  description: Lecture notes on probability and statistics for data science.
+  author: Carlos Fernandez-Granda (NYU)
+  subtitle: by Carlos Fernandez-Granda (NYU)
+  categories:
+  - Book
+  - Statistics
+  - Data science
+  - Mathematics
+  - English
+  - Probability
+  type: Book
+  language: English
+- title: A Little Book of R for Biomedical Statistics
+  path: https://a-little-book-of-r-for-biomedical-statistics.readthedocs.io/
+  description: A concise guide to biomedical statistics in R, including cohort and case-control studies, odds ratios and stratified analyses. Suitable for beginners.
+  author: Avril Coghlan
+  subtitle: by Avril Coghlan
+  categories:
+  - Book
+  - Biostatistics
+  - R
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: Practical Statistics in Medicine with R
+  path: https://practical-stats-med-r.netlify.app/
+  description: An introductory textbook based on lectures at Aristotle University of Thessaloniki. It covers R basics, data manipulation, visualization with ggplot2 and common statistical tests in biomedical contexts.
+  author: Konstantinos I. Bougioukas
+  subtitle: by Konstantinos I. Bougioukas
+  categories:
+  - Book
+  - Biostatistics
+  - R
+  - Statistics
+  - English
+  - Beginner
+  type: Book
+  language: English
+- title: The lavaan book
+  path: https://book.lavaan.org/
+  description: A book on structural equation modeling with the lavaan R package.
+  author: Yves Rosseel
+  subtitle: by Yves Rosseel
+  categories:
+  - Book
+  - Psychometrics
+  - Statistics
+  - R
+  - English
+  - SEM
+  type: Book
+  language: English
+- title: 'Discrete Mathematics: An Open Introduction'
+  path: https://discrete.openmathbooks.org/
+  description: A free, openly licensed textbook on discrete mathematics for computer science.
+  author: Oscar Levin
+  subtitle: by Oscar Levin
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Discrete mathematics
+  - Exercises
+  type: Book
+  language: English
+- title: Python for Data Analysis (3e)
+  path: https://wesmckinney.com/book/
+  description: The open-access edition of the book on data analysis with Python and pandas.
+  author: Wes McKinney
+  subtitle: by Wes McKinney
+  categories:
+  - Book
+  - Python
+  - Data science
+  - Programming
+  - English
+  - Pandas
+  type: Book
+  language: English
+- title: Mathematics for Computer Science
+  path: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+  description: A free book on mathematics for computer science, with interesting parts on proofs and demonstrations.
+  author: Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)
+  subtitle: by Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Proofs
+  - Discrete mathematics
+  type: Book
+  language: English
+- title: Mathematical Methods in Data Science
+  path: https://mmids-textbook.github.io/
+  description: A textbook on the mathematical methods behind data science, with Python code.
+  author: Sébastien Roch
+  subtitle: by Sébastien Roch
+  categories:
+  - Book
+  - Mathematics
+  - Data science
+  - Python
+  - English
+  - Linear algebra
+  type: Book
+  language: English
+- title: Another Book on Data Science
+  path: https://www.anotherbookondatascience.com/chapter1.html
+  description: Learning data science with R and Python side by side.
+  author: Nailong Zhang
+  subtitle: by Nailong Zhang
+  categories:
+  - Book
+  - Data science
+  - R
+  - Python
+  - Programming
+  - English
+  type: Book
+  language: English
+- title: Research Methodology and Scientific Writing
+  path: https://link.springer.com/book/10.1007/978-3-030-64865-7
+  description: A free e-book (Springer) on research methodology and scientific writing.
+  author: C. George Thomas
+  subtitle: by C. George Thomas
+  categories:
+  - Book
+  - Scientific writing
+  - English
+  type: Book
+  language: English
+- title: The Turing Way
+  path: https://book.the-turing-way.org/
+  description: A community handbook on reproducible, ethical and collaborative data science.
+  author: The Turing Way Community
+  subtitle: by The Turing Way Community
+  categories:
+  - Book
+  - Open science & reproducibility
+  - Data science
+  - English
+  - Git
+  type: Book
+  language: English
+- title: Causal inference — boost your power with baseline covariates
+  path: https://solomonkurz.netlify.app/blog/2023-04-12-boost-your-power-with-baseline-covariates/
+  description: A blog post on using baseline covariates to increase power in causal inference for experiments.
+  author: A. Solomon Kurz
+  subtitle: by A. Solomon Kurz
+  categories:
+  - Article
+  - Causal inference
+  - Statistics
+  - R
+  - English
+  - Experimental design
+  type: Article
+  language: English
+- title: 'Matching and propensity score matching: the practical playbook'
+  path: https://danieljordanviray.github.io/applied-data-science-lab/causal-inference/matching-and-propensity-scores/matching-and-propensity-scores.html
+  description: A practical guide to matching and propensity score methods.
+  author: Daniel Jordan Viray
+  subtitle: by Daniel Jordan Viray
+  categories:
+  - Tutorial
+  - Causal inference
+  - Statistics
+  - English
+  - Propensity scores
+  type: Tutorial
+  language: English
+- title: R Psychologist — interactive visualizations
+  path: https://rpsychologist.com/viz
+  description: Interactive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).
+  author: Kristoffer Magnusson
+  subtitle: by Kristoffer Magnusson
+  categories:
+  - Website / tool
+  - Statistics
+  - English
+  - Interactive
+  - Visual explanations
+  - Beginner
+  type: Website / tool
+  language: English
+- title: Common statistical tests are linear models (cheat sheet)
+  path: https://lindeloev.github.io/tests-as-linear/
+  description: A cheat sheet showing how common statistical tests correspond to linear models.
+  author: Jonas Kristoffer Lindeløv
+  subtitle: by Jonas Kristoffer Lindeløv
+  categories:
+  - Article
+  - Statistics
+  - R
+  - English
+  - Cheat sheet
+  - Regression
+  type: Article
+  language: English
+- title: Ten simple rules for structuring papers
+  path: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619
+  description: A nice article on how a scientific paper should be structured.
+  author: Brett Mensh, Konrad Kording
+  subtitle: by Brett Mensh, Konrad Kording
+  categories:
+  - Article
+  - Scientific writing
+  - English
+  type: Article
+  language: English
+- title: Ten simple (empirical) rules for writing science
+  path: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004205
+  description: Ten simple rules for writing easy-to-read papers, with an empirical analysis relating writing habits to citations. The analysis has been criticized; see the [comment on PubPeer](https://pubpeer.com/publications/C5312469FEDC07DD49CA4EFACFFA77).
+  author: Cody J. Weinberger, James A. Evans, Stefano Allesina
+  subtitle: by Cody J. Weinberger, James A. Evans, Stefano Allesina
+  categories:
+  - Article
+  - Scientific writing
+  - English
+  type: Article
+  language: English
+- title: Scientific writing advice (Dumoulin group wiki)
+  path: https://dlwiki.spinozacentre.nl/Writing_and_publishing
+  description: Suggestions and resources for scientific writing and publishing.
+  categories:
+  - Website / tool
+  - Scientific writing
+  - English
+  type: Website / tool
+  language: English
+- title: Freepik
+  path: https://www.freepik.com/
+  description: Images for slides and papers. Remember to filter for free images and check the license.
+  categories:
+  - Website / tool
+  - General
+  - English
+  - Images
+  - Partly paid
+  type: Website / tool
+  language: English
+- title: PNGWing
+  path: https://www.pngwing.com/
+  description: Free PNG images with transparent background. Remember to select free images and check the license.
+  categories:
+  - Website / tool
+  - General
+  - English
+  - Images
+  type: Website / tool
+  language: English
+- title: Write a data management plan (MIT Libraries)
+  path: https://libraries.mit.edu/data-management/plan/write/
+  description: A guide to writing a data management plan.
+  author: MIT Libraries
+  subtitle: by MIT Libraries
+  categories:
+  - Website / tool
+  - Open science & reproducibility
+  - English
+  - Data management
+  type: Website / tool
+  language: English

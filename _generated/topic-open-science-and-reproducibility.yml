@@ -1,0 +1,84 @@
+- title: Git tutorials (Atlassian)
+  path: https://www.atlassian.com/git/tutorials
+  description: Tutorials on Git, from the basics to advanced workflows.
+  categories:
+  - Tutorial
+  - Programming
+  - Open science & reproducibility
+  - English
+  - Git
+  type: Tutorial
+  language: English
+- title: 'Reproducible research: methodological principles for transparent science (MOOC)'
+  path: https://www.fun-mooc.fr/en/courses/reproducible-research-methodological-principles-transparent-scie/
+  description: A continuously open MOOC on methodological principles for open and transparent science. It deals in a practical way with note-taking, computational documentation and replicability of analyses.
+  author: Inria
+  subtitle: by Inria
+  categories:
+  - Online course
+  - Open science & reproducibility
+  - English
+  type: Online course
+  language: English
+- title: 'Reproducible Research II: practices and tools for managing computations and data (MOOC)'
+  path: https://www.fun-mooc.fr/en/courses/reproducible-research-ii-practices-and-tools-for-managing-comput/
+  description: The second MOOC of the series, on practices and tools for managing computations and data.
+  author: Inria
+  subtitle: by Inria
+  categories:
+  - Online course
+  - Open science & reproducibility
+  - English
+  type: Online course
+  language: English
+- title: 'Experimentology: An Open Science Approach to Experimental Psychology Methods'
+  path: https://experimentology.io/
+  description: A free online book on open science and experimental design.
+  author: Michael C. Frank et al.
+  subtitle: by Michael C. Frank et al.
+  categories:
+  - Book
+  - Open science & reproducibility
+  - Statistics
+  - English
+  - Experimental design
+  type: Book
+  language: English
+- title: The Turing Way
+  path: https://book.the-turing-way.org/
+  description: A community handbook on reproducible, ethical and collaborative data science.
+  author: The Turing Way Community
+  subtitle: by The Turing Way Community
+  categories:
+  - Book
+  - Open science & reproducibility
+  - Data science
+  - English
+  - Git
+  type: Book
+  language: English
+- title: Data Management Plan — resources (in Italian)
+  path: https://zenodo.org/records/20345771
+  description: A presentation (May 2026) collecting many links and resources on writing a Data Management Plan.
+  author: Luca Visentin, Filippo Vasone
+  subtitle: by Luca Visentin, Filippo Vasone
+  categories:
+  - Presentation
+  - Open science & reproducibility
+  - Italian
+  - Data management
+  - Slides
+  type: Presentation
+  language: Italian
+- title: Write a data management plan (MIT Libraries)
+  path: https://libraries.mit.edu/data-management/plan/write/
+  description: A guide to writing a data management plan.
+  author: MIT Libraries
+  subtitle: by MIT Libraries
+  categories:
+  - Website / tool
+  - Open science & reproducibility
+  - English
+  - Data management
+  type: Website / tool
+  language: English

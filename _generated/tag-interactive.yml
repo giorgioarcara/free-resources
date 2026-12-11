@@ -1,0 +1,78 @@
+- title: Web apps for EEG source estimation courses
+  path: https://roehrin.github.io/webapps_for_EEG_courses/
+  description: Free interactive course materials on EEG source estimation from the University of Geneva.
+  categories:
+  - Website / tool
+  - Neuroscience & EEG
+  - English
+  - Source estimation
+  - Interactive
+  type: Website / tool
+  language: English
+- title: Codecademy
+  path: https://www.codecademy.com/
+  description: Interactive online lessons for learning to code in several languages, Python included.
+  categories:
+  - Website / tool
+  - Programming
+  - Python
+  - English
+  - Beginner
+  - Interactive
+  - Platform
+  - Partly paid
+  type: Website / tool
+  language: English
+- title: Learn JavaScript
+  path: https://learnjavascript.online/
+  description: An interactive JavaScript course.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - JavaScript
+  - Interactive
+  - Partly paid
+  type: Tutorial
+  language: English
+- title: SQLBolt
+  path: https://sqlbolt.com/
+  description: Interactive lessons and exercises to learn SQL.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - SQL
+  - Interactive
+  - Exercises
+  type: Tutorial
+  language: English
+- title: W3Schools
+  path: https://www.w3schools.com/
+  description: Tutorials and references on HTML and other web technologies.
+  categories:
+  - Tutorial
+  - Programming
+  - English
+  - Beginner
+  - HTML
+  - CSS
+  - Interactive
+  type: Tutorial
+  language: English
+- title: R Psychologist — interactive visualizations
+  path: https://rpsychologist.com/viz
+  description: Interactive visualizations of basic statistical concepts (e.g., effect size, power, Bayesian inference).
+  author: Kristoffer Magnusson
+  subtitle: by Kristoffer Magnusson
+  categories:
+  - Website / tool
+  - Statistics
+  - English
+  - Interactive
+  - Visual explanations
+  - Beginner
+  type: Website / tool
+  language: English

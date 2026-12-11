@@ -1,0 +1,24 @@
+- title: Git tutorials (Atlassian)
+  path: https://www.atlassian.com/git/tutorials
+  description: Tutorials on Git, from the basics to advanced workflows.
+  categories:
+  - Tutorial
+  - Programming
+  - Open science & reproducibility
+  - English
+  - Git
+  type: Tutorial
+  language: English
+- title: The Turing Way
+  path: https://book.the-turing-way.org/
+  description: A community handbook on reproducible, ethical and collaborative data science.
+  author: The Turing Way Community
+  subtitle: by The Turing Way Community
+  categories:
+  - Book
+  - Open science & reproducibility
+  - Data science
+  - English
+  - Git
+  type: Book
+  language: English

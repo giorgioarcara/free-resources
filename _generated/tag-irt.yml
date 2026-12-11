@@ -1,0 +1,27 @@
+- title: An introduction to Item Response Theory models with R
+  path: https://ottaviae.github.io/IRTintro/
+  description: A course on Item Response Theory.
+  author: Ottavia M. Epifania
+  subtitle: by Ottavia M. Epifania
+  categories:
+  - Course materials
+  - Psychometrics
+  - R
+  - English
+  - IRT
+  type: Course materials
+  language: English
+- title: Testing psicologico
+  path: https://ccaudek.github.io/testing_psicologico/
+  description: Psychometrics, classical test theory (CTT) and item response theory (IRT).
+  author: Corrado Caudek
+  subtitle: by Corrado Caudek
+  categories:
+  - Book
+  - Psychometrics
+  - R
+  - Italian
+  - CTT
+  - IRT
+  type: Book
+  language: Italian

@@ -1,0 +1,14 @@
+- title: Testing psicologico
+  path: https://ccaudek.github.io/testing_psicologico/
+  description: Psychometrics, classical test theory (CTT) and item response theory (IRT).
+  author: Corrado Caudek
+  subtitle: by Corrado Caudek
+  categories:
+  - Book
+  - Psychometrics
+  - R
+  - Italian
+  - CTT
+  - IRT
+  type: Book
+  language: Italian

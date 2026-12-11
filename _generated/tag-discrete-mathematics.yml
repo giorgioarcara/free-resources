@@ -1,0 +1,26 @@
+- title: 'Discrete Mathematics: An Open Introduction'
+  path: https://discrete.openmathbooks.org/
+  description: A free, openly licensed textbook on discrete mathematics for computer science.
+  author: Oscar Levin
+  subtitle: by Oscar Levin
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Discrete mathematics
+  - Exercises
+  type: Book
+  language: English
+- title: Mathematics for Computer Science
+  path: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
+  description: A free book on mathematics for computer science, with interesting parts on proofs and demonstrations.
+  author: Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)
+  subtitle: by Eric Lehman, F. Thomson Leighton, Albert R. Meyer (MIT)
+  categories:
+  - Book
+  - Mathematics
+  - English
+  - Proofs
+  - Discrete mathematics
+  type: Book
+  language: English
