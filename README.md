@@ -96,15 +96,12 @@ You can also start it by hand from the Actions tab: *Monthly link check* → *Ru
 | `_quarto.yml`, `styles.css`, `_includes/` | Site configuration and style |
 | `.github/workflows/` | Publish on push; monthly link check |
 
-## First-time deployment
+## Deployment
 
-1. Create the GitHub repository `free-resources` and push this folder to its `main` branch.
-2. Run `quarto publish gh-pages` once locally. This creates the `gh-pages` branch and `_publish.yml`;
-   commit `_publish.yml`.
-3. In the repository settings, go to *Pages* and set the source to *Deploy from a branch* → `gh-pages` / root.
-4. In *Settings → Actions → General → Workflow permissions*, choose *Read and write permissions*.
-
-After that, every push to `main` republishes the site.
+The site is deployed with GitHub Pages from the `gh-pages` branch. The `Publish site` workflow
+renders the site and pushes it there on every push to `main`; the workflows declare the permissions
+they need (`contents: write`, `issues: write`), so no repository setting has to change.
+If the site ever needs to be published by hand: `quarto publish gh-pages`.
 
 ## License
 
