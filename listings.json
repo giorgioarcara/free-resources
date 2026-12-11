@@ -124,39 +124,7 @@
     "items": []
   },
   {
-    "listing": "/browse/tag/ctt.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/computational-neuroscience.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/calculus.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/bayesian.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/language/italian.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/language/english.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/advanced.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/beginner.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/cheat-sheet.html",
+    "listing": "/browse/tag/data-management.html",
     "items": []
   },
   {
@@ -164,7 +132,43 @@
     "items": []
   },
   {
-    "listing": "/browse/tag/data-management.html",
+    "listing": "/browse/tag/cheat-sheet.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/beginner.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/advanced.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/language/english.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/language/italian.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/bayesian.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/calculus.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/computational-neuroscience.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/ctt.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/dcm.html",
     "items": []
   },
   {
