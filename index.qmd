@@ -23,6 +23,13 @@ programming, EEG and scientific writing.
 right) to show only matching resources, or use the sidebar to browse by type, topic, language or tag.
 Titles open the resource in a new tab.
 
+::: {.callout-warning appearance="simple" icon="false"}
+## Disclaimer
+These are resources I have found useful over the years, collected for reference. **Listing a resource is
+not an endorsement**, and the resources **have not been verified**: I cannot vouch for their accuracy,
+quality, licensing or availability. Use your own judgement.
+:::
+
 Every resource keeps its own license; see [License](license.qmd). Spotted a broken link or want to
 suggest something? [Open an issue](https://github.com/giorgioarcara/free-resources/issues) or see
 [how to add a resource](contribute.qmd).

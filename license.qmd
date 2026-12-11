@@ -22,7 +22,8 @@ Only links to official or author-provided free versions are listed. If you think
 here, or a resource is no longer free, please
 [open an issue](https://github.com/giorgioarcara/free-resources/issues).
 
-## No warranty
+## No endorsement, no warranty
 
-The list is provided as is, for reference. Links are checked periodically, but they can change or
+The list is provided as is, for reference. Listing a resource is not an endorsement, and the resources
+have not been verified for accuracy, quality or licensing. Links are checked periodically, but they can change or
 disappear.

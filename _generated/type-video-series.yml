@@ -50,6 +50,20 @@
   - MEG
   type: Video series
   language: English
+- title: Introduction to M/EEG (video course)
+  path: https://www.youtube.com/playlist?list=PLRRhuKUpkdc2mVhIzkK2WPv9Lu4FT1XvL
+  description: 'A 10-session video course on M/EEG analysis: preprocessing, ERPs, time-frequency analysis, statistics, source reconstruction, neural mass models, dynamic causal modelling (DCM) and parametric empirical Bayes (PEB), with hands-on sessions. Playlist on Lioba Berndt''s YouTube channel.'
+  categories:
+  - Video series
+  - Neuroscience & EEG
+  - English
+  - Video lectures
+  - MEG
+  - Source estimation
+  - Signal processing
+  - DCM
+  type: Video series
+  language: English
 - title: 3Blue1Brown
   path: https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw
   description: A YouTube channel with visual explanations of mathematical concepts.

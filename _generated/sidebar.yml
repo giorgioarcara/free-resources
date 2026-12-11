@@ -6,7 +6,7 @@ website:
     collapse-level: 1
     contents:
     - href: index.qmd
-      text: All resources (90)
+      text: All resources (91)
     - href: browse/index.qmd
       text: Browse overview
     - section: By type
@@ -18,7 +18,7 @@ website:
       - href: browse/type/tutorial.qmd
         text: Tutorial (11)
       - href: browse/type/video-series.qmd
-        text: Video series (7)
+        text: Video series (8)
       - href: browse/type/article.qmd
         text: Article (4)
       - href: browse/type/website-tool.qmd
@@ -46,7 +46,7 @@ website:
       - href: browse/topic/data-science.qmd
         text: Data science (11)
       - href: browse/topic/neuroscience-and-eeg.qmd
-        text: Neuroscience & EEG (10)
+        text: Neuroscience & EEG (11)
       - href: browse/topic/cognitive-science.qmd
         text: Cognitive science (2)
       - href: browse/topic/programming.qmd
@@ -64,7 +64,7 @@ website:
     - section: By language
       contents:
       - href: browse/language/english.qmd
-        text: English (87)
+        text: English (88)
       - href: browse/language/italian.qmd
         text: Italian (3)
     - section: By tag
@@ -87,6 +87,8 @@ website:
         text: CTT (1)
       - href: browse/tag/data-management.qmd
         text: Data management (2)
+      - href: browse/tag/dcm.qmd
+        text: DCM (1)
       - href: browse/tag/deep-learning.qmd
         text: Deep learning (1)
       - href: browse/tag/differential-equations.qmd
@@ -122,7 +124,7 @@ website:
       - href: browse/tag/matlab.qmd
         text: MATLAB (4)
       - href: browse/tag/meg.qmd
-        text: MEG (2)
+        text: MEG (3)
       - href: browse/tag/mixed-models.qmd
         text: Mixed models (3)
       - href: browse/tag/network-science.qmd
@@ -146,13 +148,13 @@ website:
       - href: browse/tag/sem.qmd
         text: SEM (3)
       - href: browse/tag/signal-processing.qmd
-        text: Signal processing (4)
+        text: Signal processing (5)
       - href: browse/tag/simulation.qmd
         text: Simulation (1)
       - href: browse/tag/slides.qmd
         text: Slides (2)
       - href: browse/tag/source-estimation.qmd
-        text: Source estimation (1)
+        text: Source estimation (2)
       - href: browse/tag/spm.qmd
         text: SPM (1)
       - href: browse/tag/sql.qmd
@@ -160,6 +162,6 @@ website:
       - href: browse/tag/tidyverse.qmd
         text: Tidyverse (1)
       - href: browse/tag/video-lectures.qmd
-        text: Video lectures (8)
+        text: Video lectures (9)
       - href: browse/tag/visual-explanations.qmd
         text: Visual explanations (3)
