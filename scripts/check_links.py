@@ -199,7 +199,9 @@ def write_reports(results: list[dict], out_dir: Path, today: str) -> tuple[Path,
                 lines.append(f"| {_md_escape(r['title'])} | {_md_escape(r['url'])} | {_md_escape(r['error'])} |")
         lines.append("")
 
-    table("Broken", broken, "Not reachable: find the new link or remove the resource from `resources.yml`.")
+    table("Broken", broken,
+          "Not reachable: find the new link and update `resources.yml`, or archive the resource with\n"
+          "`python scripts/remove_resource.py \"<title or url>\" --reason \"Link dead (...) on <date>\"`.")
     table("Check manually", check, "The site refused an automated request. Open these in a browser: they are often fine.")
     table("Moved", moved, "Reachable, but redirected to a different domain. Consider updating the URL.", show_final=True)
 

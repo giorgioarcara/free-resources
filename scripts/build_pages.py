@@ -8,7 +8,9 @@ Runs automatically before every `quarto render` / `quarto preview`
 
 What it does
   1. Validates resources.yml (required fields, controlled vocabulary,
-     URL format, duplicate URLs). On errors it stops with a clear message.
+     URL format, duplicate URLs) and the archive removed_resources.yml
+     (every entry needs `removed:` and `reason:`). On errors it stops
+     with a clear message.
   2. Writes listing data to _generated/ (all.yml + one file per tag).
   3. Writes one page per tag to browse/<dimension>/<tag>.qmd, plus
      browse/index.qmd (an overview with counts).
@@ -43,6 +45,7 @@ except ImportError:  # fall back to the project virtualenv, if there is one
     )
 
 DATA_FILE = ROOT / "resources.yml"
+REMOVED_FILE = ROOT / "removed_resources.yml"
 GEN_DIR = ROOT / "_generated"
 BROWSE_DIR = ROOT / "browse"
 
@@ -213,6 +216,44 @@ def validate(vocab: dict, resources: list, verbose: bool = False) -> tuple[list[
     return out, errors, warnings
 
 
+def validate_removed(resources: list[dict], path: Path = REMOVED_FILE) -> tuple[list[str], list[str]]:
+    """Check the archive of removed resources. Returns (errors, warnings)."""
+    errors: list[str] = []
+    warnings: list[str] = []
+    if not path.exists():
+        return errors, warnings
+    try:
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError as exc:
+        return [f"{path.name} is not valid YAML:\n{exc}"], warnings
+    entries = data.get("removed") or []
+    if not isinstance(entries, list):
+        return [f"{path.name}: `removed:` must be a list of entries"], warnings
+    live = {r["url"].rstrip("/").lower(): r["title"] for r in resources if r["url"]}
+    date_re = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+    for i, e in enumerate(entries, start=1):
+        if not isinstance(e, dict):
+            errors.append(f"{path.name} entry #{i}: is not a block of `key: value` fields")
+            continue
+        label = f"{path.name} entry #{i} ({e.get('title', 'no title')!r})"
+        if not str(e.get("title") or "").strip():
+            errors.append(f"{label}: missing `title`")
+        if not str(e.get("reason") or "").strip():
+            errors.append(f"{label}: missing `reason` (why was it removed?)")
+        removed = str(e.get("removed") or "").strip()
+        if not removed:
+            errors.append(f"{label}: missing `removed` date (YYYY-MM-DD)")
+        elif not date_re.match(removed):
+            errors.append(f"{label}: `removed` must be a date like 2026-12-11, got {removed!r}")
+        url = str(e.get("url") or "").strip().rstrip("/").lower()
+        if url and url in live:
+            warnings.append(
+                f"{label}: this url is also in resources.yml ({live[url]!r}). "
+                "If it was re-added on purpose, delete it from the archive."
+            )
+    return errors, warnings
+
+
 # ----------------------------------------------------------------------
 # generate
 # ----------------------------------------------------------------------
@@ -346,10 +387,13 @@ def main() -> int:
     vocab, labels, raw = load()
     verbose = "--verbose" in sys.argv or "-v" in sys.argv
     resources, errors, warnings = validate(vocab, raw, verbose)
+    removed_errors, removed_warnings = validate_removed(resources)
+    errors += removed_errors
+    warnings += removed_warnings
     for w in warnings:
         print(f"  warning: {w}", file=sys.stderr)
     if errors:
-        print(f"\nresources.yml has {len(errors)} problem(s):", file=sys.stderr)
+        print(f"\nFound {len(errors)} problem(s) in resources.yml / removed_resources.yml:", file=sys.stderr)
         for e in errors:
             print(f"  - {e}", file=sys.stderr)
         print("\nFix them and render again.", file=sys.stderr)

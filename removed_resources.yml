@@ -1,0 +1,85 @@
+# =====================================================================
+#  REMOVED RESOURCES — archive of everything taken off the site
+# =====================================================================
+#
+#  Resources are never just deleted: they are moved here with the date
+#  and the reason, so there is a record of what was removed and why.
+#  This file is NOT shown on the site.
+#
+#  Easiest way to remove a resource (moves the block here for you):
+#      python scripts/remove_resource.py "<title or url>" --reason "why"
+#
+#  Or by hand: cut the block from resources.yml, paste it under
+#  `removed:` below, and add the two required fields:
+#      removed: 2026-12-11      # date of removal (YYYY-MM-DD)
+#      reason: Link dead (404) and no new location found.
+#
+#  `url` is optional here: leave it out for links that should not be
+#  republished (e.g. unofficial copies of commercial books).
+#  To restore a resource, move its block back to resources.yml and
+#  delete the `removed:` and `reason:` lines.
+# =====================================================================
+
+removed:
+
+  # ------------------------------------------------------------------
+  # Left out when migrating from the Google Doc (2026-12-11)
+  # ------------------------------------------------------------------
+
+  - title: Google Drive copies ("inner links") of Strang's Calculus, the CMU abstract mathematics guide, the Mooculus book, Diffy Qs and Mathematics for Computer Science
+    removed: 2026-12-11
+    reason: Personal Drive copies of other people's PDFs. The official links of all five books are kept in resources.yml.
+
+  - title: "Linear Algebra: Theory, Intuition, Code (PDF)"
+    author: Mike X Cohen
+    removed: 2026-12-11
+    reason: The link was an unofficial copy of a commercial book (hosted on agorism.dev). The R code companion by A. Pastukhov is kept instead.
+
+  - title: Designing Clinical Research, 3rd edition (PDF)
+    author: Stephen B. Hulley et al.
+    removed: 2026-12-11
+    reason: The link was an unofficial copy of a commercial book (hosted on ndl.ethernet.edu.et).
+
+  - title: Data clustering (PDF)
+    removed: 2026-12-11
+    reason: The PDF (hosted on haralick.org) is a © 2014 CRC Press / Taylor & Francis book, so it is an unofficial copy.
+
+  - title: "Biostatistics: A Foundation for Analysis in the Health Sciences"
+    author: Wayne W. Daniel
+    removed: 2026-12-11
+    reason: No link in the Doc; commercial book with no official free version.
+
+  - title: "Biostatistics: A Methodology for the Health Sciences"
+    author: Gerald van Belle et al.
+    removed: 2026-12-11
+    reason: No link in the Doc; commercial book with no official free version.
+
+  - title: Medical Statistics Made Easy
+    removed: 2026-12-11
+    reason: No link in the Doc; commercial book with no official free version.
+
+  - title: Introductory Statistics with R
+    author: Peter Dalgaard
+    removed: 2026-12-11
+    reason: No link in the Doc; commercial book (Springer) with no official free version.
+
+  - title: Medical Statistics with R
+    author: Gulser Caliskan, Giuseppe Verlato
+    removed: 2026-12-11
+    reason: No link in the Doc. No official open book found, only scattered lecture slides on univr.it.
+
+  - title: Introduction to Causal Inference (YouTube playlist)
+    url: https://www.youtube.com/watch?v=CfzO4IEMVUk&list=PLoazKTcS0Rzb6bb9L508cyJ1z-U9iWkA0&index=2
+    author: Brady Neal
+    removed: 2026-12-11
+    reason: Merged into the "Introduction to Causal Inference (course)" entry, whose page already links the videos.
+
+  - title: R for Data Science (duplicate in "R online books")
+    url: https://r4ds.had.co.nz/
+    removed: 2026-12-11
+    reason: Duplicate. Kept once, updated to the 2nd edition (r4ds.hadley.nz).
+
+  - title: Probabilistic Language of Thought (duplicate link)
+    url: https://thelogicalgrammar.github.io/pLoT_course/
+    removed: 2026-12-11
+    reason: Duplicate of the pLoT course entry (which now points to faustocarcassi.com/pLoT_course/).

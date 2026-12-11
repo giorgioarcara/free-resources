@@ -20,6 +20,11 @@
 #    type / topic / language values must be listed below, so typos are
 #    caught when the site is built. To add a new topic, add it here first.
 #
+#  Removing a resource
+#    Don't just delete it: archive it with the reason, so you keep track.
+#        python scripts/remove_resource.py "<title or url>" --reason "why"
+#    This moves the block to removed_resources.yml with today's date.
+#
 #  New tag dimensions
 #    You can add a whole new controlled dimension (e.g. `level`) by adding
 #    it under `vocabulary:` and then using that same key in resources,

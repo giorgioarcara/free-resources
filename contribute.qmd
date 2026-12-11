@@ -48,6 +48,20 @@ vocabulary:
 Then use `level: Beginner` in the resources. A "By level" section appears in the sidebar automatically.
 You can set its label under `labels:`.
 
+## Remove a resource
+
+Resources are never just deleted: they are archived in
+[`removed_resources.yml`](https://github.com/giorgioarcara/free-resources/blob/main/removed_resources.yml)
+with the date and the reason, so there is a record of what was removed and why.
+
+```bash
+.venv/bin/python scripts/remove_resource.py "<title or url>" --reason "Link dead (404), no new location"
+```
+
+This moves the block out of `resources.yml` and adds `removed: <today>` and `reason: ...` to it in the
+archive. Add `--dry-run` to preview it first. You can also move the block by hand and add those two lines
+yourself. The build stops if an archived entry has no reason or no date.
+
 ## Preview the site locally (optional)
 
 You need [Quarto](https://quarto.org/) and Python 3. Set it up once:

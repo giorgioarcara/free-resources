@@ -35,6 +35,22 @@ Built with [Quarto](https://quarto.org/). The whole site is generated from one f
 If something is wrong (an unknown tag, a missing field, a duplicate URL), the build stops and names the
 entry and field to fix. The error appears in the Actions log, or in your terminal when you build locally.
 
+## Remove a resource
+
+Resources are never just deleted: they are archived in [`removed_resources.yml`](removed_resources.yml)
+with the date and the reason, so you keep track of what was removed and why. The archive is not shown on
+the site.
+
+```bash
+.venv/bin/python scripts/remove_resource.py "<title or url>" --reason "Link dead (404), no new location"
+```
+
+This cuts the block from `resources.yml` (leaving everything else untouched) and appends it to
+`removed_resources.yml` with `removed: <today>` and `reason: ...`. Add `--dry-run` to preview it first.
+You can also move the block by hand: paste it under `removed:` and add the `removed:` and `reason:` lines.
+The build stops if an archived entry has no reason or no date. To restore a resource, move its block
+back and delete those two lines.
+
 ## Work locally
 
 One-time setup (needs Quarto and Python 3):
@@ -73,7 +89,9 @@ You can also start it by hand from the Actions tab: *Monthly link check* → *Ru
 | `resources.yml` | **The data: the only file you normally edit** |
 | `index.qmd`, `contribute.qmd`, `license.qmd` | Static pages |
 | `scripts/build_pages.py` | Validates `resources.yml` and generates `browse/` and `_generated/` (runs automatically before each render) |
+| `removed_resources.yml` | Archive of removed resources, with date and reason (not shown on the site) |
 | `scripts/check_links.py` | Link checker |
+| `scripts/remove_resource.py` | Moves a resource to the archive |
 | `browse/`, `_generated/` | Generated: don't edit by hand |
 | `_quarto.yml`, `styles.css`, `_includes/` | Site configuration and style |
 | `.github/workflows/` | Publish on push; monthly link check |

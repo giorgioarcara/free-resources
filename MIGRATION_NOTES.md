@@ -22,6 +22,9 @@ Freepik and PNGWing, which block automated requests and must be checked by hand.
 
 ## Left out
 
+These items are also recorded in [`removed_resources.yml`](removed_resources.yml), the permanent archive
+of removed resources. The unofficial PDFs and the Drive copies are recorded without their URL.
+
 | Item | Reason |
 |---|---|
 | All "inner link" Google Drive copies (Strang Calculus, abstract mathematics guide, Mooculus book, Diffy Qs, Mathematics for Computer Science) | Personal copies of other people's PDFs. The official links are kept. |
