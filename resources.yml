@@ -862,3 +862,12 @@ resources:
     topics: [Open science & reproducibility]
     language: English
     tags: [Data management]
+
+
+  - title: IP4OS (Intellectual Property for Open Science)
+    url: https://zenodo.org/records/23142968
+    description: Resources on intellectual property for open science.
+    type: Website / tool
+    topics: [Open science & reproducibility]
+    language: English
+    tags: [Open science, Intellectual property, Licenses]
