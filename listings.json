@@ -80,15 +80,19 @@
     "items": []
   },
   {
-    "listing": "/browse/tag/neuroimaging.html",
+    "listing": "/browse/tag/open-science.html",
     "items": []
   },
   {
-    "listing": "/browse/tag/mixed-models.html",
+    "listing": "/browse/tag/network-science.html",
     "items": []
   },
   {
-    "listing": "/browse/tag/matlab.html",
+    "listing": "/browse/tag/meg.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/linear-algebra.html",
     "items": []
   },
   {
@@ -100,91 +104,7 @@
     "items": []
   },
   {
-    "listing": "/browse/tag/html.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/graph-theory.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/factor-analysis.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/exercises.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/discrete-mathematics.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/deep-learning.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/data-management.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/css.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/cheat-sheet.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/beginner.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/advanced.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/language/english.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/language/italian.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/bayesian.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/calculus.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/computational-neuroscience.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/ctt.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/dcm.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/differential-equations.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/epidemiology.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/experimental-design.html",
-    "items": []
-  },
-  {
-    "listing": "/browse/tag/git.html",
+    "listing": "/browse/tag/images.html",
     "items": []
   },
   {
@@ -192,7 +112,95 @@
     "items": []
   },
   {
-    "listing": "/browse/tag/images.html",
+    "listing": "/browse/tag/git.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/experimental-design.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/epidemiology.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/differential-equations.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/dcm.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/ctt.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/computational-neuroscience.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/calculus.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/bayesian.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/language/italian.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/language/english.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/advanced.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/beginner.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/cheat-sheet.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/css.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/data-management.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/deep-learning.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/discrete-mathematics.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/exercises.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/factor-analysis.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/graph-theory.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/html.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/intellectual-property.html",
     "items": []
   },
   {
@@ -200,15 +208,19 @@
     "items": []
   },
   {
-    "listing": "/browse/tag/linear-algebra.html",
+    "listing": "/browse/tag/licenses.html",
     "items": []
   },
   {
-    "listing": "/browse/tag/meg.html",
+    "listing": "/browse/tag/matlab.html",
     "items": []
   },
   {
-    "listing": "/browse/tag/network-science.html",
+    "listing": "/browse/tag/mixed-models.html",
+    "items": []
+  },
+  {
+    "listing": "/browse/tag/neuroimaging.html",
     "items": []
   },
   {
