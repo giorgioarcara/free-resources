@@ -6,7 +6,7 @@ website:
     collapse-level: 1
     contents:
     - href: index.qmd
-      text: All resources (91)
+      text: All resources (93)
     - href: browse/index.qmd
       text: Browse overview
     - section: By type
@@ -22,13 +22,15 @@ website:
       - href: browse/type/article.qmd
         text: Article (4)
       - href: browse/type/website-tool.qmd
-        text: Website / tool (7)
+        text: Website / tool (8)
       - href: browse/type/resource-list.qmd
         text: Resource list (3)
       - href: browse/type/course-materials.qmd
         text: Course materials (6)
       - href: browse/type/presentation.qmd
         text: Presentation (1)
+      - href: browse/type/dataset.qmd
+        text: Dataset (1)
     - section: By topic
       contents:
       - href: browse/topic/statistics.qmd
@@ -44,9 +46,9 @@ website:
       - href: browse/topic/biostatistics.qmd
         text: Biostatistics (5)
       - href: browse/topic/data-science.qmd
-        text: Data science (11)
+        text: Data science (12)
       - href: browse/topic/neuroscience-and-eeg.qmd
-        text: Neuroscience & EEG (11)
+        text: Neuroscience & EEG (12)
       - href: browse/topic/cognitive-science.qmd
         text: Cognitive science (2)
       - href: browse/topic/programming.qmd
@@ -58,13 +60,13 @@ website:
       - href: browse/topic/scientific-writing.qmd
         text: Scientific writing (5)
       - href: browse/topic/open-science-and-reproducibility.qmd
-        text: Open science & reproducibility (7)
+        text: Open science & reproducibility (8)
       - href: browse/topic/general.qmd
         text: General (6)
     - section: By language
       contents:
       - href: browse/language/english.qmd
-        text: English (88)
+        text: English (90)
       - href: browse/language/italian.qmd
         text: Italian (3)
     - section: By tag
@@ -113,14 +115,20 @@ website:
         text: HTML (1)
       - href: browse/tag/images.qmd
         text: Images (2)
+      - href: browse/tag/intellectual-property.qmd
+        text: Intellectual property (1)
       - href: browse/tag/interactive.qmd
         text: Interactive (6)
       - href: browse/tag/irt.qmd
         text: IRT (2)
       - href: browse/tag/javascript.qmd
         text: JavaScript (1)
+      - href: browse/tag/licenses.qmd
+        text: Licenses (1)
       - href: browse/tag/linear-algebra.qmd
         text: Linear algebra (9)
+      - href: browse/tag/machine-learning.qmd
+        text: Machine learning (1)
       - href: browse/tag/matlab.qmd
         text: MATLAB (4)
       - href: browse/tag/meg.qmd
@@ -131,6 +139,10 @@ website:
         text: Network science (1)
       - href: browse/tag/neuroimaging.qmd
         text: Neuroimaging (1)
+      - href: browse/tag/open-data.qmd
+        text: Open data (1)
+      - href: browse/tag/open-science.qmd
+        text: Open science (1)
       - href: browse/tag/pandas.qmd
         text: Pandas (1)
       - href: browse/tag/partly-paid.qmd
@@ -143,8 +155,12 @@ website:
         text: Proofs (2)
       - href: browse/tag/propensity-scores.qmd
         text: Propensity scores (1)
+      - href: browse/tag/psychiatry.qmd
+        text: Psychiatry (1)
       - href: browse/tag/regression.qmd
         text: Regression (4)
+      - href: browse/tag/resting-state.qmd
+        text: Resting state (1)
       - href: browse/tag/sem.qmd
         text: SEM (3)
       - href: browse/tag/signal-processing.qmd

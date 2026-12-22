@@ -134,6 +134,22 @@
   - DCM
   type: Video series
   language: English
+- title: TDBRAIN EEG dataset
+  path: https://brainclinics.com/resources/tdbrain-dataset
+  description: 'A large open clinical EEG database: resting-state raw EEG of 1274 psychiatric patients (ages 5-89, e.g. depression and ADHD) with clinical and demographic data, about 15 GB. Free download after logging in with ORCID. Described in [van Dijk et al. (2022), Scientific Data](https://doi.org/10.1038/s41597-022-01409-z). See also the other [Brainclinics resources](https://brainclinics.com/resources).'
+  author: Brainclinics Foundation
+  subtitle: by Brainclinics Foundation
+  categories:
+  - Dataset
+  - Neuroscience & EEG
+  - Data science
+  - English
+  - Open data
+  - Resting state
+  - Psychiatry
+  - Machine learning
+  type: Dataset
+  language: English
 - title: SPM course for M/EEG (UCL)
   path: https://www.fil.ion.ucl.ac.uk/spm/course/london/2021-meeg/
   description: UCL provides free materials (slides and videos) of the SPM course.

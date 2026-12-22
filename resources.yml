@@ -43,6 +43,7 @@ vocabulary:
     - Resource list
     - Course materials
     - Presentation
+    - Dataset
   topic:
     - Statistics
     - Psychometrics
@@ -197,6 +198,15 @@ resources:
     topics: [Neuroscience & EEG]
     language: English
     tags: [Video lectures, MEG, Source estimation, Signal processing, DCM]
+
+  - title: TDBRAIN EEG dataset
+    url: https://brainclinics.com/resources/tdbrain-dataset
+    description: "A large open clinical EEG database: resting-state raw EEG of 1274 psychiatric patients (ages 5-89, e.g. depression and ADHD) with clinical and demographic data, about 15 GB. Free download after logging in with ORCID. Described in [van Dijk et al. (2022), Scientific Data](https://doi.org/10.1038/s41597-022-01409-z). See also the other [Brainclinics resources](https://brainclinics.com/resources)."
+    author: Brainclinics Foundation
+    type: Dataset
+    topics: [Neuroscience & EEG, Data science]
+    language: English
+    tags: [Open data, Resting state, Psychiatry, Machine learning]
 
   - title: Codecademy
     url: https://www.codecademy.com/

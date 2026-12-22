@@ -184,6 +184,22 @@
   - DCM
   type: Video series
   language: English
+- title: TDBRAIN EEG dataset
+  path: https://brainclinics.com/resources/tdbrain-dataset
+  description: 'A large open clinical EEG database: resting-state raw EEG of 1274 psychiatric patients (ages 5-89, e.g. depression and ADHD) with clinical and demographic data, about 15 GB. Free download after logging in with ORCID. Described in [van Dijk et al. (2022), Scientific Data](https://doi.org/10.1038/s41597-022-01409-z). See also the other [Brainclinics resources](https://brainclinics.com/resources).'
+  author: Brainclinics Foundation
+  subtitle: by Brainclinics Foundation
+  categories:
+  - Dataset
+  - Neuroscience & EEG
+  - Data science
+  - English
+  - Open data
+  - Resting state
+  - Psychiatry
+  - Machine learning
+  type: Dataset
+  language: English
 - title: Codecademy
   path: https://www.codecademy.com/
   description: Interactive online lessons for learning to code in several languages, Python included.
@@ -1156,5 +1172,17 @@
   - Open science & reproducibility
   - English
   - Data management
+  type: Website / tool
+  language: English
+- title: IP4OS (Intellectual Property for Open Science)
+  path: https://zenodo.org/records/23142968
+  description: Resources on intellectual property for open science.
+  categories:
+  - Website / tool
+  - Open science & reproducibility
+  - English
+  - Open science
+  - Intellectual property
+  - Licenses
   type: Website / tool
   language: English

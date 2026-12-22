@@ -82,3 +82,15 @@
   - Data management
   type: Website / tool
   language: English
+- title: IP4OS (Intellectual Property for Open Science)
+  path: https://zenodo.org/records/23142968
+  description: Resources on intellectual property for open science.
+  categories:
+  - Website / tool
+  - Open science & reproducibility
+  - English
+  - Open science
+  - Intellectual property
+  - Licenses
+  type: Website / tool
+  language: English
